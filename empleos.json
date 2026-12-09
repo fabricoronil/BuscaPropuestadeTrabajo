@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-08T21:36:40.751054+00:00",
-  "total": 51,
+  "actualizado": "2026-12-09T04:22:46.300980+00:00",
+  "total": 55,
   "empleos": [
     {
       "titulo": "Programador/a Jr Frontend Angular",
       "empresa": "link",
-      "ubicacion": "Comuna 1, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Comuna 1, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/programador-a-jr-frontend-angular-at-link-4484362785",
       "fecha": "2026-12-02",
       "fuente": "LinkedIn",
@@ -34,11 +34,10 @@
       "fuente": "LinkedIn",
       "keyword": "Desarrollador Junior",
       "es_remoto": true,
-      "afinidad": 86,
+      "afinidad": 78,
       "motivos": [
         "✓ Remoto",
         "✓ Ideal para empezar (trainee/jr/pasantía)",
-        "✓ Medio tiempo",
         "− Publicación en inglés",
         "✓ Tu stack: Full Stack, React, TypeScript, Tailwind, SQL, JavaScript",
         "− Pide 2+ años de experiencia"
@@ -56,65 +55,9 @@
       "descripcion": "To apply, you will only have to fill a short form on our website that will take you less than 5 minutes. Job Title: Junior Full Stack Developer About The Company Our client builds an internal recruitment platform. Job Description You will join the team that builds our internal recruitment platform. You will work on well-defined tickets with guidance from senior developers. This includes building pages and components, fixing bugs, and writing simple database queries. This is a remote role for someone early in their career who learns fast and likes shipping. Responsibilities Of The Role Build and fix user interfaces Write API routes that read and write to the database Take tickets from description to pull request Respond to code review Required Experience And Qualifications Up to 2 years of experience, or strong personal projects Clear written English Preferred Skills Solid JavaScript and TypeScript Solid React, HTML, and CSS Basic SQL and Git Personality Learns fast Likes shipping Software & Tools React Next.js Tailwind CSS Postgres (Supabase) Salary And Benefits Payment in USD or Local Currency according to candidate's preference. Full-time remote opportunity."
     },
     {
-      "titulo": "Staff Software Engineer - Integrations",
-      "empresa": "TechTree",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/staff-software-engineer-integrations-at-techtree-4497460346",
-      "fecha": "2026-12-08",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 80,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Medio tiempo",
-        "− Publicación en inglés",
-        "✓ Tu stack: React, TypeScript, Node.js, MongoDB, SQL, Full Stack"
-      ],
-      "techs": [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "MongoDB",
-        "SQL",
-        "Full Stack",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-08",
-      "descripcion": "About The Role Design, build, and own complex healthcare integration systems (HL7/FHIR, REST, GraphQL) in Node.js, TypeScript, and Python at Telepatia. Why Telepatia Telepatia builds real-time AI products for healthcare: medical transcription, clinical record generation, and EMR integrations across Colombia, Brazil, Mexico, Chile, and Argentina. Our integrations layer is the nervous system connecting hospitals, clinics, and EHR systems to our platform. We need someone who can design, build, and own complex integration systems where reliability directly impacts clinical workflows. This person won't just execute tasks; they'll shape how the team thinks and builds. Reliability here has real-world consequences for clinical teams. What You'll Do Map, don't pack: Look at complex, undocumented systems and build a clear mental model from first principles, not just from specs handed to you Tackle high-impact technical challenges: Architect resilient bi-directional ingestion pipelines connecting legacy clinic EHRs (via HL7/FHIR, REST, and custom protocols) to Telepatia's real-time AI transcription engine, ensuring zero data loss during network drops across regional healthcare centers Move with high agency: Don't wait to be unblocked. Hit a wall? Find a way around it, document the decision, and keep the team informed Own production and performance: Build scalable microservices capable of handling peak shift sync bursts, write detailed operational runbooks, debug low-latency queueing bottlenecks, and stand behind your code in production Mentor actively: Raise the floor of the team through meaningful code reviews and explaining the why, not just the what Engage with open source: Read source code to debug issues, contribute patches, and build thoughtfully on top of OSS What You Have "
-    },
-    {
-      "titulo": "Full Stack Engineer (Kafka & React)",
-      "empresa": "Strider",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/full-stack-engineer-kafka-react-at-strider-4499295747",
-      "fecha": "2026-12-07",
-      "fuente": "LinkedIn",
-      "keyword": "React",
-      "es_remoto": true,
-      "afinidad": 77,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: React, Full Stack, TypeScript, Tailwind, Node.js, SQL"
-      ],
-      "techs": [
-        "React",
-        "Full Stack",
-        "TypeScript",
-        "Tailwind",
-        "Node.js",
-        "SQL",
-        "Front End",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-08",
-      "descripcion": "🇧🇷 🇦🇷 🇨🇴 🇲🇽 🇵🇾 🇨🇱 🇨🇷 🇵🇪 🇺🇾 Exclusive to candidates based in Brazil, Argentina, Colombia, Mexico, Paraguay, Chile, Costa Rica, Peru, and Uruguay Requirements Must-haves 6+ years of full-stack development experience Hands-on experience with Kafka in production environments Strong architectural foundation skills (e.g., solves problems holistically and anticipates the side effects of each decision) Deep understanding of secure coding practices Experience with Node.js, NestJS, and TypeScript Experience with React and Tailwind CSS Experience with MySQL or PostgreSQL, including schema design and query optimization at scale Experience building and integrating REST APIs Experience translating Figma designs into production-ready components Proficiency with AI coding tools (e.g. Cursor, etc.) and effective prompting Strong communication skills in both spoken and written English What makes you stand out Proven Kafka in production: has built or maintained Kafka-based, event-driven systems Strong architecture foundation: Solves problems holistically and anticipates the side effects of each decision Ability to review existing code, spot what’s wrong, and propose a better, often simpler, solution Secure development in a fraud-sensitive environment: deep understanding of secure coding and has worked somewhere security mattered: fintech, payments, or PCI DSS exposure Database engineering at scale: strong in schema design, query writing, and performance tuning on high-volume data Nice-to-haves Startup experience Experience with microservices and event-driven architectures Experience with fraud detection, anomaly detection, or financial data modeling Familiarity with PCI DSS standards Broader knowledge of message queue systems beyond Kafka Background in fintech, payments, or e-commerce Exp"
-    },
-    {
       "titulo": "Data Analyst Trainee",
       "empresa": "Digitas Argentina",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/data-analyst-trainee-at-digitas-argentina-4490947626",
       "fecha": "2026-12-08",
       "fuente": "LinkedIn",
@@ -135,9 +78,37 @@
       "descripcion": "Descripción de la empresa Publicis Groupe es hoy el segundo grupo de comunicación más grande del mundo, actualmente emplea a más de 100.000 profesionales presentes en más de 100 países. Publicis Groupe Argentina reúne varias marcas de agencias tanto de medios como creativas: Publicis, Zenith, Starcom, Spark, Digitas, Saatchi & Saatchi, Leo Burnett, Performics, Frubis, The Pub y Real. Descripción del puesto Nos encontramos en búsqueda de estudiantes de carreras de Ing. Industrial, Ing. Informática, Analítica Empresarial y Social, Gestión Empresarial o carreras afines, para realizar una pasantía en nuestra área de Data Analytics. Responsabilidades Utilización de herramientas técnicas de Analytics para administración y explotación de datos (Bases de Datos SQL, Excel, Google Analytics, Dashboards, etc.). Armado de reportes, dashboards, KPI’s y consolidación de datos. Interés en la investigación y aprendizaje permanente de nuevas herramientas y tecnologías. Cualificaciones Conocimiento/experiencia en manejo de Bases de Datos (pref. SQL Server) -modelado, normalización, enriquecimiento, etc. Herramientas de reporting y Business Analytics (Power BI, Tableau, Data Studio). Conocimientos de programación (Python, JavaScript, HTML). Manejo de Office. Conocimiento en marketing digital, web analytics (deseable). Conocimiento en desarrollo de Modelos de Inteligencia Artificial. Uso de herramientas para análisis web (Google Analytics, Omniture, etc.). Automatización de procesos manuales. Información adicional Que Te Ofrecemos Para Que Seas Parte Nuestro Equipo 📍 Lugar de trabajo Saavedra, CABA 💯 ModalidadFlex queremos que encuentres el balance entre tu vida personal y profesional, por eso trabajamos en modalidad híbrida.😎 🎂 CumpleOff te regalamos el día libre para que lo disfrutes com"
     },
     {
+      "titulo": "DevOps Engineer",
+      "empresa": "Basis",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/devops-engineer-at-basis-4499041944",
+      "fecha": "2026-12-08",
+      "fuente": "LinkedIn",
+      "keyword": "React",
+      "es_remoto": true,
+      "afinidad": 73,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: React, TypeScript, Tailwind, Node.js, SQL, Full Stack"
+      ],
+      "techs": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "Node.js",
+        "SQL",
+        "Full Stack",
+        "Front End",
+        "Back End"
+      ],
+      "primera_vez": "2026-12-09",
+      "descripcion": "About Basis At Basis Worldwide, we build technology that empowers the next generation of intelligent products. We partner with startups and enterprises to architect, design, and launch world-class AI platforms—from real-time document intelligence and RAG systems to workflow automation and human-in-the-loop tools. Our engineering teams work across the full stack, from cloud-native backends in AWS to modern front-end frameworks. All of it runs on infrastructure we define as code, with a focus on scalability, security, maintainability, and great developer experience. This role will join one of our core AI startup initiatives, building the cloud foundation that lets LLM orchestration, data pipelines, and user-facing applications run as reliable, production-grade systems. About the role As a Senior DevOps Engineer, you’ll own the infrastructure, delivery pipelines, and operational practices behind our intelligent SaaS platforms. You’ll work in a fast-moving environment with software engineers, product designers, and AI researchers, making it fast and safe for them to ship. This is a hands-on DevOps and full-stack role for someone who loves to build, automate, and shape the infrastructure and architecture behind next-gen applications. What You’ll Do DevOps & Infrastructure Infrastructure as Code: Design and maintain cloud infrastructure with Terraform and AWS CDK (TypeScript), using reusable modules and constructs, remote state with locking, and reviewed plans and diffs before every change. CI/CD: Build and maintain pipelines for application and infrastructure code, with automated testing, security scanning, and safe release strategies such as blue/green deployments and automated rollbacks. Cloud: Deploy, monitor, and optimize cloud-native systems in AWS (Lambda, ECS, S3, RDS"
+    },
+    {
       "titulo": "Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America",
       "empresa": "FullStack",
-      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "ubicacion": "Cordoba, Córdoba, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/junior-forward-deployed-ai-engineer-business-consultant-remote-latin-america-at-fullstack-4497857551",
       "fecha": "2026-12-02",
       "fuente": "LinkedIn",
@@ -159,7 +130,7 @@
     {
       "titulo": "Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America",
       "empresa": "FullStack",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/junior-forward-deployed-ai-engineer-business-consultant-remote-latin-america-at-fullstack-4497877013",
       "fecha": "2026-12-03",
       "fuente": "LinkedIn",
@@ -232,7 +203,7 @@
     {
       "titulo": "Data Engineer Trainee",
       "empresa": "Digitas Argentina",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/data-engineer-trainee-at-digitas-argentina-4489296821",
       "fecha": "2026-12-04",
       "fuente": "LinkedIn",
@@ -280,7 +251,7 @@
     {
       "titulo": "Desarrollador/a Full Stack | Proyectos 2027",
       "empresa": "DirMOD",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/desarrollador-a-full-stack-proyectos-2027-at-dirmod-4498861581",
       "fecha": "2026-12-05",
       "fuente": "LinkedIn",
@@ -320,7 +291,7 @@
     {
       "titulo": "Software/Firmware Engineering - Intern",
       "empresa": "Marvell Technology",
-      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "ubicacion": "Cordoba, Córdoba, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/software-firmware-engineering-intern-at-marvell-technology-4413629321",
       "fecha": "2026-12-02",
       "fuente": "LinkedIn",
@@ -377,7 +348,7 @@
     {
       "titulo": "Pasantía en Propuestas para Sistemas de Potencia",
       "empresa": "Hitachi Energy",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/pasant%C3%ADa-en-propuestas-para-sistemas-de-potencia-at-hitachi-energy-4491276297",
       "fecha": "2026-12-07",
       "fuente": "LinkedIn",
@@ -474,7 +445,7 @@
     {
       "titulo": "Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America",
       "empresa": "FullStack",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2B-ai-remote-latin-america-at-fullstack-4482188039",
       "fecha": "2026-12-04",
       "fuente": "LinkedIn",
@@ -496,7 +467,7 @@
     {
       "titulo": "Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America",
       "empresa": "FullStack",
-      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "ubicacion": "Cordoba, Córdoba, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2B-ai-remote-latin-america-at-fullstack-4482169867",
       "fecha": "2026-12-04",
       "fuente": "LinkedIn",
@@ -540,7 +511,7 @@
     {
       "titulo": "Staff Software Engineer - Integrations",
       "empresa": "Telepatia",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/staff-software-engineer-integrations-at-telepatia-4498461019",
       "fecha": "2026-12-07",
       "fuente": "LinkedIn",
@@ -625,9 +596,36 @@
       "primera_vez": "2026-10-22"
     },
     {
+      "titulo": "Full Stack Developer (Go) - Remote Work | REF#311491",
+      "empresa": "BairesDev",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/full-stack-developer-go-remote-work-ref%23311491-at-bairesdev-4497011625",
+      "fecha": "2026-12-09",
+      "fuente": "LinkedIn",
+      "keyword": "Full Stack",
+      "es_remoto": true,
+      "afinidad": 57,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: Full Stack, React, TypeScript, SQL, Front End, Back End",
+        "− Pide 15+ años de experiencia"
+      ],
+      "techs": [
+        "Full Stack",
+        "React",
+        "TypeScript",
+        "SQL",
+        "Front End",
+        "Back End"
+      ],
+      "primera_vez": "2026-12-09",
+      "descripcion": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. As a Full Stack Developer specializing in Go, you will design and develop high-performance applications by combining robust backend services with modern frontend frameworks. You will integrate scalable server-side logic with responsive user interfaces to deliver seamless end-to-end digital experiences. What You'll Do Design and implement scalable backend services and APIs using Go. Develop responsive and interactive frontend components using React and TypeScript. Architect and manage efficient data storage solutions using PostgreSQL. Create and maintain high-performance communication layers using REST and gRPC. Containerize applications using Docker and ensure they are ready for deployment in Kubernetes environments. Optimize application performance and ensure high availability across the entire stack. What We Are Looking For 4+ years of experience in Full Stack Development with a focus on Go and React. Proven expertise building backend services using Go and frontend interfaces with React and TypeScript. Solid understanding of REST and gRPC for efficient microservices communication. Hands-on experience with PostgreSQL and containerization tools like Docker. Familiarity with Kubernetes for deploying and managing sca"
+    },
+    {
       "titulo": "Junior Software Engineer (Argentina)",
       "empresa": "Sezzle",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/junior-software-engineer-argentina-at-sezzle-4498169831",
       "fecha": "2026-12-03",
       "fuente": "LinkedIn",
@@ -647,7 +645,7 @@
     {
       "titulo": "Software Engineer - Fraud Prevention",
       "empresa": "Mercado Libre",
-      "ubicacion": "Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-fraud-prevention-at-mercado-libre-4497315016",
       "fecha": "2026-12-03",
       "fuente": "LinkedIn",
@@ -667,9 +665,31 @@
       "descripcion": "¡Hace historia en la democratización del comercio y de los servicios financieros, transformando la vida de millones de personas en América Latina con Mercado Libre! Desarrolla soluciones tecnológicas innovadoras para la detección y prevención de fraude, construyendo servicios de backend de alto volumen e interfaces que potencien la capacidad de análisis y toma de decisiones de los equipos de riesgo y operaciones, generando un impacto directo en la seguridad y confiabilidad de las transacciones de nuestros usuarios. Desafíos: Diseñar y desarrollar servicios de backend, APIs REST e integraciones para la evaluación de riesgo y la prevención de fraude en transacciones financieras. Construir y evolucionar interfaces y plataformas escalables que permitan analizar casos sospechosos e integrar nuevos productos, promoviendo buenas prácticas de ingeniería y calidad de software. Aplicar herramientas de inteligencia artificial para resolver problemas complejos, explorar alternativas innovadoras frente a desafíos tecnológicos y optimizar los procesos de desarrollo de software. Analizar métricas e incidentes, identificar causas raíz e implementar mejoras que garanticen la seguridad, el rendimiento y la confiabilidad de los sistemas. Experiencia y conocimientos: Aprender con agilidad en base a desafíos, potenciándote con tecnología y GenAI. Apasionarse por salir de la zona de confort, dar el máximo, superar los propios límites y emprender en un ambiente sano, alegre y divertido. Dominar el desarrollo de backend, contar con conocimientos de React, APIs REST, microservicios, sistemas distribuidos, mensajería asíncrona, bases de datos relacionales y NoSQL, caché distribuida, pruebas automatizadas, observabilidad, integración y entrega continua y seguridad de aplicaciones. Traer conocimie"
     },
     {
+      "titulo": "Staff Software Engineer - Integrations",
+      "empresa": "TechTree",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/staff-software-engineer-integrations-at-techtree-4497460346",
+      "fecha": "2026-12-08",
+      "fuente": "LinkedIn",
+      "keyword": "Node.js",
+      "es_remoto": true,
+      "afinidad": 55,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: TypeScript, Node.js"
+      ],
+      "techs": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "primera_vez": "2026-12-08",
+      "descripcion": "About The Role Design, build, and own complex healthcare integration systems (HL7/FHIR, REST, GraphQL) in Node.js, TypeScript, and Python at Telepatia. Why Telepatia Telepatia builds real-time AI products for healthcare: medical transcription, clinical record generation, and EMR integrations across Colombia, Brazil, Mexico, Chile, and Argentina. Our integrations layer is the nervous system connecting hospitals, clinics, and EHR systems to our platform. We need someone who can design, build, and own complex integration systems where reliability directly impacts clinical workflows. This person won't just execute tasks; they'll shape how the team thinks and builds. Reliability here has real-world consequences for clinical teams. What You'll Do Map, don't pack: Look at complex, undocumented systems and build a clear mental model from first principles, not just from specs handed to you Tackle high-impact technical challenges: Architect resilient bi-directional ingestion pipelines connecting legacy clinic EHRs (via HL7/FHIR, REST, and custom protocols) to Telepatia's real-time AI transcription engine, ensuring zero data loss during network drops across regional healthcare centers Move with high agency: Don't wait to be unblocked. Hit a wall? Find a way around it, document the decision, and keep the team informed Own production and performance: Build scalable microservices capable of handling peak shift sync bursts, write detailed operational runbooks, debug low-latency queueing bottlenecks, and stand behind your code in production Mentor actively: Raise the floor of the team through meaningful code reviews and explaining the why, not just the what Engage with open source: Read source code to debug issues, contribute patches, and build thoughtfully on top of OSS What You Have "
+    },
+    {
       "titulo": "Software Engineer - Laravel & Agentic AI - Remote - Latin America",
       "empresa": "FullStack",
-      "ubicacion": "La Plata, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "La Plata, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-laravel-agentic-ai-remote-latin-america-at-fullstack-4489989411",
       "fecha": "2026-12-03",
       "fuente": "LinkedIn",
@@ -690,7 +710,7 @@
     {
       "titulo": "Software Engineer - Laravel & Agentic AI - Remote - Latin America",
       "empresa": "FullStack",
-      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "ubicacion": "Cordoba, Córdoba, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-laravel-agentic-ai-remote-latin-america-at-fullstack-4489994290",
       "fecha": "2026-12-03",
       "fuente": "LinkedIn",
@@ -753,7 +773,7 @@
     {
       "titulo": "Software Engineer - Insights",
       "empresa": "Innovid by Mediaocean",
-      "ubicacion": "Buenos Aires y alrededores",
+      "ubicacion": "Greater Buenos Aires",
       "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-insights-at-innovid-by-mediaocean-4496101380",
       "fecha": "2026-12-04",
       "fuente": "LinkedIn",
@@ -798,7 +818,7 @@
     {
       "titulo": "Developer Natural/Adabas",
       "empresa": "NTT DATA, Inc.",
-      "ubicacion": "Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/developer-natural-adabas-at-ntt-data-inc-4496954962",
       "fecha": "2026-12-02",
       "fuente": "LinkedIn",
@@ -814,9 +834,27 @@
       "descripcion": "Como líder global en innovación empresarial y tecnológica, trabajamos con las mejores organizaciones a nivel mundial para entregar soluciones que generan un impacto significativo. 💙Con más de 190,000 profesionales en más de 70 países, combinamos un profundo conocimiento con una cultura que valora el aprendizaje, la curiosidad y la colaboración. Lideramos la transformación y entregamos soluciones seguras, innovadoras y específicas de la industria que impulsan el crecimiento de los negocios. Nuestra gente impulsa todos nuestros logros 🚀, piensan en grande para entregar resultados mientras se asegura que cada voz sea escuchada. En NTT DATA nos encontramos en la búsqueda de un/a Developer Natural/Adabas! Responsabilidades: Desarrollar, mantener y dar soporte a aplicaciones corporativas basadas en tecnología Natural/ADABAS, asegurando la continuidad operativa y la calidad de las soluciones implementadas. Analizar requerimientos funcionales y técnicos, participando en el diseño, desarrollo, pruebas e implementación de mejoras y nuevas funcionalidades. Realizar tareas de mantenimiento correctivo, evolutivo y preventivo sobre sistemas productivos. Investigar, diagnosticar y resolver incidentes técnicos, garantizando una respuesta ágil y efectiva ante contingencias. Participar en guardias rotativas para la atención de incidentes productivos, brindando soporte 24x7 durante los períodos asignados (aproximadamente dos semanas al mes). Colaborar con equipos multidisciplinarios en el análisis de procesos y la integración de soluciones tecnológicas. Documentar desarrollos, procedimientos técnicos y soluciones implementadas siguiendo los estándares establecidos por la organización. Contribuir a iniciativas de modernización tecnológica y participar en procesos de transferencia de conoci"
     },
     {
+      "titulo": ".NET Developer",
+      "empresa": "Capgemini Engineering",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/net-developer-at-capgemini-engineering-4500077802",
+      "fecha": "2026-12-08",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 49,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés"
+      ],
+      "techs": [],
+      "primera_vez": "2026-12-09",
+      "descripcion": "Job Description Works in the area of Software Engineering, which encompasses the development, maintenance and optimization of software solutions/applications. Applies scientific methods to analyse and solve software engineering problems. He/she is responsible for the development and application of software engineering practice and knowledge, in research, design, development and maintenance. His/her work requires the exercise of original thought and judgement and the ability to supervise the technical and administrative work of other software engineers. The software engineer builds skills and expertise of his/her software engineering discipline to reach standard software engineer skills expectations for the applicable role, as defined in Professional Communities. The software engineer collaborates and acts as team player with other software engineers and stakeholders. Job Description - Grade Specific Has more than a year of relevant work experience. Solid understanding of programming concepts, software design and software development principles. Consistently works to direction with minimal supervision, producing accurate and reliable results. Individuals are expected to be able to work on a range of tasks and problems, demonstrating their ability to apply their skills and knowledge. Organises own time to deliver against tasks set by others with a mid term horizon. Works co-operatively with others to achieve team goals and has a direct and positive impact on project performance and make decisions based on their understanding of the situation, not just the rules."
+    },
+    {
       "titulo": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
       "empresa": "Canonical",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487880029",
       "fecha": "2026-12-02",
       "fuente": "LinkedIn",
@@ -910,7 +948,7 @@
     {
       "titulo": "Software Delivery Analyst - Orchestro",
       "empresa": "McKinsey & Company",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/software-delivery-analyst-orchestro-at-mckinsey-company-4473500264",
       "fecha": "2026-12-04",
       "fuente": "LinkedIn",
@@ -944,28 +982,27 @@
       "primera_vez": "2026-12-07"
     },
     {
-      "titulo": "Software Engineer II - React Native - Consumer Growth",
-      "empresa": "Kraken",
+      "titulo": "Integration Engineer (Node.js & Shopify) - Remote Work | REF#310865",
+      "empresa": "BairesDev",
       "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-ii-react-native-consumer-growth-at-kraken-4489793940",
-      "fecha": "2026-12-08",
+      "enlace": "https://ar.linkedin.com/jobs/view/integration-engineer-node-js-shopify-remote-work-ref%23310865-at-bairesdev-4491719072",
+      "fecha": "2026-12-09",
       "fuente": "LinkedIn",
-      "keyword": "React",
+      "keyword": "Node.js",
       "es_remoto": true,
-      "afinidad": 48,
+      "afinidad": 45,
       "motivos": [
         "✓ Remoto",
         "− Publicación en inglés",
-        "✓ Tu stack: React, TypeScript, Back End",
+        "✓ Tu stack: Node.js, Back End",
         "− Pide 15+ años de experiencia"
       ],
       "techs": [
-        "React",
-        "TypeScript",
+        "Node.js",
         "Back End"
       ],
-      "primera_vez": "2026-12-08",
-      "descripcion": "Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. The team Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients. The opportunity Consumer Growth helps customers get more value from the Kraken app. We improve how people discover relevant features, build confidence using them, and keep coming back. We work closely with Product, Design and Data to understand customer behavior, identify opportunities and test ideas. Our engineers help shape what we build. You’ll bring ideas to the table, challenge assumptions and own your work from the initial hypothesis through launch, measurement and iteration. Ship fast experiments, from a couple of days to a couple of weeks, to improve conversion and retention in the Kraken app. Find funnel drop-offs and turn them into testable ideas, then build, measure and iterate. Design, develop and maintain high-quality React Native features for our consumer mobile app. Help customers discover and adopt relevant features through improvements to customer journeys, incentives and A/B tests. Use AI to build quickly, then review and ship with a high quality bar. Deliver polished, user-friendly UI that makes the product feel great to use. Build for correctness, accessibility, performance and reliability, with testing appropriate to"
+      "primera_vez": "2026-12-09",
+      "descripcion": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. Integration Engineer (Node.js & Shopify) at BairesDev In this role, you will be the Integration Engineer who links ecommerce platforms with the systems that run the business. You will keep orders, inventory, and customer data flowing. What You'll Do Build integrations between the online store and back-office systems. Develop services that synchronize orders, products, and inventory. Consume and expose APIs and webhooks securely. Handle rate limits, retries, and error recovery. Monitor data flows and fix inconsistencies quickly. Collaborate with business teams to map integration requirements. What We Are Looking For 4+ years of experience in systems integration or back-end engineering. Proven expertise building services with Node.js. Hands-on experience integrating with Shopify APIs and webhooks. Solid knowledge of REST, JSON, and third-party service integration. Advanced proficiency in English. How we do make your work (and your life) easier: 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred Hardware and software setup for you to work from home. Flexible hours: create your own schedule. Paid parental leaves, vacations, and national holidays. Innovative and multicult"
     },
     {
       "titulo": "Software Engineer - Growth Foundations",
@@ -991,9 +1028,31 @@
       "descripcion": "Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. The team Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients. The Growth Foundations team is a new, dedicated team within Growth focused on establishing foundational frontend infrastructure, best practices, and component systems that serve Kraken's entire .com platform. We are building the standards and tools that enable all frontend development across the organization to move faster, maintain higher quality, and align with modern development practices. The team collaborates closely with Engineering, Product, Marketing, and Design to create a robust component library and establish best practices that set the gold standard for frontend development at Kraken. Our mission is to empower teams across the organization with well-architected, reusable components and clear guidelines that accelerate development while ensuring consistency, quality, and maintainability across all Kraken customer-facing experiences. This is a fast-moving, delivery-focused team. You'll ship a steady stream of projects rather than settle into long-term platform maintenance, and the work is very UI-heavy. The opportunity Design, build, and ship a comprehensive component library and design system using React.js and our custom-buil"
     },
     {
+      "titulo": "Nuxt.js Frontend Developer (Contentful) - Remote work | REF#312203",
+      "empresa": "BairesDev",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/nuxt-js-frontend-developer-contentful-remote-work-ref%23312203-at-bairesdev-4500077784",
+      "fecha": "2026-12-08",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador web",
+      "es_remoto": true,
+      "afinidad": 42,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: Front End",
+        "− Publicación en inglés",
+        "− Pide 15+ años de experiencia"
+      ],
+      "techs": [
+        "Front End"
+      ],
+      "primera_vez": "2026-12-09",
+      "descripcion": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. Nuxt.js Frontend Developer (Contentful) at BairesDev As a Nuxt.js Frontend Developer, you will design and build highly responsive, content-driven web applications. You will connect modern frontend interfaces with headless content management systems to deliver seamless, performant digital experiences for users. What You'll Do Develop and maintain scalable, high-performance web applications ensuring excellent cross-browser compatibility. Implement reusable frontend components and modular code structures to streamline development workflows. Collaborate closely with design and content teams to translate wireframes and architectural requirements into functional code. Optimize application loading speeds, UI responsiveness, and overall frontend performance. Manage seamless API configurations and content delivery structures from decoupled content platforms. What We Are Looking For 5+ years of experience in Frontend Engineering or Software Development. Proven expertise in developing responsive web applications using Nuxt.js and Vue.js. Strong experience integrating with Contentful headless CMS architectures. Advanced proficiency in English. How we do make your work (and your life) easier: 100% remote work (from anywhere). E"
+    },
+    {
       "titulo": "Backend Engineer – AI",
       "empresa": "Mendel",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/backend-engineer-%E2%80%93-ai-at-mendel-4497343598",
       "fecha": "2026-12-03",
       "fuente": "LinkedIn",
@@ -1013,9 +1072,31 @@
       "descripcion": "El equipo de AI construye los productos de inteligencia artificial de Mendel: agentes que les permiten a nuestros usuarios gestionar sus gastos y operar sobre Mendel desde donde estén, y agentes internos que automatizan tareas de negocio. Como Backend AI Engineer, vas a tener ownership de punta a punta: desde entender el problema con el usuario y diseñar la solución hasta llevarla a producción, medir cómo funciona con usuarios reales y mejorarla. No se trata de hacer demos. Lo que construimos opera sobre gastos, tarjetas y aprobaciones de empresas reales, así que tiene que ser correcto, predecible y auditable. Buscamos a una persona con más de 1 año de experiencia como Backend Engineer, con servicios corriendo en producción. Es indispensable manejar Java con solidez (idealmente con Spring Boot) y sentirse cómodo trabajando también en Python, haber desarrollado APIs y trabajado con arquitecturas de microservicios, y haber llevado a producción al menos una aplicación basada en LLMs. Valoramos high agency: tomar un problema ambiguo y llevarlo hasta producción sin esperar que te digan cada paso, tener criterio sobre LLMs (un agente que anda bien en una demo puede fallar en producción, y hay que saber medirlo) y usar herramientas de IA en el día a día. Suma haber trabajado con LangGraph, LangChain, Strands u otro framework de agentes, con MCP o diseñando tools para agentes, tener experiencia con evaluaciones de LLMs y observabilidad (Langfuse o similares), con AWS, Docker y Kubernetes, o en fintech y productos financieros. Stack: Java, Spring Boot, Python, LangGraph, MCP, AWS, Kubernetes. Agentes y productos de IA Diseñar y construir agentes y flujos conversacionales: orquestación, manejo de estado, tools y memoria. Exponer las capacidades de la plataforma de Mendel como too"
     },
     {
+      "titulo": "Software Engineer II - React Native - Consumer Growth",
+      "empresa": "Kraken",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-ii-react-native-consumer-growth-at-kraken-4489793940",
+      "fecha": "2026-12-08",
+      "fuente": "LinkedIn",
+      "keyword": "React",
+      "es_remoto": true,
+      "afinidad": 42,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: React",
+        "− Publicación en inglés",
+        "− Pide 15+ años de experiencia"
+      ],
+      "techs": [
+        "React"
+      ],
+      "primera_vez": "2026-12-08",
+      "descripcion": "Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. The team Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients. The opportunity Consumer Growth helps customers get more value from the Kraken app. We improve how people discover relevant features, build confidence using them, and keep coming back. We work closely with Product, Design and Data to understand customer behavior, identify opportunities and test ideas. Our engineers help shape what we build. You’ll bring ideas to the table, challenge assumptions and own your work from the initial hypothesis through launch, measurement and iteration. Ship fast experiments, from a couple of days to a couple of weeks, to improve conversion and retention in the Kraken app. Find funnel drop-offs and turn them into testable ideas, then build, measure and iterate. Design, develop and maintain high-quality React Native features for our consumer mobile app. Help customers discover and adopt relevant features through improvements to customer journeys, incentives and A/B tests. Use AI to build quickly, then review and ship with a high quality bar. Deliver polished, user-friendly UI that makes the product feel great to use. Build for correctness, accessibility, performance and reliability, with testing appropriate to"
+    },
+    {
       "titulo": "Software Engineer - Ad Delivery Platform",
       "empresa": "Innovid by Mediaocean",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-ad-delivery-platform-at-innovid-by-mediaocean-4496470476",
       "fecha": "2026-12-07",
       "fuente": "LinkedIn",
@@ -1037,7 +1118,7 @@
     {
       "titulo": "Python Developer — Automation, Integrations & Power BI",
       "empresa": "Bold Business",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/python-developer-%E2%80%94-automation-integrations-power-bi-at-bold-business-4497766501",
       "fecha": "2026-12-05",
       "fuente": "LinkedIn",
