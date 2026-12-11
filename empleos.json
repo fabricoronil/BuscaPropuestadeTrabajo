@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T02:56:27.087272+00:00",
+  "actualizado": "2026-12-11T09:53:57.262669+00:00",
   "total": 50,
   "empleos": [
     {
@@ -11,11 +11,10 @@
       "fuente": "LinkedIn",
       "keyword": "Desarrollador web",
       "es_remoto": true,
-      "afinidad": 77,
+      "afinidad": 86,
       "motivos": [
         "✓ Remoto",
-        "✓ Tu stack: Full Stack, React, TypeScript, Node.js, MongoDB, SQL",
-        "− Pide 11+ años de experiencia"
+        "✓ Tu stack: Full Stack, React, TypeScript, Node.js, MongoDB, SQL"
       ],
       "techs": [
         "Full Stack",
@@ -25,7 +24,6 @@
         "MongoDB",
         "SQL",
         "JavaScript",
-        "Git",
         "Front End",
         "Back End"
       ],
@@ -173,6 +171,28 @@
       "descripcion": "Descripción de la empresa Digitas es la agencia de Marketing Conectado, basada en el principio de que existen mejores formas para que las marcas se conecten con las personas y las personas entre sí. Aprovechando datos completos, tecnología, creatividad, medios y capacidades estratégicas, junto con un proceso de planificación propio llamado North; Digitas entrega resultados ambiciosos a través de soluciones conectadas que incluyen: Campañas Conectadas, Marketing en Redes Sociales, Experiencia de Marca, CRM y Lealtad, y Transformación del Marketing. Líder en el Cuadrante Mágico de Gartner para Agencias de Marketing Global durante seis años consecutivos, Digitas sirve a las principales marcas del mundo a través de una red global compuesta por más de 4,500 empleados en más de 40 países y 60 oficinas. Para más información, visitá www.digitas.com Descripción del puesto Nos encontramos en búsqueda de estudiantes de carreras de Ing. en Informática, Ing. en Sistemas de Información o carreras afines, para realizar una pasantía en nuestra área de Data Engineering. Responsabilidades Entre Sus Principales Responsabilidades Se Encontrarán Colaborar con los distintos desarrollos del equipo utilizando principalmente Python, SQL y el stack de GCP, con foco en BigQuery, Cloud Run, Cloud Storage, Vertex AI, Pub/Sub, Dataflow, entre otros. Participar en el desarrollo de soluciones con IA generativa: consultas a modelos Gemini vía Vertex AI, agentes (ADK), servidores MCP y automatización del análisis de datos no estructurados, como textos y piezas creativas. Contribuir con el equipo en el desarrollo y mantenimiento de pipelines de datos y procesos ETL mediante frameworks como Airflow, Workflows y Dataform. Incorporar nuevas fuentes de datos a partir de archivos externos, bases de datos y AP"
     },
     {
+      "titulo": "Junior DevOps Engineer",
+      "empresa": "Formulated Automation",
+      "ubicacion": "Buenos Aires y alrededores",
+      "enlace": "https://ar.linkedin.com/jobs/view/junior-devops-engineer-at-formulated-automation-4500105173",
+      "fecha": "2026-12-11",
+      "fuente": "LinkedIn",
+      "keyword": "Pasantía sistemas",
+      "es_remoto": true,
+      "afinidad": 70,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
+        "− Publicación en inglés",
+        "✓ Tu stack: Back End"
+      ],
+      "techs": [
+        "Back End"
+      ],
+      "primera_vez": "2026-12-11",
+      "descripcion": "Hi there! 👋 South is partnering with a U.S.-based company to hire a Junior DevOps Engineer. This is a remote contractor position open to professionals based in Latin America. How To Apply Submit your CV in English. Include a short video introduction (2 minutes max) via Loom or a similar platform. Our process South uses AI tools to support the review of applications. All hiring decisions are made by our recruitment team. The use of AI tools during interviews is not permitted. Finalists may be asked for professional references and to update their LinkedIn profile. About The Role We are looking for a hands-on DevOps / Deployment Engineer to support our AI agent development team. You'll work closely with the BizOps Engineer to review code changes, manage deployments, troubleshoot technical issues, and help keep our production systems running reliably. This is a junior-to-mid-level opportunity for someone who has shipped tested code to production, enjoys debugging problems, and is comfortable using AI coding tools in their daily workflow. Responsibilities Review pull requests across our AI agent repositories and approve changes that meet quality and reliability standards. Run deployments and ensure changes are released safely to production. Troubleshoot failed builds, broken deployments, and production issues. Investigate logs, identify root causes, and implement or coordinate fixes. Use AI coding agents such as Claude Code and OpenAI Codex to support daily development and debugging. Collaborate with the BizOps to maintain code quality, improve deployment workflows, and ensure system reliability. Requirements Experience shipping tested code that runs in production. Hands-on experience troubleshooting broken builds, failed deployments, or production issues. Comfortable review"
+    },
+    {
       "titulo": "Desarrollador/a Full Stack | Proyectos 2027",
       "empresa": "DirMOD",
       "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
@@ -268,31 +288,6 @@
       ],
       "techs": [],
       "primera_vez": "2026-12-08"
-    },
-    {
-      "titulo": "Principal Full Stack Developer",
-      "empresa": "The Ritz-Carlton Yacht Collection",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/principal-full-stack-developer-at-the-ritz-carlton-yacht-collection-4465771807",
-      "fecha": "2026-12-10",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador web",
-      "es_remoto": true,
-      "afinidad": 66,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: Full Stack, React, Node.js, Front End, Back End"
-      ],
-      "techs": [
-        "Full Stack",
-        "React",
-        "Node.js",
-        "Front End",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-11",
-      "descripcion": "Join the Ritz-Carlton Yacht Collection: Where Every Voyage is a Symphony of Luxury Embark on an extraordinary journey with the Ritz-Carlton Yacht Collection, an exquisite extension of the renowned Ritz-Carlton brand, dedicated to redefining ultra-luxury hospitality at sea. As a \"Lady or Gentleman\" of our esteemed team, you'll be entrusted with the art of delivering the impeccable \"Gold Standards\" that have made the Ritz-Carlton an epitome of excellence across the globe. The Essence of Excellence: The Gold Standards The Gold Standards are the bedrock of the Ritz-Carlton experience, setting us apart in the industry and establishing a legacy of unparalleled service. These standards embody the values and culture that define our brand, and serve as the compass guiding our every endeavor. The Employee Promise At The Ritz-Carlton, our Ladies & Gentlemen are the most important resource in our service commitment to each other and our guests. By applying the principles of trust, honesty, respect, integrity, and commitment, we empower and nurture talent to the benefit of each individual and the company. The Ritz-Carlton fosters a culture where all are valued, quality of life is enhanced, individual aspirations are fulfilled, and The Ritz-Carlton Mystique is strengthened. Join us on a journey where every day is a testament to the highest standard of luxury and service. Apply now and be part of an unparalleled legacy in hospitality. Position: Principal Full Stack Developer Location: CABA, Buenos Aires, Argentina Candidate must be within local travel distance to Buenos Aires, Argentina. The role will begin as remote until we find a co-working space in CABA, Buenos Aires. Key Responsibilities Define and maintain the technical architecture for all guest-facing digital platforms, includ"
     },
     {
       "titulo": "Pasantía en Propuestas para Sistemas de Potencia",
@@ -547,7 +542,7 @@
       "empresa": "C&S informática s.a.",
       "ubicacion": "4,1",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-sap-successfactors-integrations-en-san-nicolas-C86FBB4FAC31F56261373E686DCF3405",
-      "fecha": "Hace 5 días",
+      "fecha": "Hace 6 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 57,
@@ -590,7 +585,7 @@
       "empresa": "ADN - Recursos Humanos",
       "ubicacion": "3,6",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21628-analista-de-soporte-it-hibrido-don-torcuarto-prov-buenos-aires-en-tigre-8D529DEE0873F44961373E686DCF3405",
-      "fecha": "Hace 4 días",
+      "fecha": "Hace 5 días",
       "fuente": "Computrabajo",
       "keyword": "React remoto",
       "afinidad": 57,
@@ -606,7 +601,7 @@
       "empresa": "Solans Hoteles",
       "ubicacion": "4,2",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-desarrollo-con-ia-y-seguridad-informatica-en-rosario-B6C30308CC58CB1061373E686DCF3405",
-      "fecha": "Hace 5 días",
+      "fecha": "Hace 6 días",
       "fuente": "Computrabajo",
       "keyword": "React remoto",
       "afinidad": 57,
@@ -616,6 +611,23 @@
       "es_remoto": true,
       "techs": [],
       "primera_vez": "2026-10-22"
+    },
+    {
+      "titulo": "Especialista en Aplicaciones e Implementación IT - Laboratorio Clínico",
+      "empresa": "bioMérieux",
+      "ubicacion": "Buenos Aires y alrededores",
+      "enlace": "https://ar.linkedin.com/jobs/view/especialista-en-aplicaciones-e-implementaci%C3%B3n-it-laboratorio-cl%C3%ADnico-at-biom%C3%A9rieux-4491295456",
+      "fecha": "2026-12-07",
+      "fuente": "LinkedIn",
+      "keyword": "Pasantía sistemas",
+      "es_remoto": true,
+      "afinidad": 57,
+      "motivos": [
+        "✓ Remoto"
+      ],
+      "techs": [],
+      "primera_vez": "2026-12-11",
+      "descripcion": "Especialista en Aplicaciones e Implementación IT – Laboratorio Clínico 📍 Olivos | Modalidad híbrida con foco en visitas a clientes + trabajo en oficina 1 Propósito Primario y objetivo General del Puesto : Desarrollar la implementación de las herramientas de Lab. Consultancy para lograr fidelizar y optimizar consumo de la base instalada o promover la utilización de las soluciones bMx tanto en clientes como en prospectos, de acuerdo a las oportunidades detectadas por el equipo de MKT y ventas, trabajando en forma alineada con la estrategia de la compañía y con el equipo Comercial. Implementar los proyectos de integración informática en clientes garantizando la maximización de la solución informática de bioMérieux en la Institución (información clínicamente relevante disponible en tiempo real); así como la automatización y la optimización de los procesos del Laboratorio. Siguiendo los lineamientos definidos por el/la Project Manager I.T y en forma alineada a la estrategia comercial. 2 Principales Responsabilidades Desarrollar los proyectos de Lab. consultancy en sus diferentes formatos ( Lab. Design, Lab Assesment, Evento Kaizen), teniendo como objetivo en el cliente o prospecto la mejora en su productividad a través del uso de la definición de un flujo de trabajo Lean, utilizando la herramienta TVO (Total Value Ownership) para optimizar la productividad del cliente y la disminución del T.A.T de sus resultados y definir los KPIs en los distintos proyecto implementados y dar seguimiento a los mismos con la periodicidad definida. Realizar las Pre - consultorías para la Implementación de la solución informática REAL Enterprise full . Implementar los Proyectos I.T (REAL & MYLA) , en clientes de acuerdo a los tiempos pactados y la normativa correspondiente Garantizar la impleme"
     },
     {
       "titulo": "Mobile Application Developer",
@@ -638,6 +650,28 @@
       ],
       "primera_vez": "2026-12-10",
       "descripcion": "At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world’s most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the same. Job Description Technical Skills & Experience Hands-on experience developing mobile applications using React Native and Node.js. Experience supporting mobile application development, testing, troubleshooting, and enhancements. Experience working within an onshore/offshore delivery model. Ability to collaborate effectively with cross-functional development teams. Soft Skills & Professional Attributes Strong communication skills, both verbal and written. Proactive, accountable, and willing to take ownership of responsibilities. Positive attitude, adaptability, and a willingness to learn. Strong interpersonal skills and ability to build relationships across teams. Comfortable communicating with technical and non-technical stakeholders. Team-oriented, collaborative, and receptive to feedback. Ideal Candidate Demonstrates an equal balance of technical proficiency and strong soft skills. Brings a team-first mindset, strong work ethic, and a commitment to delivering quality results. #LI-LB21 Job Description - Grade Specific Has more than a year of relevant work experience. Solid understanding of programming concepts, software design and software development principles. Consistently works to direction with minimal supervision, producing accurate and reliable results. Individuals ar"
+    },
+    {
+      "titulo": "Data Engineer",
+      "empresa": "MetLife Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/data-engineer-at-metlife-argentina-4501060494",
+      "fecha": "2026-12-10",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 55,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: SQL, Git"
+      ],
+      "techs": [
+        "SQL",
+        "Git"
+      ],
+      "primera_vez": "2026-12-11",
+      "descripcion": "En MetLife, los datos no son solo una herramienta: son un catalizador para el crecimiento. Como parte de nuestra organización de Datos y Análisis, obtendrás información confiable que impulse decisiones audaces, potencie experiencias personalizadas para los clientes y genere un impacto duradero en el negocio. Estamos construyendo el futuro de los datos: uno que se gestione de manera responsable, se desarrolle para ser escalable y se diseñe para el crecimiento. Cuando te unas a nosotros, no solo apoyarás al negocio, sino que lo potenciarás. Transformemos juntos la información en impacto y los datos en acción. The Opportunity El Ingeniero de Datos es responsable de construir, mantener y optimizar los pipelines de datos (ETL/ELT) que alimentan los análisis y la toma de decisiones del negocio, garantizando información confiable, de calidad y disponible a tiempo, y contribuyendo así al propósito de MetLife de construir un futuro más seguro para nuestros clientes, empleados y comunidades en el equipo regional de Data & Analytics del Centro de Excelencia de Buenos Aires, Argentina. Esta es una oportunidad para dar tus primeros pasos, o seguir creciendo, en ingeniería de datos junto a profesionales con experiencia, trabajando con tecnologías cloud modernas en proyectos de alcance regional que impactan directamente al negocio. Key Responsibilities Responsabilidades principales Desarrollar y mantener pipelines ETL/ELT eficientes y confiables, aplicando buenas prácticas de código en Python y SQL, bajo la guía de ingenieros con mayor experiencia. Utilizar herramientas de IA como Claude y GitHub Copilot para acelerar el desarrollo, la depuración, las pruebas y la documentación de código, validando siempre los resultados y cumpliendo las políticas de seguridad y gobierno de datos de M"
     },
     {
       "titulo": "Staff Software Engineer - Integrations",
@@ -683,6 +717,27 @@
       "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Opportunity Join our talent network and connect with U.S. clients for flexible, project-based development work as a Mid-Level Mobile Developer focused on both Android and iOS applications. You will integrate directly into our client's team and work alongside their existing designers and engineers on a daily basis. What We're Looking For 3+ years of professional experience developing native mobile applications. Intermediate English or higher is required. Advanced English is a plus. A bachelor's or technical degree in a related field is a plus, whether completed or in progress. Equivalent practical experience is equally welcome. Has built and shipped production native applications on both Android and iOS. Has written and delivered new production features for Android using Kotlin."
     },
     {
+      "titulo": "Principal Full Stack Developer",
+      "empresa": "The Ritz-Carlton Yacht Collection",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/principal-full-stack-developer-at-the-ritz-carlton-yacht-collection-4465771807",
+      "fecha": "2026-12-10",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador web",
+      "es_remoto": true,
+      "afinidad": 54,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: Full Stack",
+        "− Publicación en inglés"
+      ],
+      "techs": [
+        "Full Stack"
+      ],
+      "primera_vez": "2026-12-11",
+      "descripcion": "Join the Ritz-Carlton Yacht Collection: Where Every Voyage is a Symphony of Luxury Embark on an extraordinary journey with the Ritz-Carlton Yacht Collection, an exquisite extension of the renowned Ritz-Carlton brand, dedicated to redefining ultra-luxury hospitality at sea. As a \"Lady or Gentleman\" of our esteemed team, you'll be entrusted with the art of delivering the impeccable \"Gold Standards\" that have made the Ritz-Carlton an epitome of excellence across the globe. The Essence of Excellence: The Gold Standards The Gold Standards are the bedrock of the Ritz-Carlton experience, setting us apart in the industry and establishing a legacy of unparalleled service. These standards embody the values and culture that define our brand, and serve as the compass guiding our every endeavor. The Employee Promise At The Ritz-Carlton, our Ladies & Gentlemen are the most important resource in our service commitment to each other and our guests. By applying the principles of trust, honesty, respect, integrity, and commitment, we empower and nurture talent to the benefit of each individual and the company. The Ritz-Carlton fosters a culture where all are valued, quality of life is enhanced, individual aspirations are fulfilled, and The Ritz-Carlton Mystique is strengthened. Join us on a journey where every day is a testament to the highest standard of luxury and service. Apply now and be part of an unparalleled legacy in hospitality. Position: Principal Full Stack Developer Location: CABA, Buenos Aires, Argentina Candidate must be within local travel distance to Buenos Aires, Argentina. The role will begin as remote until we find a co-working space in CABA, Buenos Aires. Key Responsibilities Define and maintain the technical architecture for all guest-facing digital platforms, includ"
+    },
+    {
       "titulo": "Full Stack Java Engineer",
       "empresa": "Miratech",
       "ubicacion": "US Only",
@@ -702,30 +757,6 @@
         "Full Stack"
       ],
       "primera_vez": "2026-12-08"
-    },
-    {
-      "titulo": "Data Engineer",
-      "empresa": "MetLife Argentina",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/data-engineer-at-metlife-argentina-4501060494",
-      "fecha": "2026-12-10",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador Junior",
-      "es_remoto": true,
-      "afinidad": 53,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Medio tiempo",
-        "− Publicación en inglés",
-        "✓ Tu stack: SQL, Git",
-        "− Pide 2+ años de experiencia"
-      ],
-      "techs": [
-        "SQL",
-        "Git"
-      ],
-      "primera_vez": "2026-12-11",
-      "descripcion": "En MetLife, los datos no son solo una herramienta: son un catalizador para el crecimiento. Como parte de nuestra organización de Datos y Análisis, obtendrás información confiable que impulse decisiones audaces, potencie experiencias personalizadas para los clientes y genere un impacto duradero en el negocio. Estamos construyendo el futuro de los datos: uno que se gestione de manera responsable, se desarrolle para ser escalable y se diseñe para el crecimiento. Cuando te unas a nosotros, no solo apoyarás al negocio, sino que lo potenciarás. Transformemos juntos la información en impacto y los datos en acción. The Opportunity El Ingeniero de Datos es responsable de construir, mantener y optimizar los pipelines de datos (ETL/ELT) que alimentan los análisis y la toma de decisiones del negocio, garantizando información confiable, de calidad y disponible a tiempo, y contribuyendo así al propósito de MetLife de construir un futuro más seguro para nuestros clientes, empleados y comunidades en el equipo regional de Data & Analytics del Centro de Excelencia de Buenos Aires, Argentina. Esta es una oportunidad para dar tus primeros pasos, o seguir creciendo, en ingeniería de datos junto a profesionales con experiencia, trabajando con tecnologías cloud modernas en proyectos de alcance regional que impactan directamente al negocio. Key Responsibilities Responsabilidades principales Desarrollar y mantener pipelines ETL/ELT eficientes y confiables, aplicando buenas prácticas de código en Python y SQL, bajo la guía de ingenieros con mayor experiencia. Utilizar herramientas de IA como Claude y GitHub Copilot para acelerar el desarrollo, la depuración, las pruebas y la documentación de código, validando siempre los resultados y cumpliendo las políticas de seguridad y gobierno de datos de M"
     },
     {
       "titulo": "Software Engineer - Insights",
@@ -848,7 +879,7 @@
       "empresa": "Solans Hoteles",
       "ubicacion": "4,2",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-desarrollo-de-software-con-ia-en-rosario-C936288C622733ED61373E686DCF3405",
-      "fecha": "Hace 5 días",
+      "fecha": "Hace 6 días",
       "fuente": "Computrabajo",
       "keyword": "React remoto",
       "afinidad": 49,
@@ -859,24 +890,6 @@
       "es_remoto": true,
       "techs": [],
       "primera_vez": "2026-10-22"
-    },
-    {
-      "titulo": "Software Delivery Analyst - Orchestro",
-      "empresa": "McKinsey & Company",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/software-delivery-analyst-orchestro-at-mckinsey-company-4473500264",
-      "fecha": "2026-12-04",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 49,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés"
-      ],
-      "techs": [],
-      "primera_vez": "2026-12-07",
-      "descripcion": "Who You'll Work With Driving lasting impact and building long-term capabilities with our clients is not easy work. You are the kind of person who thrives in a high performance/high reward culture - doing hard things, picking yourself up when you stumble, and having the resilience to try another way forward. In return for your drive, determination, and curiosity, we'll provide the resources, mentorship, and opportunities you need to become a stronger leader faster than you ever thought possible. Your colleagues—at all levels—will invest deeply in your development, just as much as they invest in delivering exceptional results for clients. Every day, you'll receive apprenticeship, coaching, and exposure that will accelerate your growth in ways you won’t find anywhere else. When you join us, you will have: Continuous learning: Our learning and apprenticeship culture, backed by structured programs, is all about helping you grow while creating an environment where feedback is clear, actionable, and focused on your development. The real magic happens when you take the input from others to heart and embrace the fast-paced learning experience, owning your journey. A voice that matters: From day one, we value your ideas and contributions. You’ll make a tangible impact by offering innovative ideas and practical solutions, all while upholding our unwavering commitment to ethics and integrity. We not only encourage diverse perspectives, but they are critical in driving us toward the best possible outcomes. Global community: With colleagues across 65+ countries and over 100 different nationalities, our firm’s diversity fuels creativity and helps us come up with the best solutions for our clients. Plus, you’ll have the opportunity to learn from exceptional colleagues with diverse back"
     },
     {
       "titulo": "Desarrollador Mobile Flutter/Dart",
@@ -898,24 +911,6 @@
       ],
       "primera_vez": "2026-12-11",
       "descripcion": "📍 Buenos Aires, Argentina | Modalidad híbrida Nos encontramos en búsqueda de Desarrolladores Mobile Flutter/Dart con experiencia en el desarrollo de aplicaciones móviles multiplataforma, diseño de interfaces e integración con servicios backend. La posición tendrá como objetivo desarrollar aplicaciones móviles para Android e iOS, garantizando interfaces fluidas, eficientes y adaptables a diferentes dispositivos. Requisitos Entre 2 y 4 años de experiencia desarrollando aplicaciones móviles con Flutter y Dart. Dominio de Flutter y Dart. Conocimientos de Firebase y otras soluciones cloud para aplicaciones móviles. Familiaridad con Material Design y Cupertino para el diseño de interfaces de usuario. Experiencia en integración con APIs RESTful, GraphQL o gRPC. Experiencia en integración con servicios externos mediante APIs. Conocimientos de optimización de interfaces y rendimiento de aplicaciones móviles. Principales funciones y responsabilidades Desarrollar aplicaciones móviles multiplataforma para Android e iOS utilizando Flutter y Dart. Diseñar y optimizar interfaces de usuario fluidas y eficientes, adaptables a diferentes resoluciones y dispositivos. Integrar aplicaciones móviles con servicios backend mediante APIs RESTful, GraphQL o gRPC. Gestionar datos garantizando un alto rendimiento. Implementar integraciones con servicios externos a través de APIs. Modalidad: híbrida en Buenos Aires, Argentina. Si cumplís con los requisitos y estás buscando un nuevo desafío profesional, te invitamos a postularte!"
-    },
-    {
-      "titulo": "Especialista en Aplicaciones e Implementación IT - Laboratorio Clínico",
-      "empresa": "bioMérieux",
-      "ubicacion": "Buenos Aires y alrededores",
-      "enlace": "https://ar.linkedin.com/jobs/view/especialista-en-aplicaciones-e-implementaci%C3%B3n-it-laboratorio-cl%C3%ADnico-at-biom%C3%A9rieux-4491295456",
-      "fecha": "2026-12-07",
-      "fuente": "LinkedIn",
-      "keyword": "Pasantía sistemas",
-      "es_remoto": true,
-      "afinidad": 47,
-      "motivos": [
-        "✓ Remoto",
-        "− Pide inglés"
-      ],
-      "techs": [],
-      "primera_vez": "2026-12-11",
-      "descripcion": "Especialista en Aplicaciones e Implementación IT – Laboratorio Clínico 📍 Olivos | Modalidad híbrida con foco en visitas a clientes + trabajo en oficina 1 Propósito Primario y objetivo General del Puesto : Desarrollar la implementación de las herramientas de Lab. Consultancy para lograr fidelizar y optimizar consumo de la base instalada o promover la utilización de las soluciones bMx tanto en clientes como en prospectos, de acuerdo a las oportunidades detectadas por el equipo de MKT y ventas, trabajando en forma alineada con la estrategia de la compañía y con el equipo Comercial. Implementar los proyectos de integración informática en clientes garantizando la maximización de la solución informática de bioMérieux en la Institución (información clínicamente relevante disponible en tiempo real); así como la automatización y la optimización de los procesos del Laboratorio. Siguiendo los lineamientos definidos por el/la Project Manager I.T y en forma alineada a la estrategia comercial. 2 Principales Responsabilidades Desarrollar los proyectos de Lab. consultancy en sus diferentes formatos ( Lab. Design, Lab Assesment, Evento Kaizen), teniendo como objetivo en el cliente o prospecto la mejora en su productividad a través del uso de la definición de un flujo de trabajo Lean, utilizando la herramienta TVO (Total Value Ownership) para optimizar la productividad del cliente y la disminución del T.A.T de sus resultados y definir los KPIs en los distintos proyecto implementados y dar seguimiento a los mismos con la periodicidad definida. Realizar las Pre - consultorías para la Implementación de la solución informática REAL Enterprise full . Implementar los Proyectos I.T (REAL & MYLA) , en clientes de acuerdo a los tiempos pactados y la normativa correspondiente Garantizar la impleme"
     },
     {
       "titulo": "Integration Engineer (Node.js & Shopify) - Remote Work | REF#310865",
