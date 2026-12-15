@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T08:47:23.206090+00:00",
-  "total": 50,
+  "actualizado": "2026-12-15T07:08:00.233298+00:00",
+  "total": 49,
   "empleos": [
     {
       "titulo": "Desarrollador Full Stack",
@@ -90,6 +90,29 @@
       "descripcion": "Descripción de la empresa Publicis Groupe es hoy el segundo grupo de comunicación más grande del mundo, actualmente emplea a más de 100.000 profesionales presentes en más de 100 países. Publicis Groupe Argentina reúne varias marcas de agencias tanto de medios como creativas: Publicis, Zenith, Starcom, Spark, Digitas, Saatchi & Saatchi, Leo Burnett, Performics, Frubis, The Pub y Real. Descripción del puesto Nos encontramos en búsqueda de estudiantes de carreras de Ing. Industrial, Ing. Informática, Analítica Empresarial y Social, Gestión Empresarial o carreras afines, para realizar una pasantía en nuestra área de Data Analytics. Responsabilidades Utilización de herramientas técnicas de Analytics para administración y explotación de datos (Bases de Datos SQL, Excel, Google Analytics, Dashboards, etc.). Armado de reportes, dashboards, KPI’s y consolidación de datos. Interés en la investigación y aprendizaje permanente de nuevas herramientas y tecnologías. Cualificaciones Conocimiento/experiencia en manejo de Bases de Datos (pref. SQL Server) -modelado, normalización, enriquecimiento, etc. Herramientas de reporting y Business Analytics (Power BI, Tableau, Data Studio). Conocimientos de programación (Python, JavaScript, HTML). Manejo de Office. Conocimiento en marketing digital, web analytics (deseable). Conocimiento en desarrollo de Modelos de Inteligencia Artificial. Uso de herramientas para análisis web (Google Analytics, Omniture, etc.). Automatización de procesos manuales. Información adicional Que Te Ofrecemos Para Que Seas Parte Nuestro Equipo 📍 Lugar de trabajo Saavedra, CABA 💯 ModalidadFlex queremos que encuentres el balance entre tu vida personal y profesional, por eso trabajamos en modalidad híbrida.😎 🎂 CumpleOff te regalamos el día libre para que lo disfrutes com"
     },
     {
+      "titulo": "Junior DevOps (AI Agents)",
+      "empresa": "Formulated Automation",
+      "ubicacion": "Buenos Aires y alrededores",
+      "enlace": "https://ar.linkedin.com/jobs/view/junior-devops-ai-agents-at-formulated-automation-4500105173",
+      "fecha": "2026-12-11",
+      "fuente": "LinkedIn",
+      "keyword": "Pasantía sistemas",
+      "es_remoto": true,
+      "afinidad": 73,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
+        "− Publicación en inglés",
+        "✓ Tu stack: Git, Back End"
+      ],
+      "techs": [
+        "Git",
+        "Back End"
+      ],
+      "primera_vez": "2026-12-15",
+      "descripcion": "Hi there! 👋 South is partnering with a U.S.-based company to hire a Junior DevOps Engineer. This is a remote contractor position open to professionals based in Latin America. How To Apply Submit your CV in English. Include a short video introduction (2 minutes max) via Loom or a similar platform. Our process South uses AI tools to support the review of applications. All hiring decisions are made by our recruitment team. The use of AI tools during interviews is not permitted. Finalists may be asked for professional references and to update their LinkedIn profile. About The Role Our small consultancy partners with founder-led businesses. We build AI agents that do real work inside them, from bookkeeping to customer support. A human reviews every agent's work. The code behind the agents needs the same review. That is this job. You learn fast. We open dozens of pull requests a day across more than 20 repos. AI coding agents write most of them. Every day you see what AI code gets right and where it fails. Your care matters. A missed detail can reach a client's business. You're the one who catches it. Your lead teaches. You report to our engineering lead, who reviews your work and guides you. Month 1: you review pull requests on a few repos, and your lead spot-checks them. Month 2: you run deploys and first response on your own. Month 3: you own review and deploys on every repo. What You'll Do Review pull requests across our AI agent repos. Approve good work fast. Block risky work and say why. Watch deploys. When one fails, find the cause, then fix it or roll it back. Respond first when production breaks. Write a runbook for each deploy you touch, so the next person (or agent) can run it. Use AI coding tools daily, and check their work as your own. You'll fit if you Have ship"
+    },
+    {
       "titulo": "Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America",
       "empresa": "FullStack",
       "ubicacion": "Córdoba, Córdoba, Argentina",
@@ -151,29 +174,6 @@
       "primera_vez": "2026-12-03"
     },
     {
-      "titulo": "Full Stack Architect",
-      "empresa": "Empresa Confidencial",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/full-stack-architect-at-empresa-confidencial-4500190750",
-      "fecha": "2026-12-11",
-      "fuente": "LinkedIn",
-      "keyword": "React",
-      "es_remoto": true,
-      "afinidad": 71,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Tu stack: Full Stack, React, TypeScript, Front End"
-      ],
-      "techs": [
-        "Full Stack",
-        "React",
-        "TypeScript",
-        "Front End"
-      ],
-      "primera_vez": "2026-12-12",
-      "descripcion": "We are looking for a hands-on Full Stack Architect / Lead Developer to own the technical direction of a mortgage-technology platform for a US-based fintech startup. Reporting directly to the CEO, you will design and evolve the end-to-end architecture, lead a small development team, and continue to write production-grade code on a daily basis. The role is fully remote, open to candidates in any LATAM country, and follows Eastern Time (EST) working hours. 📋 Key Responsibilities Define, implement, and maintain the full stack architecture: Python services, GraphQL API, AWS infrastructure, and React/TypeScript front-end. Lead a development team by setting technical direction, breaking down tasks, conducting code reviews, and mentoring junior engineers while staying hands-on. Establish and enforce engineering standards covering coding practices, automated testing, CI/CD pipelines, security, observability, and responsible use of AI-assisted coding tools. Design and evolve the GraphQL schema and associated Python services that drive the borrower workflow. Translate loan-application data (URLA / Form 1003) to and from MISMO 3.4 XML for submission to Freddie Mac and Fannie Mae. Architect and own the IRS data-retrieval integration (e.g., Transcript Delivery System or IRS APIs) and map the returned data into the platform. Oversee OCR and document-processing pipelines that convert borrower documents into structured, verifiable data. Manage third-party integrations with GSEs, verification providers, and other data sources, leading certification activities as required. Act as the primary technical liaison for the CEO and other stakeholders, translating business priorities into a technical roadmap, making trade-off decisions, and communicating risks early. Ensure compliance, data integ"
-    },
-    {
       "titulo": "QA Engineer Intern (AI-Powered)",
       "empresa": "a1qa",
       "ubicacion": "Buenos Aires y alrededores",
@@ -196,11 +196,37 @@
       "descripcion": "About us a1qa is an independent software quality assurance provider with engineers worldwide. Many of them joined us with no commercial experience and built their careers here from the ground up. About the role You will join our in-house training center and grow into a QA engineer over a 4–5 month mentoring program, working alongside experienced engineers. What you will do - Complete a structured program covering functional testing, test design, and test automation with JavaScript or Java. - Practice on real project cases under the supervision of a dedicated mentor, with regular theory and practical assessments. - Use AI tools in day-to-day testing tasks from day one, and learn both their strengths and their limits. - After successfully completing the program and the final assessment, join our team as a full-time QA engineer on projects for international clients in the automotive, consumer goods, and other industries. What you need - A technical background in computer science, software engineering, or a related field - completed, in progress, or acquired through equivalent self-study. - JavaScript, Java, C# or Python at a junior developer level. - A solid grasp of Object-Oriented Programming fundamentals. - English at B1 level or above - Availability for 40 hours per week throughout the program. - Based in Buenos Aires. No prior commercial experience is required. What we offer - A clear path from academic or self-taught knowledge to professional engineering skills, with a mentor assigned to you personally. - An AI-first workflow and modern QA tooling from the first week. How to apply Apply through LinkedIn. In your application, please mention your field of study, the programming languages you have experience with, and your English level."
     },
     {
-      "titulo": "AI Full-Stack Engineer (Platform team)",
-      "empresa": "Improvado",
+      "titulo": "Fullstack Engineer",
+      "empresa": "Pasito",
       "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/ai-full-stack-engineer-platform-team-at-improvado-4501549164",
-      "fecha": "2026-12-11",
+      "enlace": "https://ar.linkedin.com/jobs/view/fullstack-engineer-at-pasito-4502245796",
+      "fecha": "2026-12-14",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador web",
+      "es_remoto": true,
+      "afinidad": 69,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: Full Stack, TypeScript, Node.js, SQL, Front End, Back End"
+      ],
+      "techs": [
+        "Full Stack",
+        "TypeScript",
+        "Node.js",
+        "SQL",
+        "Front End",
+        "Back End"
+      ],
+      "primera_vez": "2026-12-15",
+      "descripcion": "About Pasito Pasito is the AI workspace for employee benefits. We’re rethinking how group insurance and benefits are underwritten, delivered, used and measured - by the people who design them and the people who depend on them. Instead of static PDFs, disconnected systems, and manual workflows, Pasito brings plan design, payroll and benefits data, claims, and financial context into a single, AI‑native workspace that helps benefits actually work for the 178 million Americans who depend on this system. We don’t build for brokers, carriers and employers - we build with them. That collaboration shows up in everything we ship: AI agents that extract and structure plan data, tools that turn complexity into clarity for employees, and workflows that save carriers and consultants hundreds of hours per case. Today, Pasito supports many of the largest insurance carriers and brokers in the U.S. We’re backed by Y Combinator and Core Innovation Capital, and we’re growing quickly. We ship fast, iterate relentlessly, and care deeply about building systems that are accurate, scalable, and human. If you’re excited to work alongside exceptional operators and engineers, and apply AI in a legacy industry where precision and trust matter, Pasito is the place for you. The Role As a Full Stack Engineer at Pasito, you’ll build the product experiences and technical systems that help employees understand, elect, and use their benefits. You’ll work across frontend, backend, infrastructure, and AI-powered workflows to deliver polished, scalable web applications that improve health and financial outcomes for millions of families. As an early member of the engineering team, you’ll have real ownership and influence: shaping product architecture, defining engineering standards, prototyping new features,"
+    },
+    {
+      "titulo": "Full Stack Engineer",
+      "empresa": "Vertex Agility",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/full-stack-engineer-at-vertex-agility-4499972362",
+      "fecha": "2026-12-14",
       "fuente": "LinkedIn",
       "keyword": "React",
       "es_remoto": true,
@@ -208,18 +234,18 @@
       "motivos": [
         "✓ Remoto",
         "− Publicación en inglés",
-        "✓ Tu stack: Full Stack, React, TypeScript, Node.js, Front End, Back End"
+        "✓ Tu stack: Full Stack, React, Node.js, SQL, Front End, Back End"
       ],
       "techs": [
         "Full Stack",
         "React",
-        "TypeScript",
         "Node.js",
+        "SQL",
         "Front End",
         "Back End"
       ],
-      "primera_vez": "2026-12-12",
-      "descripcion": "Job Overview The Full-Stack Developer will join a small, AI-focused team at Improvado, working on core product features and AI agents within a complex, data-intensive marketing analytics SaaS platform. This role involves building and maintaining both backend and frontend components, improving system architecture for scalability and performance, and delivering reliable solutions that handle large volumes of data. The position offers strong ownership and high impact: you will influence technical and business decisions, collaborate closely with product owners, designers, and engineers, and take features end-to-end from idea to production. Improvado actively uses modern AI tools and technologies, providing opportunities to learn, experiment, and apply cutting-edge approaches while working in an Agile environment. Responsibilities Build and own full-stack features and services end to end (Python; TypeScript, Node.js, Next.js, React) Develop AI agents, scale them and keep them reliable Use AI tools every day (Claude Code, agentic coding) to ship faster Improve the platform's performance, scalability and reliability Write tests and keep code clean and well documented Work with UX and product on intuitive interfaces Do code reviews, debugging and Agile ceremonies Requirements 5+ years in software engineering, operating at a Senior+ or Principal IC level with end-to-end ownership of one or more core production services Tech stack: strong proficiency in Python (TypeScript is a plus) Deeply hands-on: you write production code daily and independently architect, build, and scale critical AI components AI-native workflow: you routinely run 10+ AI agents in parallel in your daily work to drive multiple tasks, implementations, and reviews simultaneously Strong technical judgment: you s"
+      "primera_vez": "2026-12-15",
+      "descripcion": "Full Stack Engineer | Python | FastAPI | Claude | MCP | React | Remote We’re hiring a Full Stack Engineer for an exciting project focused on building an AI-powered process improvement application that analyses organisational data and generates actionable recommendations. What You’ll Do: Build Python/FastAPI backend services, develop MCP servers, integrate Claude and LLM capabilities, and contribute to frontend development using React and Next.js. Work with Node.js and PostgreSQL while taking ownership of features from development to production. What You’ll Bring: Strong Python, FastAPI, MCP/Claude or LLM experience, and full-stack skills across React, Next.js and Node.js. PostgreSQL and testing experience are important. Azure, Entra ID/SSO and AI-assisted development are a plus. Interested? Let's connect! #Python #FastAPI #MCP #Claude #LLM #GenerativeAI #React #NextJS #NodeJS #PostgreSQL #AIEngineer #RemoteJobs"
     },
     {
       "titulo": "Entry Level Market Specialist ( Full Training Provide",
@@ -239,31 +265,6 @@
       ],
       "techs": [],
       "primera_vez": "2026-12-14"
-    },
-    {
-      "titulo": "Principal Full Stack Developer",
-      "empresa": "The Ritz-Carlton Yacht Collection",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/principal-full-stack-developer-at-the-ritz-carlton-yacht-collection-4465771807",
-      "fecha": "2026-12-10",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 66,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: Full Stack, React, Node.js, Front End, Back End"
-      ],
-      "techs": [
-        "Full Stack",
-        "React",
-        "Node.js",
-        "Front End",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-14",
-      "descripcion": "Join the Ritz-Carlton Yacht Collection: Where Every Voyage is a Symphony of Luxury Embark on an extraordinary journey with the Ritz-Carlton Yacht Collection, an exquisite extension of the renowned Ritz-Carlton brand, dedicated to redefining ultra-luxury hospitality at sea. As a \"Lady or Gentleman\" of our esteemed team, you'll be entrusted with the art of delivering the impeccable \"Gold Standards\" that have made the Ritz-Carlton an epitome of excellence across the globe. The Essence of Excellence: The Gold Standards The Gold Standards are the bedrock of the Ritz-Carlton experience, setting us apart in the industry and establishing a legacy of unparalleled service. These standards embody the values and culture that define our brand, and serve as the compass guiding our every endeavor. The Employee Promise At The Ritz-Carlton, our Ladies & Gentlemen are the most important resource in our service commitment to each other and our guests. By applying the principles of trust, honesty, respect, integrity, and commitment, we empower and nurture talent to the benefit of each individual and the company. The Ritz-Carlton fosters a culture where all are valued, quality of life is enhanced, individual aspirations are fulfilled, and The Ritz-Carlton Mystique is strengthened. Join us on a journey where every day is a testament to the highest standard of luxury and service. Apply now and be part of an unparalleled legacy in hospitality. Position: Principal Full Stack Developer Location: CABA, Buenos Aires, Argentina Candidate must be within local travel distance to Buenos Aires, Argentina. The role will begin as remote until we find a co-working space in CABA, Buenos Aires. Key Responsibilities Define and maintain the technical architecture for all guest-facing digital platforms, includ"
     },
     {
       "titulo": "Full Stack Engineer - Python & React - Remote - Latin America",
@@ -296,7 +297,7 @@
       "enlace": "https://ar.linkedin.com/jobs/view/full-stack-engineer-python-react-remote-latin-america-at-fullstack-4501391529",
       "fecha": "2026-12-11",
       "fuente": "LinkedIn",
-      "keyword": "Desarrollador web",
+      "keyword": "Full Stack",
       "es_remoto": true,
       "afinidad": 65,
       "motivos": [
@@ -312,50 +313,6 @@
       ],
       "primera_vez": "2026-12-12",
       "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Opportunity Join our talent network and connect with U.S. clients for flexible, project-based development work as a Full Stack Engineer working with Python, React, and Generative AI. You will integrate directly into our client's team and work alongside their existing designers and engineers on a daily basis. What We're Looking For 4+ years of professional software engineering experience building and shipping full-stack web applications. Intermediate English or higher is required. Advanced English is a plus. A bachelor's or technical degree in a related field is a plus, whether completed or in progress. Equivalent practical experience is equally welcome. Has designed, built, and maintained production backend services in Python. Production experience with Rust, Node.js, .NET, or "
-    },
-    {
-      "titulo": "Pasantía en Propuestas para Sistemas de Potencia",
-      "empresa": "Hitachi Energy",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/pasant%C3%ADa-en-propuestas-para-sistemas-de-potencia-at-hitachi-energy-4491276297",
-      "fecha": "2026-12-07",
-      "fuente": "LinkedIn",
-      "keyword": "Pasantía sistemas",
-      "es_remoto": true,
-      "afinidad": 65,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Ideal para empezar (trainee/jr/pasantía)",
-        "− Pide inglés"
-      ],
-      "techs": [],
-      "primera_vez": "2026-12-07",
-      "descripcion": "La Oportunidad Únete a Hitachi Energy y desarrolla tu experiencia en una de las áreas más estratégicas del negocio. Tendrás la oportunidad de colaborar en la preparación de propuestas técnicas y comerciales para proyectos del sector energético, participando en procesos que conectan la ingeniería con las necesidades de nuestros clientes. Formando la próxima generación de profesionales de energía en Argentina. Cómo Vas a Generar Impacto Apoyar la preparación de propuestas técnicas para clientes. Colaborar en la elaboración de propuestas comerciales. Participar en el análisis y preparación de costos. Apoyar la recopilación y organización de documentación técnica. Contribuir en la evaluación de especificaciones de proyectos. Colaborar con equipos de ventas e ingeniería. Utilizar herramientas digitales para optimizar procesos del área. Responsable por garantizar el cumplimiento de las normas, procedimientos y directrices internas y externas aplicables. Tu Perfil Estudiante de Ingeniería Eléctrica, Sistemas de Potencia o carreras afines. Conocimiento de sistemas eléctricos de potencia. Manejo de Microsoft Office. Conocimiento o interés en herramientas de Inteligencia Artificial será valorado. Inglés intermedio. Perfil curioso, comunicativo y con ganas de aprender. Más Sobre Nosotros En Hitachi Energy impulsamos la transición hacia un futuro energético más sostenible. Trabajamos con tecnologías innovadoras que ayudan a nuestros clientes a construir sistemas eléctricos más eficientes, confiables y resilientes. Aquí encontrarás un entorno colaborativo, oportunidades de aprendizaje continuo y proyectos con impacto real en la sociedad. Publication date : 2026-11-15"
-    },
-    {
-      "titulo": "Software Engineer",
-      "empresa": "AgileEngine",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-at-agileengine-4500189071",
-      "fecha": "2026-12-11",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador web",
-      "es_remoto": true,
-      "afinidad": 64,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: React, TypeScript, Full Stack, Front End, Back End"
-      ],
-      "techs": [
-        "React",
-        "TypeScript",
-        "Full Stack",
-        "Front End",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-12",
-      "descripcion": "About the Role We are looking for a Senior Full Stack Engineer to build and maintain reliable, scalable frontend and backend services and automation workflows, with a stronger focus on frontend development. The mandatory requirements are 5+ years of software engineering experience, strong React frontend and Java backend skills, UI/UX design skills, scalable data architecture and performance optimization, debugging skills, practical architectural judgment, and upper-intermediate English. What you will do Build and maintain frontend and backend services and automation workflows, using Java as the primary backend language, plus TypeScript/React on the frontend. Work within an agile sprint process backed by a JIRA backlog. Deliver with a strong execution focus in evolving, data-intensive environments. Collaborate effectively across the engineering team. Must haves 5+ years of software engineering experience. Strong frontend experience with React as the primary language, along with UI/UX design skills. Strong backend experience with Java as the primary language. Strong understanding of scalable data architecture and performance optimization. Strong debugging skills and practical architectural sense. Upper-intermediate English level. Nice to haves Experience integrating with component libraries. Experience working with UX designers or operationalizing UX-provided prototypes. Perks Growth without limits: build your skills through mentorship, internal TechTalks, challenging projects, and a dedicated annual learning budget Competitive compensation: get recognition that reflects your skills and impact, with regular performance and compensation reviews Flexibility: work 100% remotely with flexible hours that support focus, autonomy, and a healthy work rhythm Meaningful, modern pro"
     },
     {
       "titulo": "Full Stack Engineer",
@@ -405,7 +362,7 @@
       "empresa": "Confidencial",
       "ubicacion": "Belgrano, Capital Federal",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-back-end-en-belgrano-6ED1D17258C7AE0261373E686DCF3405",
-      "fecha": "Hace 2 días",
+      "fecha": "Hace 11 horas",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web remoto",
       "afinidad": 62,
@@ -444,30 +401,6 @@
       "descripcion": "About XBOW Build the future of offensive security with XBOW. Attackers are already using AI to move faster than defenders can react—we’re creating the platform that puts security ahead in the arms race. Our AI-powered system autonomously discovers, validates, and even exploits vulnerabilities, giving organizations proof-backed results in hours instead of weeks. Founded by Oege de Moor, creator of GitHub Copilot, and backed by Sequoia, Altimeter, and other leading investors, XBOW is applying cutting-edge AI to one of the world’s most urgent problems. In just over a year, our AI, built by a world-class AI team and legendary security researchers — has uncovered thousands of real-world zero-days across the software billions rely on, and achieved the #1 ranking on HackerOne’s global leaderboard. We’re a team of builders, hackers, and researchers who thrive on solving problems others think are impossible. If you want to push the boundaries of AI, reshape how security is done, and join the group defining this new era of defense — we’d love to talk. Your Role We’re looking for a Software Engineer who’s passionate about building reliable and high quality products with robust backend systems. In this role, you’ll design and implement end-to-end features across the stack: from React-based frontends and TypeScript APIs to backend services in Kotlin and Go, all deployed on AWS. You’ll be joining a small team of superstars that’s shipping quickly and operating with high trust. This is a role for someone who loves to own open-ended problems and figure things out—whether that’s designing seamless API contracts, optimizing database interactions, or building scalable systems that make powerful AI capabilities accessible. If you like being at the intersection of deep tech and real-world i"
     },
     {
-      "titulo": "FullStack Java + React Technical Leader - Trabajo Remoto",
-      "empresa": "BairesDev",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/fullstack-java-%2B-react-technical-leader-trabajo-remoto-at-bairesdev-4499342790",
-      "fecha": "2026-12-09",
-      "fuente": "LinkedIn",
-      "keyword": "React",
-      "es_remoto": true,
-      "afinidad": 61,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Tu stack: React, Full Stack, Front End, Back End",
-        "− Pide 15+ años de experiencia"
-      ],
-      "techs": [
-        "React",
-        "Full Stack",
-        "Front End",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-10",
-      "descripcion": "En BairesDev® llevamos 15 años liderando proyectos de tecnología para clientes como Google, Rolls-Royce y las startups más innovadoras de Silicon Valley. Actualmente, contamos con un equipo de 4000 profesionales conformado por el top 1% de la industria trabajando de forma remota desde más de 50 países. Al postularte a esta vacante, estarás dando el primer paso en un proceso que va más allá de lo convencional: Buscaremos conocer en profundidad tus habilidades, intereses y expectativas con el objetivo de realizar una búsqueda personalizada y encontrar el rol ideal para ti en BairesDev. FullStack Java + React Technical Leader en BairesDev Buscamos un Technical Leader de Java para aportar valor al equipo de desarrollo proponiendo soluciones innovadoras. Tendrás la oportunidad de participar en el diseño de arquitecturas cloud basadas en servicios distribuidos, aprovechando tu profundo conocimiento de patrones de desarrollo y arquitecturas Java. Tu experiencia con tecnologías de monitoreo y alertas, combinada con la experticia en integración continua y revisión de código, será esencial. Este rol requiere experiencia comprobada liderando equipos en entornos tecnológicos complejos. Qué Harás: - Liderar el diseño e implementación de arquitecturas cloud basadas en servicios distribuidos. - Ser dueño técnico de diferentes módulos de la plataforma, incluyendo diseño, desarrollo e integración. - Diseñar y escribir código limpio y robusto tanto para componentes backend (Java) como frontend (React). - Implementar arquitecturas y tecnologías de monitoreo y alertas. - Liderar procesos de integración continua y prácticas de revisión de código. - Proporcionar liderazgo técnico y mentoría a los miembros del equipo. - Realizar investigación y desarrollo para evaluar nuevas tecnologías y com"
-    },
-    {
       "titulo": "Fullstack Software Engineer",
       "empresa": "Avature",
       "ubicacion": "Argentina",
@@ -491,51 +424,11 @@
       "descripcion": "Position available for candidates based in La Plata, Bahía Blanca, CABA, Córdoba, Rosario, or Mendoza. Our Software Engineers play the lead Avature's success, using their analytical and technical skills (and above all, their enthusiasm) to tackle the complex problems of a feature-rich yet user friendly enterprise application, driving forward the growth of a product used by thousands of users every day. Your Challenges And Objectives Achieve a rounded knowledge of our platform by understanding the complex interaction of a wide range of areas and services, from network layer to final user. Work on a product that involves several computer science areas, such as highly available and performant systems, top-notch security standards, and intuitive user interface design. Build a highly flexible platform which allows users to customize it through tailored configurations and UI options. Learn, collaborate with different teams and grow while tackling complex technical challenges in a fun and encouraging working environment. Your Day-to-day Activities Work with the Product Team on functional specifications of features (specs): interpret and analyze, but also give feedback for them. Design and implement the code for the feature, covering both frontend and backend development. Perform technical analysis of existing code and perform refactors to improve code quality. Perform code review. Promote and apply best practices during the entire development process, from the very early stages of technical analysis and design of solutions, to the monitoring in production. About You Work experience in software development, with expertise in both frontend and backend. Superior analytical/troubleshooting skills. Expertise in data structures, algorithms, and complexity analysis. Fluency in OOP pr"
     },
     {
-      "titulo": "Staff Software Engineer - Integrations",
-      "empresa": "Telepatia",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/staff-software-engineer-integrations-at-telepatia-4498461019",
-      "fecha": "2026-12-07",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 58,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: TypeScript, Node.js, Back End"
-      ],
-      "techs": [
-        "TypeScript",
-        "Node.js",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-07",
-      "descripcion": "Why Telepatia Telepatia builds real-time AI products for healthcare — medical transcription, clinical record generation, and EMR integrations across Colombia, Brazil, Mexico, Chile, and Argentina. Our integrations layer is the nervous system connecting hospitals, clinics, and EHR systems to our platform. We need someone who can design, build, and own complex integration systems where reliability directly impacts clinical workflows. This person won't just execute tasks — they'll shape how the team thinks and builds. Reliability here has real-world consequences for clinical teams. What You'll Do Map, don't pack — Look at complex, undocumented systems and build a clear mental model from first principles, not just from specs handed to you Tackle high-impact technical challenges — Architect resilient bi-directional ingestion pipelines connecting legacy clinic EHRs (via HL7/FHIR, REST, and custom protocols) to Telepatia's real-time AI transcription engine, ensuring zero data loss during network drops across regional healthcare centers Move with high agency — Don't wait to be unblocked. Hit a wall? Find a way around it, document the decision, and keep the team informed Own production and performance — Build scalable microservices capable of handling peak shift sync bursts, write detailed operational runbooks, debug low-latency queueing bottlenecks, and stand behind your code in production Mentor actively — Raise the floor of the team through meaningful code reviews and explaining the why, not just the what Engage with open source — Read source code to debug issues, contribute patches, and build thoughtfully on top of OSS What you have Experience 5+ years of hands-on backend engineering experience Must-have skills Node.js · TypeScript · Python · REST API design · GraphQL API de"
-    },
-    {
-      "titulo": "Data & Visualization Consultant",
-      "empresa": "AlixPartners",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/data-visualization-consultant-at-alixpartners-4378941459",
-      "fecha": "2026-12-08",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador Junior",
-      "es_remoto": true,
-      "afinidad": 57,
-      "motivos": [
-        "✓ Remoto"
-      ],
-      "techs": [],
-      "primera_vez": "2026-12-10",
-      "descripcion": "At AlixPartners, we solve the most complex and critical challenges by moving quickly from analysis to action when it really matters; creating value that has a lasting impact on companies, their people, and the communities they serve. By understanding, respecting, and honoring the needs of our employees, clients, and communities, AlixPartners actively promotes an inclusive environment. We strongly believe in the value that diversity brings to our experiences and are committed to the perpetual enhancements of initiatives, policies, and practices. We hold ourselves accountable by providing the space for authenticity, growth, and equity for everyone. AlixPartners has embraced a hybrid work model to provide flexibility and support our employees’ work-life integration. Our hybrid model combines a mix of in-person (at client site or AlixPartners office) and remote working. Travel is part of this position, but the frequency may vary based on client, team, and individual circumstances. What You’ll Do Are you passionate about a future that exceeds your expectations? Here, at AlixPartners your passion becomes your career. We work in smaller and more senior teams that bring deep industry and functional knowledge to our clients. You will sit shoulder-to-shoulder with owners, boards, and CEOs to address the issues that sit at the top of their agendas - and often become front-page news. If you join our practice, you will work with financially secure, under-performing and distressed companies across a variety of urgent, high impact situations. Our elite professionals are recognized experts in their respective fields, bringing to bear their skills and experience to craft measurable, improved outcomes for our clients. In this role, you will have the chance to create ETL workflows, script"
-    },
-    {
       "titulo": "Desarrollador .net",
       "empresa": "BrickellPay",
       "ubicacion": "Palermo, Capital Federal",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-net-junior-c-blazor-azure-en-palermo-D46411A25F7D45C361373E686DCF3405",
-      "fecha": "Hace 2 días",
+      "fecha": "Hace 3 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador Junior",
       "afinidad": 57,
@@ -551,7 +444,7 @@
       "empresa": "ON CITY",
       "ubicacion": "Santa Fe, Santa Fe",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-on-city-selecciona-desarrollador-rpa-en-santa-fe-5DDFEFD5BBDEDD9961373E686DCF3405",
-      "fecha": "Hace 2 días",
+      "fecha": "Hace 3 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador Junior",
       "afinidad": 57,
@@ -561,6 +454,33 @@
       "es_remoto": true,
       "techs": [],
       "primera_vez": "2026-12-12"
+    },
+    {
+      "titulo": "Full Stack Developer (Go) - Remote Work | REF#311491",
+      "empresa": "BairesDev",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/full-stack-developer-go-remote-work-ref%23311491-at-bairesdev-4497011625",
+      "fecha": "2026-12-09",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador web",
+      "es_remoto": true,
+      "afinidad": 57,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: Full Stack, React, TypeScript, SQL, Front End, Back End",
+        "− Pide 15+ años de experiencia"
+      ],
+      "techs": [
+        "Full Stack",
+        "React",
+        "TypeScript",
+        "SQL",
+        "Front End",
+        "Back End"
+      ],
+      "primera_vez": "2026-12-09",
+      "descripcion": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. As a Full Stack Developer specializing in Go, you will design and develop high-performance applications by combining robust backend services with modern frontend frameworks. You will integrate scalable server-side logic with responsive user interfaces to deliver seamless end-to-end digital experiences. What You'll Do Design and implement scalable backend services and APIs using Go. Develop responsive and interactive frontend components using React and TypeScript. Architect and manage efficient data storage solutions using PostgreSQL. Create and maintain high-performance communication layers using REST and gRPC. Containerize applications using Docker and ensure they are ready for deployment in Kubernetes environments. Optimize application performance and ensure high availability across the entire stack. What We Are Looking For 4+ years of experience in Full Stack Development with a focus on Go and React. Proven expertise building backend services using Go and frontend interfaces with React and TypeScript. Solid understanding of REST and gRPC for efficient microservices communication. Hands-on experience with PostgreSQL and containerization tools like Docker. Familiarity with Kubernetes for deploying and managing sca"
     },
     {
       "titulo": "Full Stack Engineer",
@@ -617,38 +537,11 @@
       "primera_vez": "2026-12-14"
     },
     {
-      "titulo": "Full Stack Developer (Go) - Remote Work | REF#311491",
-      "empresa": "BairesDev",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/full-stack-developer-go-remote-work-ref%23311491-at-bairesdev-4497011625",
-      "fecha": "2026-12-09",
-      "fuente": "LinkedIn",
-      "keyword": "Full Stack",
-      "es_remoto": true,
-      "afinidad": 57,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: Full Stack, React, TypeScript, SQL, Front End, Back End",
-        "− Pide 15+ años de experiencia"
-      ],
-      "techs": [
-        "Full Stack",
-        "React",
-        "TypeScript",
-        "SQL",
-        "Front End",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-09",
-      "descripcion": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. As a Full Stack Developer specializing in Go, you will design and develop high-performance applications by combining robust backend services with modern frontend frameworks. You will integrate scalable server-side logic with responsive user interfaces to deliver seamless end-to-end digital experiences. What You'll Do Design and implement scalable backend services and APIs using Go. Develop responsive and interactive frontend components using React and TypeScript. Architect and manage efficient data storage solutions using PostgreSQL. Create and maintain high-performance communication layers using REST and gRPC. Containerize applications using Docker and ensure they are ready for deployment in Kubernetes environments. Optimize application performance and ensure high availability across the entire stack. What We Are Looking For 4+ years of experience in Full Stack Development with a focus on Go and React. Proven expertise building backend services using Go and frontend interfaces with React and TypeScript. Solid understanding of REST and gRPC for efficient microservices communication. Hands-on experience with PostgreSQL and containerization tools like Docker. Familiarity with Kubernetes for deploying and managing sca"
-    },
-    {
       "titulo": "Ref. 21628: Analista de Soporte IT",
       "empresa": "ADN - Recursos Humanos",
       "ubicacion": "3,6",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21628-analista-de-soporte-it-hibrido-don-torcuarto-prov-buenos-aires-en-tigre-8D529DEE0873F44961373E686DCF3405",
-      "fecha": "Hace 1 hora",
+      "fecha": "Hace 23 horas",
       "fuente": "Computrabajo",
       "keyword": "React remoto",
       "afinidad": 57,
@@ -691,6 +584,28 @@
       "techs": [],
       "primera_vez": "2026-12-12",
       "descripcion": "Job Description Acerca de Abbott Abbott es líder mundial en cuidado de la salud, que crea ciencia innovadora para mejorar la salud de las personas. Siempre estamos mirando hacia el futuro, anticipando cambios en la ciencia y la tecnología médica. Trabajando en Abbott En Abbott, puedes hacer un trabajo que importa, crecer y aprender, cuidar de ti mismo y de tu familia, ser verdaderamente quién eres y vivir una vida plena. Tendrás acceso a : Desarrollo profesional con una empresa internacional donde podrás hacer crecer la carrera que sueñas. Una compañía reconocida como mejor lugar para trabajar en docenas de países alrededor del mundo y nombrada una de las empresas más admiradas del mundo por Fortune. Una compañía que es reconocida como una de las mejores compañías grandes para trabajar, así como un mejor lugar para trabajar para la diversidad, las madres trabajadoras, mujeres ejecutivas y científicas. La Oportunidad Esta posición está ubicada en nuestras oficinas de Puerto Madero, Buenos Aires, Argentina para la división de ADD. Estamos potenciando la toma de decisiones médicas y económicas más inteligentes para ayudar a transformar la manera en que las personas manejan su salud en todas las etapas de la vida. Cada día se realizan más de 10 millones de pruebas con los instrumentos de diagnóstico de Abbott, proporcionando resultados de laboratorio para millones de personas. Abbott Molecular es líder en diagnóstico molecular y análisis de ADN, ARN y proteínas a nivel molecular. Nuestro portafolio de Punto de Atención (POC – Point of Care) para el diagnóstico abarca áreas de salud claves y terapéuticas, incluyendo infecciones, enfermedades cardiometabólicas, informática y toxicología. Nuestras soluciones de diagnóstico se utilizan en hospitales, laboratorios y clínicas de "
+    },
+    {
+      "titulo": "Java Backend Developer with MSL",
+      "empresa": "Ampstek",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/java-backend-developer-with-msl-at-ampstek-4501254659",
+      "fecha": "2026-12-14",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 57,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: Back End, Git"
+      ],
+      "techs": [
+        "Back End",
+        "Git"
+      ],
+      "primera_vez": "2026-12-15",
+      "descripcion": "Role : Java Backend Developer with MSL Location : Argentina (Remote) Job Description: Role: MSL – Mobile Software Engineer Required Experience: Strong Java development experience Primary Skill: Java Training: Kotlin (provided as part of onboarding) Job Summary We are looking for a strong Java developer to join our team as an MSL. Candidates with solid Java programming fundamentals, object-oriented programming concepts, and software development experience are encouraged to apply. The selected candidate will receive training in Kotlin and will be expected to transition to Kotlin-based development as part of the role. Key Responsibilities Develop, maintain, and enhance mobile application features. Apply strong Java programming skills to build reliable and scalable software solutions. Understand and implement object-oriented programming principles and design patterns. Work with the development team to understand requirements and deliver quality solutions. Debug, troubleshoot, and resolve technical issues. Learn and adopt Kotlin for application development through structured training. Write clean, maintainable, and efficient code. Participate in code reviews, testing, and development activities. Required Skills Strong hands-on experience in Java programming. Good understanding of OOP concepts, data structures, and collections. Knowledge of exception handling, multithreading, and core Java concepts. Understanding of software development principles and design patterns. Good analytical, logical reasoning, and problem-solving skills. Willingness and ability to learn Kotlin. Good to Have Basic knowledge of Kotlin. Experience in Android or mobile application development. Familiarity with Git and software development tools. Understanding of REST APIs and application integration. Ca"
     },
     {
       "titulo": "Mobile Application Developer",
@@ -759,28 +674,113 @@
       "descripcion": "About The Role Design, build, and own complex healthcare integration systems (HL7/FHIR, REST, GraphQL) in Node.js, TypeScript, and Python at Telepatia. Why Telepatia Telepatia builds real-time AI products for healthcare: medical transcription, clinical record generation, and EMR integrations across Colombia, Brazil, Mexico, Chile, and Argentina. Our integrations layer is the nervous system connecting hospitals, clinics, and EHR systems to our platform. We need someone who can design, build, and own complex integration systems where reliability directly impacts clinical workflows. This person won't just execute tasks; they'll shape how the team thinks and builds. Reliability here has real-world consequences for clinical teams. What You'll Do Map, don't pack: Look at complex, undocumented systems and build a clear mental model from first principles, not just from specs handed to you Tackle high-impact technical challenges: Architect resilient bi-directional ingestion pipelines connecting legacy clinic EHRs (via HL7/FHIR, REST, and custom protocols) to Telepatia's real-time AI transcription engine, ensuring zero data loss during network drops across regional healthcare centers Move with high agency: Don't wait to be unblocked. Hit a wall? Find a way around it, document the decision, and keep the team informed Own production and performance: Build scalable microservices capable of handling peak shift sync bursts, write detailed operational runbooks, debug low-latency queueing bottlenecks, and stand behind your code in production Mentor actively: Raise the floor of the team through meaningful code reviews and explaining the why, not just the what Engage with open source: Read source code to debug issues, contribute patches, and build thoughtfully on top of OSS What You Have "
     },
     {
-      "titulo": "Chief Python Full-Stack Developer (JavaScript, ReactJS)",
-      "empresa": "EPAM Systems",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/chief-python-full-stack-developer-javascript-reactjs-at-epam-systems-4500901976",
-      "fecha": "2026-12-13",
+      "titulo": "Software Engineer (WordPress) ID105576",
+      "empresa": "AgileEngine",
+      "ubicacion": "Santiago del Estero, Santiago del Estero, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-wordpress-id105576-at-agileengine-4501249247",
+      "fecha": "2026-12-14",
       "fuente": "LinkedIn",
-      "keyword": "Full Stack",
+      "keyword": "Desarrollador Junior",
       "es_remoto": true,
-      "afinidad": 50,
+      "afinidad": 55,
       "motivos": [
         "✓ Remoto",
         "− Publicación en inglés",
-        "✓ Tu stack: JavaScript, Full Stack, Front End",
-        "− Pide 7+ años de experiencia"
+        "✓ Tu stack: JavaScript, Git"
       ],
       "techs": [
         "JavaScript",
-        "Full Stack",
-        "Front End"
+        "Git"
+      ],
+      "primera_vez": "2026-12-15",
+      "descripcion": "AgileEngine is an Inc. 5000 company that creates award-winning software for Fortune 500 brands and trailblazing startups across 17+ industries. We rank among the leaders in areas like application development and AI/ML, and our people-first culture has earned us multiple Best Place to Work awards. WHY JOIN US If you're looking for a place to grow, make an impact, and work with people who care, we'd love to meet you! ABOUT THE ROLE We are looking for a Software Engineer to maintain and build WordPress property marketing websites for a real estate technology company. The mandatory requirements are hands-on WordPress, HTML and CSS/SCSS, daily use of GitHub Copilot or similar AI coding tools, 1+ year with PHP and JavaScript, custom WordPress themes and the REST API, 8 hours of daily overlap with US Mountain Time (no after-hours or weekend on-call coverage is required), and an upper-intermediate English level. WHAT YOU WILL DO - Maintain and enhance existing WordPress websites, including legacy Timber/Twig themes, and build new sites using established components and plugins. - Implement responsive features that match approved designs, including custom content structures and WordPress REST API integrations. - Troubleshoot bugs, update dependencies, and propose practical improvements while keeping existing websites stable. - Use AI coding tools to accelerate development, refactoring, testing, and debugging, while reviewing and testing generated code for quality and security. - Improve SEO, WCAG AA accessibility, and Core Web Vitals while following SOC 2 security practices. MUST HAVES - 1+ years of hands-on experience with PHP, WordPress, HTML, CSS/SCSS, and JavaScript. - Experience building and maintaining custom WordPress themes, custom post types, taxonomies, and custom field"
+    },
+    {
+      "titulo": "Software Engineer (WordPress) ID105576",
+      "empresa": "AgileEngine",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-wordpress-id105576-at-agileengine-4501246159",
+      "fecha": "2026-12-14",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 55,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: JavaScript, Git"
+      ],
+      "techs": [
+        "JavaScript",
+        "Git"
+      ],
+      "primera_vez": "2026-12-15",
+      "descripcion": "AgileEngine is an Inc. 5000 company that creates award-winning software for Fortune 500 brands and trailblazing startups across 17+ industries. We rank among the leaders in areas like application development and AI/ML, and our people-first culture has earned us multiple Best Place to Work awards. WHY JOIN US If you're looking for a place to grow, make an impact, and work with people who care, we'd love to meet you! ABOUT THE ROLE We are looking for a Software Engineer to maintain and build WordPress property marketing websites for a real estate technology company. The mandatory requirements are hands-on WordPress, HTML and CSS/SCSS, daily use of GitHub Copilot or similar AI coding tools, 1+ year with PHP and JavaScript, custom WordPress themes and the REST API, 8 hours of daily overlap with US Mountain Time (no after-hours or weekend on-call coverage is required), and an upper-intermediate English level. WHAT YOU WILL DO - Maintain and enhance existing WordPress websites, including legacy Timber/Twig themes, and build new sites using established components and plugins. - Implement responsive features that match approved designs, including custom content structures and WordPress REST API integrations. - Troubleshoot bugs, update dependencies, and propose practical improvements while keeping existing websites stable. - Use AI coding tools to accelerate development, refactoring, testing, and debugging, while reviewing and testing generated code for quality and security. - Improve SEO, WCAG AA accessibility, and Core Web Vitals while following SOC 2 security practices. MUST HAVES - 1+ years of hands-on experience with PHP, WordPress, HTML, CSS/SCSS, and JavaScript. - Experience building and maintaining custom WordPress themes, custom post types, taxonomies, and custom field"
+    },
+    {
+      "titulo": "Software Engineer (WordPress) ID105576",
+      "empresa": "AgileEngine",
+      "ubicacion": "San Miguel de Tucumán, Tucumán, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-wordpress-id105576-at-agileengine-4501240567",
+      "fecha": "2026-12-14",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador web",
+      "es_remoto": true,
+      "afinidad": 55,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: JavaScript, Git"
+      ],
+      "techs": [
+        "JavaScript",
+        "Git"
+      ],
+      "primera_vez": "2026-12-15",
+      "descripcion": "AgileEngine is an Inc. 5000 company that creates award-winning software for Fortune 500 brands and trailblazing startups across 17+ industries. We rank among the leaders in areas like application development and AI/ML, and our people-first culture has earned us multiple Best Place to Work awards. WHY JOIN US If you're looking for a place to grow, make an impact, and work with people who care, we'd love to meet you! ABOUT THE ROLE We are looking for a Software Engineer to maintain and build WordPress property marketing websites for a real estate technology company. The mandatory requirements are hands-on WordPress, HTML and CSS/SCSS, daily use of GitHub Copilot or similar AI coding tools, 1+ year with PHP and JavaScript, custom WordPress themes and the REST API, 8 hours of daily overlap with US Mountain Time (no after-hours or weekend on-call coverage is required), and an upper-intermediate English level. WHAT YOU WILL DO - Maintain and enhance existing WordPress websites, including legacy Timber/Twig themes, and build new sites using established components and plugins. - Implement responsive features that match approved designs, including custom content structures and WordPress REST API integrations. - Troubleshoot bugs, update dependencies, and propose practical improvements while keeping existing websites stable. - Use AI coding tools to accelerate development, refactoring, testing, and debugging, while reviewing and testing generated code for quality and security. - Improve SEO, WCAG AA accessibility, and Core Web Vitals while following SOC 2 security practices. MUST HAVES - 1+ years of hands-on experience with PHP, WordPress, HTML, CSS/SCSS, and JavaScript. - Experience building and maintaining custom WordPress themes, custom post types, taxonomies, and custom field"
+    },
+    {
+      "titulo": "Software Engineer (WordPress) ID105576",
+      "empresa": "AgileEngine",
+      "ubicacion": "Mendoza, Mendoza, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-wordpress-id105576-at-agileengine-4501241531",
+      "fecha": "2026-12-14",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador web",
+      "es_remoto": true,
+      "afinidad": 55,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: JavaScript, Git"
+      ],
+      "techs": [
+        "JavaScript",
+        "Git"
+      ],
+      "primera_vez": "2026-12-15",
+      "descripcion": "AgileEngine is an Inc. 5000 company that creates award-winning software for Fortune 500 brands and trailblazing startups across 17+ industries. We rank among the leaders in areas like application development and AI/ML, and our people-first culture has earned us multiple Best Place to Work awards. WHY JOIN US If you're looking for a place to grow, make an impact, and work with people who care, we'd love to meet you! ABOUT THE ROLE We are looking for a Software Engineer to maintain and build WordPress property marketing websites for a real estate technology company. The mandatory requirements are hands-on WordPress, HTML and CSS/SCSS, daily use of GitHub Copilot or similar AI coding tools, 1+ year with PHP and JavaScript, custom WordPress themes and the REST API, 8 hours of daily overlap with US Mountain Time (no after-hours or weekend on-call coverage is required), and an upper-intermediate English level. WHAT YOU WILL DO - Maintain and enhance existing WordPress websites, including legacy Timber/Twig themes, and build new sites using established components and plugins. - Implement responsive features that match approved designs, including custom content structures and WordPress REST API integrations. - Troubleshoot bugs, update dependencies, and propose practical improvements while keeping existing websites stable. - Use AI coding tools to accelerate development, refactoring, testing, and debugging, while reviewing and testing generated code for quality and security. - Improve SEO, WCAG AA accessibility, and Core Web Vitals while following SOC 2 security practices. MUST HAVES - 1+ years of hands-on experience with PHP, WordPress, HTML, CSS/SCSS, and JavaScript. - Experience building and maintaining custom WordPress themes, custom post types, taxonomies, and custom field"
+    },
+    {
+      "titulo": "Principal Full Stack Developer",
+      "empresa": "The Ritz-Carlton Yacht Collection",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/principal-full-stack-developer-at-the-ritz-carlton-yacht-collection-4465771807",
+      "fecha": "2026-12-10",
+      "fuente": "LinkedIn",
+      "keyword": "Node.js",
+      "es_remoto": true,
+      "afinidad": 54,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: Full Stack",
+        "− Publicación en inglés"
+      ],
+      "techs": [
+        "Full Stack"
       ],
       "primera_vez": "2026-12-14",
-      "descripcion": "We're seeking a Chief Python Full-Stack Developer, skilled in JavaScript and ReactJS, to spearhead a Cloud Transformation initiative within the consumer goods sector. You'll take charge of full-stack engineering spanning multiple workstreams, fine-tune Microsoft Azure services, and connect complex APIs in support of scalable solutions. Apply today to join this impactful program. Responsibilities Steer the design, construction, and launch of full-stack applications built with Python, C#, and JavaScript Keep cross-functional teams synchronized around project goals and client expectations Fine-tune Microsoft Azure cloud services and infrastructure to boost performance and reliability Construct and maintain complex API integrations that power business processes and cloud transformation initiatives Promote clear dialogue between engineering teams and client representatives to clear blockers and sustain momentum Guide developers while reinforcing sound practices in software development and cloud architecture Drive continuous improvement by flagging technical risks and proposing workable solutions Requirements Substantial software development background, including at least 7 years in commercial delivery settings Proven leadership experience spanning a minimum of 2 years in a comparable capacity Advanced command of Python and C# for full-stack development and cloud service optimization Deep expertise designing and integrating complex APIs with a strong emphasis on scalability and performance Solid track record working with the Microsoft Azure cloud platform and its associated services Practical command of JavaScript and ReactJS supporting front-end development work Demonstrated history guiding and coordinating sizable teams (11-20 members) while working alongside client and int"
+      "descripcion": "Join the Ritz-Carlton Yacht Collection: Where Every Voyage is a Symphony of Luxury Embark on an extraordinary journey with the Ritz-Carlton Yacht Collection, an exquisite extension of the renowned Ritz-Carlton brand, dedicated to redefining ultra-luxury hospitality at sea. As a \"Lady or Gentleman\" of our esteemed team, you'll be entrusted with the art of delivering the impeccable \"Gold Standards\" that have made the Ritz-Carlton an epitome of excellence across the globe. The Essence of Excellence: The Gold Standards The Gold Standards are the bedrock of the Ritz-Carlton experience, setting us apart in the industry and establishing a legacy of unparalleled service. These standards embody the values and culture that define our brand, and serve as the compass guiding our every endeavor. The Employee Promise At The Ritz-Carlton, our Ladies & Gentlemen are the most important resource in our service commitment to each other and our guests. By applying the principles of trust, honesty, respect, integrity, and commitment, we empower and nurture talent to the benefit of each individual and the company. The Ritz-Carlton fosters a culture where all are valued, quality of life is enhanced, individual aspirations are fulfilled, and The Ritz-Carlton Mystique is strengthened. Join us on a journey where every day is a testament to the highest standard of luxury and service. Apply now and be part of an unparalleled legacy in hospitality. Position: Principal Full Stack Developer Location: CABA, Buenos Aires, Argentina Candidate must be within local travel distance to Buenos Aires, Argentina. The role will begin as remote until we find a co-working space in CABA, Buenos Aires. Key Responsibilities Define and maintain the technical architecture for all guest-facing digital platforms, includ"
     },
     {
       "titulo": "Software Engineer",
@@ -837,54 +837,11 @@
       "descripcion": "WHY THIS ROLE IS IMPORTANT TO US As financial markets continue to evolve, the accuracy and reliability of risk analytics become increasingly important for our clients. To support our continued global growth, we are looking for a Software Engineer with financial domain expertise to join our Quality Assurance team. In this role, you will contribute to the quality and reliability of our Multi-Asset Class Risk Analytics platform by validating complex financial calculations, testing analytical models, and ensuring the correctness of valuation methodologies across a wide range of financial instruments. You will work closely with quantitative researchers, developers, product managers, and clients in an international and highly collaborative environment. This position offers a valuable opportunity to deepen your knowledge of financial analytics, risk modelling, and modern software development practices while contributing to solutions used by leading financial institutions worldwide. What You Will Be Responsible For In your daily work, you will collaborate with your team to: Test and ensure the functionality and accuracy of the Multi-Asset Class Risk Analytics platform Verify valuation and risk analytics calculations for various asset classes, including Equities, Fixed Income products, Derivatives, and Exotic Instruments Collaborate with product, quantitative research, and development teams to validate new features, methodologies, and analytical models Investigate, reproduce, and analyze issues reported by clients related to quantitative calculations and analytics results Design and execute test plans, regression tests, in-sprint testing activities, and exploratory testing Ensure the quality, consistency, and reliability of analytical outputs across different environments and da"
     },
     {
-      "titulo": "Forward Deployed Engineer - Software Engineer - Argentina",
-      "empresa": "ElevenLabs",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-software-engineer-argentina-at-elevenlabs-4475512814",
-      "fecha": "2026-12-09",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador Junior",
-      "es_remoto": true,
-      "afinidad": 49,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés"
-      ],
-      "techs": [],
-      "primera_vez": "2026-12-14",
-      "descripcion": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We Have Expanded From Voice Into Three Main Platforms ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative"
-    },
-    {
-      "titulo": "Web Developer (Svelte) - Remote Work",
-      "empresa": "BairesDev",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/web-developer-svelte-remote-work-at-bairesdev-4498620871",
-      "fecha": "2026-12-07",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador web",
-      "es_remoto": true,
-      "afinidad": 49,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: TypeScript, JavaScript, Front End, Back End",
-        "− Pide 15+ años de experiencia"
-      ],
-      "techs": [
-        "TypeScript",
-        "JavaScript",
-        "Front End",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-08",
-      "descripcion": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. Web Developer (Svelte) at BairesDev As a Web Developer specializing in Svelte, you will build high-performance, AI-driven frontend applications. You will connect sophisticated user interfaces with robust backend services, ensuring a seamless and reactive user experience using the SvelteKit ecosystem. What You'll Do: - Design and develop reactive frontend components and applications using Svelte and SvelteKit. - Implement type-safe application logic with TypeScript to ensure high code quality and maintainability. - Integrate frontend applications with backend systems using GraphQL or REST APIs. - Optimize application performance and streamline build processes utilizing Vite. - Ensure system stability and reliability through the implementation of comprehensive frontend testing. What we are looking for: - 4+ years of experience in Frontend Engineering or Web Development. - Proven expertise in building reactive web applications using Svelte and SvelteKit. - Strong proficiency in TypeScript and modern JavaScript (ES6+). - Experience integrating frontend applications with GraphQL or RESTful APIs. - Familiarity with frontend testing frameworks and build tools like Vite. - Advanced proficiency in English. How we do make yo"
-    },
-    {
       "titulo": "vendedor b2b de software",
       "empresa": "Aula Gestion",
       "ubicacion": "Córdoba, Córdoba",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedor-b2b-de-software-en-cordoba-EE559FAA05137D1761373E686DCF3405",
-      "fecha": "Hace 6 días",
+      "fecha": "Hace 7 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 49,
@@ -901,7 +858,7 @@
       "empresa": "Fluxion Sport",
       "ubicacion": "San Miguel, Buenos Aires-GBA",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-representante-comercial-de-software-a-comision-en-todo-el-pais-en-san-miguel-E1C8C620216B729361373E686DCF3405",
-      "fecha": "Hace 6 días",
+      "fecha": "Hace 7 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 49,
@@ -918,7 +875,7 @@
       "empresa": "Solans Hoteles",
       "ubicacion": "4,2",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-desarrollo-de-software-con-ia-en-rosario-C936288C622733ED61373E686DCF3405",
-      "fecha": "Ayer",
+      "fecha": "Hace 2 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web remoto",
       "afinidad": 49,
@@ -931,25 +888,29 @@
       "primera_vez": "2026-10-22"
     },
     {
-      "titulo": "Desarrolladores Mobile Flutter/Dart",
-      "empresa": "SMS Sudamérica",
+      "titulo": "Mobile Developer",
+      "empresa": "Empresa confidencial",
       "ubicacion": "Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/desarrolladores-mobile-flutter-dart-at-sms-sudam%C3%A9rica-4500543000",
-      "fecha": "2026-12-12",
+      "enlace": "https://ar.linkedin.com/jobs/view/mobile-developer-at-empresa-confidencial-4502210588",
+      "fecha": "2026-12-14",
       "fuente": "LinkedIn",
-      "keyword": "Desarrollador Junior",
+      "keyword": "React",
       "es_remoto": true,
-      "afinidad": 48,
+      "afinidad": 49,
       "motivos": [
         "✓ Remoto",
-        "✓ Tu stack: Back End",
-        "− Pide 4+ años de experiencia"
+        "− Publicación en inglés",
+        "✓ Tu stack: React, TypeScript, Git, Back End",
+        "− Pide 2+ años de experiencia"
       ],
       "techs": [
+        "React",
+        "TypeScript",
+        "Git",
         "Back End"
       ],
-      "primera_vez": "2026-12-12",
-      "descripcion": "Nos encontramos en búsqueda de Desarrolladores Mobile Flutter/Dart con experiencia en el desarrollo de aplicaciones móviles multiplataforma, diseño de interfaces e integración con servicios backend. La posición tendrá como objetivo desarrollar aplicaciones móviles para Android e iOS, garantizando interfaces fluidas, eficientes y adaptables a diferentes dispositivos. Requisitos Entre 2 y 4 años de experiencia desarrollando aplicaciones móviles con Flutter y Dart. Dominio de Flutter y Dart. Conocimientos de Firebase y otras soluciones cloud para aplicaciones móviles. Familiaridad con Material Design y Cupertino para el diseño de interfaces de usuario. Experiencia en integración con APIs RESTful, GraphQL o gRPC. Experiencia en integración con servicios externos mediante APIs. Conocimientos de optimización de interfaces y rendimiento de aplicaciones móviles. Principales funciones y responsabilidades Desarrollar aplicaciones móviles multiplataforma para Android e iOS utilizando Flutter y Dart. Diseñar y optimizar interfaces de usuario fluidas y eficientes, adaptables a diferentes resoluciones y dispositivos. Integrar aplicaciones móviles con servicios backend mediante APIs RESTful, GraphQL o gRPC. Gestionar datos garantizando un alto rendimiento. Implementar integraciones con servicios externos a través de APIs. Modalidad: híbrida en Buenos Aires, Argentina. Si cumplís con los requisitos y estás buscando un nuevo desafío profesional, te invitamos a postularte!"
+      "primera_vez": "2026-12-15",
+      "descripcion": "Estamos buscando un/a Mobile Developer Semi Senior (React Native) ¿Te gusta desarrollar aplicaciones que conectan tecnología con experiencias reales para las personas? Esta oportunidad puede interesarte. Una empresa del sector de movilidad está buscando sumar talento a su equipo de tecnología en Argentina. El reto: desarrollar y evolucionar una aplicación mobile para usuarios finales, integrando funcionalidades como mapas, pagos y tecnología QR. ¿Cuál será tu desafío? Desarrollar funcionalidades de punta a punta para iOS y Android. Colaborar con el equipo de Backend (.NET) en la definición e integración de APIs. Participar en decisiones técnicas y revisiones de código (Code Reviews). Asegurar la calidad de la aplicación mediante pruebas, monitoreo y publicación de nuevas versiones en las tiendas. Contribuir a la evolución de una aplicación que busca ofrecer una experiencia simple, funcional y confiable. ¿Qué experiencia buscamos? Al menos 2 años desarrollando aplicaciones con React Native y TypeScript en producción. Experiencia con Redux Toolkit, React Navigation y APIs REST con autenticación JWT. Conocimientos de arquitectura de software, principios SOLID y patrones de diseño. Manejo de Jest y React Native Testing Library. Experiencia publicando aplicaciones en App Store y Google Play. Buenas prácticas con Git, Pull Requests y Code Reviews. Inglés intermedio para consultar documentación técnica. ¡También suma si conocés de…! Expo/EAS, Firebase, mapas y geolocalización, integraciones de pago o wallets (especialmente Mercado Pago), seguridad mobile, Swift/Kotlin, Sentry, Amplitude y herramientas de CI/CD. Y un plus interesante: experiencia utilizando herramientas de IA para potenciar el desarrollo de software. ¿Por qué puede interesarte? Tendrás la oportunidad de integra"
     },
     {
       "titulo": "Integration Engineer (Node.js & Shopify) - Remote Work | REF#310865",
@@ -1017,6 +978,31 @@
       ],
       "primera_vez": "2026-12-08",
       "descripcion": "Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. The team Founded in 2011, Kraken is one of the world's longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients. The opportunity Consumer Growth helps customers get more value from the Kraken app. We improve how people discover relevant features, build confidence using them, and keep coming back. We work closely with Product, Design and Data to understand customer behavior, identify opportunities and test ideas. Our engineers help shape what we build. You’ll bring ideas to the table, challenge assumptions and own your work from the initial hypothesis through launch, measurement and iteration. Ship fast experiments, from a couple of days to a couple of weeks, to improve conversion and retention in the Kraken app. Find funnel drop-offs and turn them into testable ideas, then build, measure and iterate. Design, develop and maintain high-quality React Native features for our consumer mobile app. Help customers discover and adopt relevant features through improvements to customer journeys, incentives and A/B tests. Use AI to build quickly, then review and ship with a high quality bar. Deliver polished, user-friendly UI that makes the product feel great to use. Build for correctness, accessibility, performance and reliability, with testing appropriate to"
+    },
+    {
+      "titulo": "Salesforce Developer",
+      "empresa": "Acciona IT",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/salesforce-developer-at-acciona-it-4501253300",
+      "fecha": "2026-12-14",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 41,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Medio tiempo",
+        "− Piden otro stack (no JS/TS)",
+        "− Publicación en inglés",
+        "✓ Tu stack: SQL, Git",
+        "− Pide 1+ años de experiencia"
+      ],
+      "techs": [
+        "SQL",
+        "Git"
+      ],
+      "primera_vez": "2026-12-15",
+      "descripcion": "Hacer foco: Salesforce Developer con LWC, Apex, AgentForce y experiencia en Marketing Cloud de Salesforce, experiencia al menos de 1 año, mucho foco en soft skill Debe tener experiencia en Marketing Cloud (Puede ser con la parte de mas de taggeo, campañas etc). Salesforce Developer – Marketing Cloud & Data Cloud Position Summary We are seeking a Salesforce Developer with strong expertise in Salesforce Marketing Cloud and a solid understanding of Salesforce Data Cloud. As part of a global DevOps team, this role focuses on designing, configuring, developing, and supporting customer engagement capabilities, marketing automation solutions, and data activation processes. The ideal candidate combines hands-on development and configuration skills with a strong understanding of integrations, data structures, and customer engagement technologies. The role will primarily support Marketing Cloud initiatives while also contributing to Data Cloud implementations and ongoing platform evolution. Marketing Cloud Development & Configuration Configure and maintain Marketing Cloud solutions including Journey Builder, Automation Studio, Email Studio, Mobile Studio and CloudPages. Build and enhance customer journeys, automations and campaign execution processes. Develop and maintain reusable assets, templates and automation components. Troubleshoot and resolve platform issues related to campaigns, data flows and integrations. Data Cloud Development & Support Configure and maintain Data Cloud components including Data Streams, Data Models, Calculated Insights, Data Actions, Segmentation and Data Transforms. Support customer data activation and audience creation across marketing channels. Assist with troubleshooting data ingestion, identity resolution and activation processes. Contribute to D"
     },
     {
       "titulo": "Student Application Developer-SAP ABAP",
