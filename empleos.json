@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T04:34:12.895655+00:00",
+  "actualizado": "2026-12-16T09:00:46.984323+00:00",
   "total": 49,
   "empleos": [
     {
@@ -31,31 +31,23 @@
       "descripcion": "Buscamos sumar un/a Desarrollador Full Stack que participe activamente en el diseño, desarrollo y evolución de nuestras plataformas digitales, aportando tanto en la experiencia del usuario como en la robustez de nuestra arquitectura del lado del servidor. Vacante 100% presencial. 🎯 Misión del puesto Diseñar, desarrollar y mantener interfaces web modernas y servicios backend robustos, escalables y seguros. Tu objetivo será asegurar una integración fluida entre el frontend y el backend, garantizando una excelente experiencia de usuario y acompañando el crecimiento del ecosistema digital de la compañía. Requisitos 🛠️ Responsabilidades Desarrollo Frontend Diseñar y desarrollar interfaces web responsivas y escalables utilizando React. Desarrollo Backend Diseñar, desarrollar y mantener APIs REST y/o GraphQL utilizando NestJS / Node.js. Calidad de Código Escribir código limpio, modular, reusable y mantenible en TypeScript / JavaScript bajo arquitecturas limpias y patrones de diseño. Gestión de Datos Diseñar y gestionar bases de datos relacionales y no relacionales (PostgreSQL, MongoDB). Seguridad Implementar y homologar mecanismos de autenticación y autorización, aplicando buenas prácticas de seguridad. Optimización Optimizar la performance, accesibilidad, usabilidad y escalabilidad de todas las aplicaciones (Client y Server-side). Colaboración Trabajar de forma activa con los equipos de Producto para la definición e integración de nuevas funcionalidades. Mantenimiento Realizar pruebas, debugging, optimización de performance y mejora continua del producto. Requisitos ✅ Requisitos Excluyentes Experiencia comprobable desarrollando aplicaciones frontend con React (Hooks, Context API) y manejo de estado global (Redux, Zustand o similar). Experiencia comprobable en desarrollo backe"
     },
     {
-      "titulo": "Front End Engineer",
-      "empresa": "AspenView Technology Partners",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/front-end-engineer-at-aspenview-technology-partners-4502799588",
-      "fecha": "2026-12-16",
-      "fuente": "LinkedIn",
-      "keyword": "React",
-      "es_remoto": true,
-      "afinidad": 79,
+      "titulo": "Data Engineer / Developer, remoto internacional",
+      "empresa": "Consultores de Empresas",
+      "ubicacion": "4,2",
+      "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-data-engineer-developer-remoto-internacional-en-palermo-0914212FE727A8A261373E686DCF3405",
+      "fecha": "Hace 14 horas",
+      "fuente": "Computrabajo",
+      "keyword": "Desarrollador web",
+      "afinidad": 77,
       "motivos": [
         "✓ Remoto",
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
         "✓ Medio tiempo",
-        "− Publicación en inglés",
-        "✓ Tu stack: Front End, React, TypeScript, Node.js, JavaScript, Back End"
+        "− Publicación en inglés"
       ],
-      "techs": [
-        "Front End",
-        "React",
-        "TypeScript",
-        "Node.js",
-        "JavaScript",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-16",
-      "descripcion": "Build the Future with AspenView Technology Partners At AspenView, we are passionate about transforming the way organizations approach technology. We specialize in creating high-performing, nearshore IT teams to help North American clients innovate faster and more efficiently. As we continue to grow, we’re looking for exceptional people to join our team and help drive impactful change across industries. Why Join AspenView? At AspenView, we’re more than a nearshore IT partner, we’re a people-first, purpose-driven company that believes great culture drives great outcomes. We’re passionate about connecting talent and technology to deliver measurable value for clients, and meaningful career paths for our people. About The Role A fast-growing North American freight technology company is investing in the screens its freight teams, carriers and shippers use every day. As a Front-End Engineer, you will work on a large shared React codebase with Redux and GraphQL. The interfaces are dense: load boards, tracking views, pricing tools and queues where speed and clarity decide how much freight a person can move. The more experience you bring, the more of the front-end design you will own. What You Will Do Product Interfaces Build and evolve React screens for operations users: load boards, tracking views, pricing and work queues Work with back-end engineers on API contracts so the screens get the data they need Front-End Architecture Own state management and data fetching patterns (Redux and GraphQL today) Keep a large shared codebase healthy: component libraries, conventions, performance and accessibility Quality and Mentorship Set up and maintain front-end testing that the team trusts Review code and coach other engineers on front-end design Experience What You Bring 3+ years of pro"
+      "es_remoto": true,
+      "techs": [],
+      "primera_vez": "2026-12-16"
     },
     {
       "titulo": "EY - Base de Talentos: Junior de IT",
@@ -252,24 +244,6 @@
       ],
       "primera_vez": "2026-12-16",
       "descripcion": "Full Stack Engineer | Python | FastAPI | Claude | MCP | React | Remote We’re hiring a Full Stack Engineer for an exciting project focused on building an AI-powered process improvement application that analyses organisational data and generates actionable recommendations. What You’ll Do: Build Python/FastAPI backend services, develop MCP servers, integrate Claude and LLM capabilities, and contribute to frontend development using React and Next.js. Work with Node.js and PostgreSQL while taking ownership of features from development to production. What You’ll Bring: Strong Python, FastAPI, MCP/Claude or LLM experience, and full-stack skills across React, Next.js and Node.js. PostgreSQL and testing experience are important. Azure, Entra ID/SSO and AI-assisted development are a plus. Interested? Let's connect! #Python #FastAPI #MCP #Claude #LLM #GenerativeAI #React #NextJS #NodeJS #PostgreSQL #AIEngineer #RemoteJobs"
-    },
-    {
-      "titulo": "Data Engineer / Developer, remoto internacional",
-      "empresa": "Consultores de Empresas",
-      "ubicacion": "4,2",
-      "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-data-engineer-developer-remoto-internacional-en-palermo-0914212FE727A8A261373E686DCF3405",
-      "fecha": "Hace 9 horas",
-      "fuente": "Computrabajo",
-      "keyword": "Desarrollador web",
-      "afinidad": 67,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Ideal para empezar (trainee/jr/pasantía)",
-        "− Publicación en inglés"
-      ],
-      "es_remoto": true,
-      "techs": [],
-      "primera_vez": "2026-12-16"
     },
     {
       "titulo": "Junior DevOps (AI Agents)",
@@ -471,6 +445,29 @@
       "descripcion": "About Pasito Pasito is the AI workspace for employee benefits. We’re rethinking how group insurance and benefits are underwritten, delivered, used and measured - by the people who design them and the people who depend on them. Instead of static PDFs, disconnected systems, and manual workflows, Pasito brings plan design, payroll and benefits data, claims, and financial context into a single, AI‑native workspace that helps benefits actually work for the 178 million Americans who depend on this system. We don’t build for brokers, carriers and employers - we build with them. That collaboration shows up in everything we ship: AI agents that extract and structure plan data, tools that turn complexity into clarity for employees, and workflows that save carriers and consultants hundreds of hours per case. Today, Pasito supports many of the largest insurance carriers and brokers in the U.S. We’re backed by Y Combinator and Core Innovation Capital, and we’re growing quickly. We ship fast, iterate relentlessly, and care deeply about building systems that are accurate, scalable, and human. If you’re excited to work alongside exceptional operators and engineers, and apply AI in a legacy industry where precision and trust matter, Pasito is the place for you. The Role As a Full Stack Engineer at Pasito, you’ll build the product experiences and technical systems that help employees understand, elect, and use their benefits. You’ll work across frontend, backend, infrastructure, and AI-powered workflows to deliver polished, scalable web applications that improve health and financial outcomes for millions of families. As an early member of the engineering team, you’ll have real ownership and influence: shaping product architecture, defining engineering standards, prototyping new features,"
     },
     {
+      "titulo": "Front End Engineer",
+      "empresa": "AspenView Technology Partners",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/front-end-engineer-at-aspenview-technology-partners-4502799588",
+      "fecha": "2026-12-16",
+      "fuente": "LinkedIn",
+      "keyword": "React",
+      "es_remoto": true,
+      "afinidad": 60,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: Front End, React, Back End"
+      ],
+      "techs": [
+        "Front End",
+        "React",
+        "Back End"
+      ],
+      "primera_vez": "2026-12-16",
+      "descripcion": "Build the Future with AspenView Technology Partners At AspenView, we are passionate about transforming the way organizations approach technology. We specialize in creating high-performing, nearshore IT teams to help North American clients innovate faster and more efficiently. As we continue to grow, we’re looking for exceptional people to join our team and help drive impactful change across industries. Why Join AspenView? At AspenView, we’re more than a nearshore IT partner, we’re a people-first, purpose-driven company that believes great culture drives great outcomes. We’re passionate about connecting talent and technology to deliver measurable value for clients, and meaningful career paths for our people. About The Role A fast-growing North American freight technology company is investing in the screens its freight teams, carriers and shippers use every day. As a Front-End Engineer, you will work on a large shared React codebase with Redux and GraphQL. The interfaces are dense: load boards, tracking views, pricing tools and queues where speed and clarity decide how much freight a person can move. The more experience you bring, the more of the front-end design you will own. What You Will Do Product Interfaces Build and evolve React screens for operations users: load boards, tracking views, pricing and work queues Work with back-end engineers on API contracts so the screens get the data they need Front-End Architecture Own state management and data fetching patterns (Redux and GraphQL today) Keep a large shared codebase healthy: component libraries, conventions, performance and accessibility Quality and Mentorship Set up and maintain front-end testing that the team trusts Review code and coach other engineers on front-end design Experience What You Bring 3+ years of pro"
+    },
+    {
       "titulo": "Java Backend Developer with MSL",
       "empresa": "Ampstek",
       "ubicacion": "Argentina",
@@ -567,7 +564,7 @@
       "empresa": "C&S informática s.a.",
       "ubicacion": "4,1",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-sap-successfactors-integrations-en-san-nicolas-C86FBB4FAC31F56261373E686DCF3405",
-      "fecha": "Hace 2 días",
+      "fecha": "Hace 3 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 57,
@@ -583,7 +580,7 @@
       "empresa": "ADN - Recursos Humanos",
       "ubicacion": "3,6",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21628-analista-de-soporte-it-hibrido-don-torcuarto-prov-buenos-aires-en-tigre-8D529DEE0873F44961373E686DCF3405",
-      "fecha": "Ayer",
+      "fecha": "Hace 2 días",
       "fuente": "Computrabajo",
       "keyword": "React remoto",
       "afinidad": 57,
@@ -599,7 +596,7 @@
       "empresa": "Solans Hoteles",
       "ubicacion": "4,2",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-desarrollo-con-ia-y-seguridad-informatica-en-rosario-B6C30308CC58CB1061373E686DCF3405",
-      "fecha": "Hace 2 días",
+      "fecha": "Hace 3 días",
       "fuente": "Computrabajo",
       "keyword": "React remoto",
       "afinidad": 57,
@@ -660,6 +657,45 @@
       "techs": [],
       "primera_vez": "2026-12-16",
       "descripcion": "🔎 Nos encontramos en la búsqueda de un/a ANALISTA DE VALIDACIONES DE SISTEMAS INFORMÁTICOS. 💼 Objetivo del puesto Ejecutar actividades de aseguramiento de sistemas computarizados con impacto GxP mediante un enfoque basado en riesgos, garantizando el cumplimiento de los requisitos regulatorios y la integridad de los sistemas. Participará en la evaluación, validación y mantenimiento del estado validado de los sistemas, contribuyendo a asegurar la calidad, trazabilidad y confiabilidad de la información. 🎯 Principales Responsabilidades ✅ Relevar información técnica y funcional de sistemas computarizados con impacto GxP. ✅ Participar en evaluaciones de riesgo para determinar el alcance de las actividades de validación. ✅ Diseñar y ejecutar casos de prueba enfocados en funciones críticas de los sistemas. ✅ Generar y mantener evidencia documentada y trazable de las actividades realizadas. ✅ Redactar protocolos, reportes e informes de validación y aseguramiento. ✅ Gestionar desvíos, observaciones y acciones derivadas de las actividades de validación. ✅ Participar en revisiones periódicas de sistemas para garantizar el mantenimiento de su estado validado. 🔧 Requisitos Técnicos ✔ Estudiante avanzado/a o graduado/a de Ingeniería en Sistemas, Informática, Electrónica, Bioingeniería, Farmacia, Bioquímica o carreras afines. ✔ Experiencia en validación de sistemas computarizados (CSV) o aseguramiento de sistemas con impacto GxP (excluyente). ✔ Conocimiento de normativas y guías aplicables a sistemas computarizados en la industria regulada. ✔ Conocimientos generales de infraestructura tecnológica: • Servidores y sistemas operativos de servidores. • Redes y segmentación (IP, máscaras, subredes, LAN y VLAN). • Administración de usuarios y perfiles de acceso. • Firewalls y switches. ✔ Se "
+    },
+    {
+      "titulo": "Analista DevOps",
+      "empresa": "Avalian",
+      "ubicacion": "Rosario, Santa Fe, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/analista-devops-at-avalian-4501340886",
+      "fecha": "2026-12-11",
+      "fuente": "LinkedIn",
+      "keyword": "Pasantía sistemas",
+      "es_remoto": true,
+      "afinidad": 57,
+      "motivos": [
+        "✓ Remoto"
+      ],
+      "techs": [],
+      "primera_vez": "2026-12-16",
+      "descripcion": "En Avalian seguimos impulsando la innovación y transformando la experiencia de nuestros usuarios. Por eso, buscamos un/a Analista DevOps para sumarse al equipo de Infraestructura, Seguridad y Gobernanza TI , dentro de la Gerencia de Tecnología y Transformación. Tu rol será clave para diseñar, implementar y mantener los pipelines de integración y entrega continua (CI/CD) y la infraestructura de plataforma que soporta nuestro ciclo de vida del software, asegurando la disponibilidad, consistencia, seguridad y automatización de todos nuestros entornos tecnológicos. 🎯 Tus principales desafíos serán: Pipelines CI/CD: Desarrollar, mantener y optimizar los pipelines de integración y entrega continua, garantizando la trazabilidad y seguridad en los procesos de despliegue. Gestión de Ambientes e Infraestructura como Código (IaC): Gestionar y mantener los entornos tecnológicos (desarrollo, QA, test, seguridad y producción) implementando IaC para asegurar su disponibilidad, consistencia, reproducibilidad y auditoría. Contenedores y Orquestación: Administrar, versionar y publicar imágenes de contenedores (Docker), así como operar y evolucionar herramientas de orquestación (Kubernetes, ECS u otras) asegurando la escalabilidad de los servicios en producción. Despliegues y Seguridad Operativa: Ejecutar y supervisar los pases a ambientes productivos (validando criterios junto a Arquitectura y Seguridad Informática) y coordinar con Desarrollo la gestión segura de configuraciones, variables de entorno y secretos. Observabilidad y Soporte: Implementar y mantener herramientas de monitoreo y alertas para la detección proactiva de incidentes, contribuyendo a su escalamiento y resolución para minimizar el impacto operativo. Documentación y Mejora Continua: Documentar los procesos, configuracio"
+    },
+    {
+      "titulo": "Software Developer (Backend SaaS)",
+      "empresa": "Canonical",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-developer-backend-saas-at-canonical-4433369649",
+      "fecha": "2026-12-14",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 57,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: Back End, SQL"
+      ],
+      "techs": [
+        "Back End",
+        "SQL"
+      ],
+      "primera_vez": "2026-12-16",
+      "descripcion": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. This is an exciting opportunity for a software engineer passionate about open source software, Linux, Python, and web services at scale. We are building the next generation management solution for Ubuntu in the enterprise - on premise and on the public cloud - to enable large estate observability, telemetry, security, compliance and operations. Build a rewarding, meaningful career working with the best and brightest people in technology at Canonical, a growing international software company. Landscape is the leading management tool to deploy, monitor and manage fleets of Ubuntu systems, including package and repository management, health and security monitoring, hardware inventory, and automation. As Landscape software engineer you will be responsible for contributing on a distributed development team participating in all facets of the development process. Location: This role will be based remotely in the Americas region. What you’ll do Collaborate proactively with a distributed team Write high-quality code to create new features, fix bugs and modernize the Landscape codeba"
     },
     {
       "titulo": "Software Engineer (WordPress) ID105576",
@@ -811,11 +847,11 @@
       "descripcion": "Build Your Future With Us The digitization of tax compliance is fundamentally changing global commerce and how businesses need to operate and grow. Governments now have real-time visibility into business data, creating new challenges and new opportunities for organizations around the world. At Sovos, we're transforming tax compliance from a business requirement into a driver of growth through AI-powered technology that delivers the accurate, real-time insights businesses need to make smarter decisions. We're solving more than today's tax compliance challenges. We're helping reshape global economies by enabling organizations to navigate increasingly complex and rapidly changing regulatory environments with confidence – and helping communities thrive. AI is accelerating what's possible, enabling tax and technology professionals to more effectively drive critical regulatory decisions. That's where Sovos excels, combining intelligent technology with human expertise to help customers stay ahead of change. Don't worry if you don't check every box. We're focused on hiring great people, not perfect resumes. It's less about what you've done elsewhere and more about what you're capable of doing here. The Role At Sovos, we're building the next generation of tax compliance software that powers global commerce, serving half of the Fortune 500 and thousands of businesses worldwide. As a Software Engineer, you'll join an agile development team in Argentina and work alongside colleagues across time zones and cultures to develop, deliver, and maintain products that help businesses navigate complex regulatory landscapes in 100+ countries. You'll work in an AI-driven engineering environment where AI-powered development tools are part of everyday work. With a strong focus on software quali"
     },
     {
-      "titulo": "Web Developer – Landscaping",
-      "empresa": "Virtustant",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/web-developer-%E2%80%93-landscaping-at-virtustant-4500741635",
-      "fecha": "2026-12-15",
+      "titulo": "Software Engineer - Risk Analytics Quality Assurance",
+      "empresa": "SimCorp",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-risk-analytics-quality-assurance-at-simcorp-4501390336",
+      "fecha": "2026-12-11",
       "fuente": "LinkedIn",
       "keyword": "Desarrollador Junior",
       "es_remoto": true,
@@ -826,7 +862,7 @@
       ],
       "techs": [],
       "primera_vez": "2026-12-16",
-      "descripcion": "To apply, you will only have to fill a short form on our website that will take you less than 5 minutes. Job Title: Web Developer About The Company Our client provides landscaping and hardscaping services. Job Description Our client is looking for a Web Developer to join their team. You will handle internal web development tasks for the company. Responsibilities Of The Role Complete your on-boarding and training Learn about the company Required Experience And Qualifications C2 English level Be prepared to show your portfolio Personality Detail-oriented Able to understand instructions immediately without needing them to be overly explained Schedule Mon, Tue, Wed, Thu, Fri 09:00–17:00 ET No weekends 40 hours per week Salary And Benefits Payment in USD or Local Currency according to candidate's preference. Full-time remote opportunity."
+      "descripcion": "WHY THIS ROLE IS IMPORTANT TO US As financial markets continue to evolve, the accuracy and reliability of risk analytics become increasingly important for our clients. To support our continued global growth, we are looking for a Software Engineer with financial domain expertise to join our Quality Assurance team. In this role, you will contribute to the quality and reliability of our Multi-Asset Class Risk Analytics platform by validating complex financial calculations, testing analytical models, and ensuring the correctness of valuation methodologies across a wide range of financial instruments. You will work closely with quantitative researchers, developers, product managers, and clients in an international and highly collaborative environment. This position offers a valuable opportunity to deepen your knowledge of financial analytics, risk modelling, and modern software development practices while contributing to solutions used by leading financial institutions worldwide. What You Will Be Responsible For In your daily work, you will collaborate with your team to: Test and ensure the functionality and accuracy of the Multi-Asset Class Risk Analytics platform Verify valuation and risk analytics calculations for various asset classes, including Equities, Fixed Income products, Derivatives, and Exotic Instruments Collaborate with product, quantitative research, and development teams to validate new features, methodologies, and analytical models Investigate, reproduce, and analyze issues reported by clients related to quantitative calculations and analytics results Design and execute test plans, regression tests, in-sprint testing activities, and exploratory testing Ensure the quality, consistency, and reliability of analytical outputs across different environments and da"
     },
     {
       "titulo": "Web Developer",
@@ -885,7 +921,7 @@
       "empresa": "Solans Hoteles",
       "ubicacion": "4,2",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-desarrollo-de-software-con-ia-en-rosario-C936288C622733ED61373E686DCF3405",
-      "fecha": "Hace 2 días",
+      "fecha": "Hace 3 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web remoto",
       "afinidad": 49,
@@ -921,49 +957,6 @@
       ],
       "primera_vez": "2026-12-15",
       "descripcion": "Estamos buscando un/a Mobile Developer Semi Senior (React Native) ¿Te gusta desarrollar aplicaciones que conectan tecnología con experiencias reales para las personas? Esta oportunidad puede interesarte. Una empresa del sector de movilidad está buscando sumar talento a su equipo de tecnología en Argentina. El reto: desarrollar y evolucionar una aplicación mobile para usuarios finales, integrando funcionalidades como mapas, pagos y tecnología QR. ¿Cuál será tu desafío? Desarrollar funcionalidades de punta a punta para iOS y Android. Colaborar con el equipo de Backend (.NET) en la definición e integración de APIs. Participar en decisiones técnicas y revisiones de código (Code Reviews). Asegurar la calidad de la aplicación mediante pruebas, monitoreo y publicación de nuevas versiones en las tiendas. Contribuir a la evolución de una aplicación que busca ofrecer una experiencia simple, funcional y confiable. ¿Qué experiencia buscamos? Al menos 2 años desarrollando aplicaciones con React Native y TypeScript en producción. Experiencia con Redux Toolkit, React Navigation y APIs REST con autenticación JWT. Conocimientos de arquitectura de software, principios SOLID y patrones de diseño. Manejo de Jest y React Native Testing Library. Experiencia publicando aplicaciones en App Store y Google Play. Buenas prácticas con Git, Pull Requests y Code Reviews. Inglés intermedio para consultar documentación técnica. ¡También suma si conocés de…! Expo/EAS, Firebase, mapas y geolocalización, integraciones de pago o wallets (especialmente Mercado Pago), seguridad mobile, Swift/Kotlin, Sentry, Amplitude y herramientas de CI/CD. Y un plus interesante: experiencia utilizando herramientas de IA para potenciar el desarrollo de software. ¿Por qué puede interesarte? Tendrás la oportunidad de integra"
-    },
-    {
-      "titulo": "Analista DevOps",
-      "empresa": "Avalian",
-      "ubicacion": "Rosario, Santa Fe, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/analista-devops-at-avalian-4501340886",
-      "fecha": "2026-12-11",
-      "fuente": "LinkedIn",
-      "keyword": "Pasantía sistemas",
-      "es_remoto": true,
-      "afinidad": 48,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Tu stack: Git",
-        "− Pide 2+ años de experiencia"
-      ],
-      "techs": [
-        "Git"
-      ],
-      "primera_vez": "2026-12-16",
-      "descripcion": "En Avalian seguimos impulsando la innovación y transformando la experiencia de nuestros usuarios. Por eso, buscamos un/a Analista DevOps para sumarse al equipo de Infraestructura, Seguridad y Gobernanza TI , dentro de la Gerencia de Tecnología y Transformación. Tu rol será clave para diseñar, implementar y mantener los pipelines de integración y entrega continua (CI/CD) y la infraestructura de plataforma que soporta nuestro ciclo de vida del software, asegurando la disponibilidad, consistencia, seguridad y automatización de todos nuestros entornos tecnológicos. 🎯 Tus principales desafíos serán: Pipelines CI/CD: Desarrollar, mantener y optimizar los pipelines de integración y entrega continua, garantizando la trazabilidad y seguridad en los procesos de despliegue. Gestión de Ambientes e Infraestructura como Código (IaC): Gestionar y mantener los entornos tecnológicos (desarrollo, QA, test, seguridad y producción) implementando IaC para asegurar su disponibilidad, consistencia, reproducibilidad y auditoría. Contenedores y Orquestación: Administrar, versionar y publicar imágenes de contenedores (Docker), así como operar y evolucionar herramientas de orquestación (Kubernetes, ECS u otras) asegurando la escalabilidad de los servicios en producción. Despliegues y Seguridad Operativa: Ejecutar y supervisar los pases a ambientes productivos (validando criterios junto a Arquitectura y Seguridad Informática) y coordinar con Desarrollo la gestión segura de configuraciones, variables de entorno y secretos. Observabilidad y Soporte: Implementar y mantener herramientas de monitoreo y alertas para la detección proactiva de incidentes, contribuyendo a su escalamiento y resolución para minimizar el impacto operativo. Documentación y Mejora Continua: Documentar los procesos, configuracio"
-    },
-    {
-      "titulo": "Software Engineer - Risk Analytics Quality Assurance",
-      "empresa": "SimCorp",
-      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-risk-analytics-quality-assurance-at-simcorp-4501390336",
-      "fecha": "2026-12-11",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador Junior",
-      "es_remoto": true,
-      "afinidad": 40,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: SQL",
-        "− Pide 50+ años de experiencia"
-      ],
-      "techs": [
-        "SQL"
-      ],
-      "primera_vez": "2026-12-16",
-      "descripcion": "WHY THIS ROLE IS IMPORTANT TO US As financial markets continue to evolve, the accuracy and reliability of risk analytics become increasingly important for our clients. To support our continued global growth, we are looking for a Software Engineer with financial domain expertise to join our Quality Assurance team. In this role, you will contribute to the quality and reliability of our Multi-Asset Class Risk Analytics platform by validating complex financial calculations, testing analytical models, and ensuring the correctness of valuation methodologies across a wide range of financial instruments. You will work closely with quantitative researchers, developers, product managers, and clients in an international and highly collaborative environment. This position offers a valuable opportunity to deepen your knowledge of financial analytics, risk modelling, and modern software development practices while contributing to solutions used by leading financial institutions worldwide. What You Will Be Responsible For In your daily work, you will collaborate with your team to: Test and ensure the functionality and accuracy of the Multi-Asset Class Risk Analytics platform Verify valuation and risk analytics calculations for various asset classes, including Equities, Fixed Income products, Derivatives, and Exotic Instruments Collaborate with product, quantitative research, and development teams to validate new features, methodologies, and analytical models Investigate, reproduce, and analyze issues reported by clients related to quantitative calculations and analytics results Design and execute test plans, regression tests, in-sprint testing activities, and exploratory testing Ensure the quality, consistency, and reliability of analytical outputs across different environments and da"
     },
     {
       "titulo": "Student Application Developer-SAP ABAP",
