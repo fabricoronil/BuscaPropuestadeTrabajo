@@ -1,7 +1,28 @@
 {
-  "actualizado": "2026-12-24T16:53:29.294113+00:00",
-  "total": 33,
+  "actualizado": "2026-12-24T23:49:22.984092+00:00",
+  "total": 34,
   "empleos": [
+    {
+      "titulo": "Junior Forward Deployed AI - Business Consultant - Remote - Latin America",
+      "empresa": "FullStack",
+      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/junior-forward-deployed-ai-business-consultant-remote-latin-america-at-fullstack-4497857551",
+      "fecha": "2026-12-24",
+      "fuente": "LinkedIn",
+      "keyword": "Node.js",
+      "es_remoto": true,
+      "afinidad": 80,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
+        "✓ Tu stack: Full Stack"
+      ],
+      "techs": [
+        "Full Stack"
+      ],
+      "primera_vez": "2026-12-24",
+      "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Position Forward Deployed Business Consultants sit inside the client’s problem, not next to it. You embed with an enterprise team, help find the workflows that actually warrant AI, shape the solution alongside the engineering-first FDE, and stay long enough to help make it stick in daily operations. This is a three-way role: consultant, operator, AI builder. You will grow into pressure-testing a business case with a COO or VP of Engineering while learning to map how a business really runs and where AI can remove manual work. The people who succeed here are fast learners who join discovery conversations on Monday and help ship what was scoped on Thursday. On this track, your focus is workflows, opportunities, and AI-assisted building: you think of a business as a set of intercon"
+    },
     {
       "titulo": "Desarrollador/a Backend",
       "empresa": "Hires LATAM",
@@ -28,30 +49,6 @@
       "descripcion": "Para una importante empresa del sector industrial que está impulsando su transformación digital, buscamos un/a Desarrollador Backend. Qué vas a hacer Diseñar, construir y escalar servicios y microservicios robustos, seguros y de alta disponibilidad Gestionar bases de datos y optimizar el rendimiento y la infraestructura de los sistemas Implementar prácticas de DevOps, integración continua (CI/CD) y contenerización con Docker Construir, mejorar y escalar soluciones con IA: LLMs, arquitecturas RAG, MCP y agentes Evaluar y monitorear la calidad de los outputs de los sistemas inteligentes en producción Trabajar con los equipos de producto y operaciones para mantener la alineación técnica Qué valoramos Sólida experiencia en desarrollo backend, diseño de APIs REST, microservicios y escalabilidad Buenos fundamentos de programación y de diseño: patrones, arquitectura hexagonal o clean, DDD, event-driven Buenas prácticas de desarrollo, mantenibilidad, testing y calidad de código Experiencia en cloud (GCP, AWS o Azure) Bases de datos relacionales (PostgreSQL, MySQL, SQL Server) y no relacionales (MongoDB, Redis, Firestore) Manejo de GitHub, control de versiones y flujos colaborativos (code review, pull requests) Experiencia en el ecosistema de IA: LLMs (Claude, OpenAI, Gemini), agentes, MCP, RAG, evals y harness Herramientas de automatización y orquestación: Jenkins, GitHub Actions, Docker y Kubernetes Suma si tenés Python (FastAPI o Django), Node.js con TypeScript, Go o Java/Spring Mensajería con Kafka o RabbitMQ Bases vectoriales: pgvector, Qdrant o Pinecone Terraform, LangChain/LangGraph/LlamaIndex y Langfuse/LangSmith"
     },
     {
-      "titulo": "Junior Software Engineer | Remote",
-      "empresa": "360Dialog",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/junior-software-engineer-remote-at-360dialog-4505993638",
-      "fecha": "2026-12-23",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador Junior",
-      "es_remoto": true,
-      "afinidad": 76,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Ideal para empezar (trainee/jr/pasantía)",
-        "− Publicación en inglés",
-        "✓ Tu stack: React, TypeScript, SQL"
-      ],
-      "techs": [
-        "React",
-        "TypeScript",
-        "SQL"
-      ],
-      "primera_vez": "2026-12-24",
-      "descripcion": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are looking for like-minded people to join our organization and contribute with their ideas, skills and expertise in exchange for a good payment. What we offer: Here's an opportunity to shape a whole new industry in Business Messaging. You'll be joining a team of experienced entrepreneurs who run a bootstrapped and profitable global company. Join a dynamic, innovative team where you'll collaborate with some of the brightest minds in tech Enjoy daily opportunities to learn, grow, and push the boundaries of what's possible Work from anywhere in the world with full remote flexibility Receive a competitive remuneration package that reflects your skills, experience and achievements NB: This is a contract-based position. We are a fully remote company and welcome applicants from the listed countries, as well as candidates based in similar regions and time zones. Requirements Main Requirements Proactive ownership of your tasks - Verify assumptions against reality, and ask early when you are stuck Hands-on experience writing automated tests (unit, integration, functional or end-to-end) - in a job, in o"
-    },
-    {
       "titulo": "Desarrollador UI/UX",
       "empresa": "GUAZU SEGURIDAD",
       "ubicacion": "Posadas, Misiones",
@@ -67,6 +64,32 @@
       "es_remoto": true,
       "techs": [],
       "primera_vez": "2026-12-03"
+    },
+    {
+      "titulo": "Fullstack Node.js / AWS Serverless Engineer",
+      "empresa": "Avenga",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/fullstack-node-js-aws-serverless-engineer-at-avenga-4506308807",
+      "fecha": "2026-12-24",
+      "fuente": "LinkedIn",
+      "keyword": "Full Stack",
+      "es_remoto": true,
+      "afinidad": 71,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: Node.js, Full Stack, TypeScript, Git, Front End, Back End"
+      ],
+      "techs": [
+        "Node.js",
+        "Full Stack",
+        "TypeScript",
+        "Git",
+        "Front End",
+        "Back End"
+      ],
+      "primera_vez": "2026-12-24",
+      "descripcion": "Avenga is an international engineering firm helping businesses operate with AI at the core. With 6,000+ experts worldwide, we combine engineering expertise with AI-native thinking to turn ambitious ideas into real-world impact across industries, technologies, and markets. At the core of the role We are looking for an experienced backend-oriented Fullstack Developer Tech Lead to join our team and lead the modernization of an industrial software platform. In this role, you will drive the migration of an existing application built on .NET Core 3.1 to a modern, scalable architecture using Angular for the frontend and AWS Lambda (Node.js/TypeScript) for the backend. Core Skills You’ll Bring 4+ years of professional experience in Fullstack Development or Backend/Frontend Development, with ownership of end-to-end features. Proven experience developing APIs using Node.js, preferably with TypeScript. Strong hands-on experience with C#/.NET, preferably .NET Core 3.1, including legacy application modernization and migration. Solid experience with Angular (preferably Angular 12+), TypeScript, and RxJS. Good understanding of frontend architecture, including modules, services, component design, and state management. Hands-on experience with AWS Lambda and serverless application development. Practical knowledge of AWS services, particularly API Gateway, Lambda, IAM, and CloudWatch. Experience designing and integrating REST APIs using OpenAPI/Swagger. Understanding of API security standards, including OAuth 2.0, OpenID Connect (OIDC), and JWT. Experience working with relational and/or NoSQL databases, including data modeling, indexing, and performance optimization. Experience implementing CI/CD pipelines using GitHub Actions, GitLab CI, Jenkins, or similar tools. Familiarity with Infra"
     },
     {
       "titulo": "Junior Software Engineer with Accounting Experience (Argentina)",
@@ -86,6 +109,25 @@
       "techs": [],
       "primera_vez": "2026-12-23",
       "descripcion": "The salary range for this role is $1,500 - $4,000 per month (Gross in USD) About Sezzle{{{{~}}}} With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! About the Role{{{{~}}}} We are seeking a talented and motivated Junior Software Engineer with a unique blend of accounting experience who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This role is tailored for professionals who started their careers in accounting but pivoted to engineering and now want to leverage their domain expertise to solve technical challenges in fintech. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. The Junior Software Engineer will assist us with the design, development, and installation of software solutions. Your duties "
+    },
+    {
+      "titulo": "Junior Software Engineer | Remote",
+      "empresa": "360Dialog",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/junior-software-engineer-remote-at-360dialog-4505993638",
+      "fecha": "2026-12-23",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 67,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
+        "− Publicación en inglés"
+      ],
+      "techs": [],
+      "primera_vez": "2026-12-24",
+      "descripcion": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are looking for like-minded people to join our organization and contribute with their ideas, skills and expertise in exchange for a good payment. What we offer: Here's an opportunity to shape a whole new industry in Business Messaging. You'll be joining a team of experienced entrepreneurs who run a bootstrapped and profitable global company. Join a dynamic, innovative team where you'll collaborate with some of the brightest minds in tech Enjoy daily opportunities to learn, grow, and push the boundaries of what's possible Work from anywhere in the world with full remote flexibility Receive a competitive remuneration package that reflects your skills, experience and achievements NB: This is a contract-based position. We are a fully remote company and welcome applicants from the listed countries, as well as candidates based in similar regions and time zones. Requirements Main Requirements Proactive ownership of your tasks - Verify assumptions against reality, and ask early when you are stuck Hands-on experience writing automated tests (unit, integration, functional or end-to-end) - in a job, in o"
     },
     {
       "titulo": "NET Developer)",
@@ -118,7 +160,7 @@
       "empresa": "Consultores de Empresas",
       "ubicacion": "4,2",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-data-engineer-developer-remoto-internacional-en-palermo-0914212FE727A8A261373E686DCF3405",
-      "fecha": "Hace 19 horas",
+      "fecha": "Ayer",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 67,
@@ -173,31 +215,6 @@
       "descripcion": "Comercial Alpaca S.A., importadora y distribuidora mayorista de electrodomésticos, busca un/a desarrollador/a junior para integrar nuestros sistemas internos. Qué vas a hacer:- Integrar nuestro nuevo ERP (Odoo) con apps propias de importaciones y logística, vía API- Automatizar procesos administrativos: conciliación bancaria, eCheqs, cobranzas, reportes Mantener y mejorar herramientas internas usando IA (Claude Code y similares) Qué buscamos:- Estudiante avanzado/a o graduado/a de Sistemas, Informática o afín- Python y SQL; manejo de APIs REST/JSON Ofrecemos:- Trabajo en relación de dependencia, modalidad híbrida (3 días en oficina)- Oficina en Palermo (Zelaya 3087, CABA)- Proyecto desde cero con mucha autonomía"
     },
     {
-      "titulo": "Junior Forward Deployed AI - Business Consultant - Remote - Latin America",
-      "empresa": "FullStack",
-      "ubicacion": "Córdoba, Córdoba, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/junior-forward-deployed-ai-business-consultant-remote-latin-america-at-fullstack-4497857551",
-      "fecha": "2026-12-24",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 64,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Ideal para empezar (trainee/jr/pasantía)",
-        "✓ Tu stack: Full Stack, TypeScript, Git",
-        "− Pide 2+ años de experiencia",
-        "− Pide inglés"
-      ],
-      "techs": [
-        "Full Stack",
-        "TypeScript",
-        "Git"
-      ],
-      "primera_vez": "2026-12-24",
-      "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Position Forward Deployed Business Consultants sit inside the client’s problem, not next to it. You embed with an enterprise team, help find the workflows that actually warrant AI, shape the solution alongside the engineering-first FDE, and stay long enough to help make it stick in daily operations. This is a three-way role: consultant, operator, AI builder. You will grow into pressure-testing a business case with a COO or VP of Engineering while learning to map how a business really runs and where AI can remove manual work. The people who succeed here are fast learners who join discovery conversations on Monday and help ship what was scoped on Thursday. On this track, your focus is workflows, opportunities, and AI-assisted building: you think of a business as a set of intercon"
-    },
-    {
       "titulo": "Software Engineer",
       "empresa": "AgileEngine",
       "ubicacion": "Argentina",
@@ -227,7 +244,7 @@
       "empresa": "RED VIVAT S. A. S.",
       "ubicacion": "Mendoza, Mendoza",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedor-de-software-remoto-a-comision-en-mendoza-31FF75E50A821A2161373E686DCF3405",
-      "fecha": "Hace 7 días",
+      "fecha": "16 de diciembre",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 64,
@@ -260,27 +277,48 @@
       "primera_vez": "2026-10-14"
     },
     {
-      "titulo": "Full Stack Developer",
-      "empresa": "CRAFTLabs",
-      "ubicacion": "Provincia de Buenos Aires, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/full-stack-developer-at-craftlabs-4481746990",
-      "fecha": "2026-12-17",
+      "titulo": "Forward Deployed Business Consultant - AI Implementation & Workflow Optimization - Remote - Latin America",
+      "empresa": "FullStack",
+      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-business-consultant-ai-implementation-workflow-optimization-remote-latin-america-at-fullstack-4497857553",
+      "fecha": "2026-12-24",
+      "fuente": "LinkedIn",
+      "keyword": "Node.js",
+      "es_remoto": true,
+      "afinidad": 62,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: Full Stack"
+      ],
+      "techs": [
+        "Full Stack"
+      ],
+      "primera_vez": "2026-12-24",
+      "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Position Forward Deployed Business Consultants sit inside the client’s operations, not next to them. You embed with an enterprise team, learn how the work really gets done, find the workflows where AI will move a business metric, and lead the implementation until the new way of working sticks. This is a three-way role: consultant, operator, builder. You should be as comfortable pressure-testing a business case with a COO or CFO as you are mapping a messy approval process with the analysts who run it every day. The people who succeed here can run a discovery workshop on Monday and have a working automation prototype in front of users by Thursday. On this track, your edge is the business process: you make AI pay off by redesigning the workflow around it, defining what success loo"
+    },
+    {
+      "titulo": "WordPress & HubSpot Developer",
+      "empresa": "RapiStaffing",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/wordpress-hubspot-developer-at-rapistaffing-4505212508",
+      "fecha": "2026-12-24",
       "fuente": "LinkedIn",
       "keyword": "Desarrollador web",
       "es_remoto": true,
-      "afinidad": 60,
+      "afinidad": 61,
       "motivos": [
         "✓ Remoto",
         "− Publicación en inglés",
-        "✓ Tu stack: Full Stack, Front End, Back End"
+        "✓ Tu stack: SQL, JavaScript, Git, Full Stack"
       ],
       "techs": [
-        "Full Stack",
-        "Front End",
-        "Back End"
+        "SQL",
+        "JavaScript",
+        "Git",
+        "Full Stack"
       ],
-      "primera_vez": "2026-12-17",
-      "descripcion": "Who we are We are software artisans passionate about what we do: help companies build awesome solutions. With an agile process that is built on top of the best engineering practices. Our team is comprised of full-stack developers and architects, who are versed in the very latest technologies and love what they do! We believe transparent, honest and fluent communication, both remotely and on-site is a key factor to the success of any project. What we are looking for A senior Full Stack Developer has wide software engineering knowledge end to end, is humble and eager to learn and collaborate in small teams. They can develop new software products and improve existing ones. They can learn new technologies quickly and work on developing new systems or updating existing ones using those. They should excel in working remotely with large-scale applications and frameworks and have outstanding communication skills (Transparency is one of our core values). Responsibilities To Develop and support software including applications, services, database integrations, and new functionality enhancements To Automate the most you can, DevOps, IaC, automated testing and deployments To Write clean, high-quality, high-performance, maintainable code To Participate in agile ceremonies, weekly demos and such To Communicate your daily commitments Qualifications 4+ years of relevant work experience (front-end UI & backend REST APIs) Solid understanding of DevOps CI CD and monitoring Expertise in Object Oriented Design, Data modeling and Database principles (relational and non-relational) Experience with Agile ceremonies Passionate about good engineering practices and testing Ability to organize, prioritize and communicate daily/weekly goals You like to learn, are curious, humble and like to get thin"
+      "primera_vez": "2026-12-24",
+      "descripcion": "Full-Stack Web Developer (WordPress & HubSpot) Full-time | Remote, with overlap during Eastern business hours About the role Our client is a U.S.-based creative and digital marketing agency. They build websites for real estate, fitness, marine and other businesses that rely on their sites to generate leads and sales. You'll work with designers, account managers and marketers across several client sites. Expect to spend about 60% of your time on support, troubleshooting and integrations and 40% on new development. The mix shifts around launches. What you'll do Build websites that clients can manage Turn Figma designs into responsive, accessible pages. Build custom WordPress themes, plugins and Gutenberg blocks, along with reusable HubSpot templates and modules. Give editors the controls they need to publish a promotion, add a location or update a floor plan without touching code. Test layouts with real content and on mobile devices. Connect websites to sales and marketing systems Build REST API integrations, webhooks and XML or JSON feeds. If a listing disappears, trace it from the source to the published feed and confirm the receiving platform has it. Test the path from landing page to CRM. Verify that leads reach the right team and campaign data carries across pages in line with each visitor's consent choices. Troubleshoot live sites and improve performance If an enrollment form fails during a campaign, reproduce the issue and isolate the cause. Explain the impact, estimated fix time and any shift in priorities to the account team. Partner with SEO and paid media specialists to improve page speed, resolve indexing issues and test conversion events. Compare results before and after each change. Develop and release changes through GitHub Break work into small changes on "
     },
     {
       "titulo": "Desarrollador .net",
@@ -351,7 +389,7 @@
       "empresa": "ADN - Recursos Humanos",
       "ubicacion": "3,6",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21628-analista-de-soporte-it-hibrido-don-torcuarto-prov-buenos-aires-en-tigre-8D529DEE0873F44961373E686DCF3405",
-      "fecha": "Ayer",
+      "fecha": "Hace 2 días",
       "fuente": "Computrabajo",
       "keyword": "React remoto",
       "afinidad": 57,
@@ -361,31 +399,6 @@
       "es_remoto": true,
       "techs": [],
       "primera_vez": "2026-11-21"
-    },
-    {
-      "titulo": "Forward Deployed Business Consultant - AI Implementation & Workflow Optimization - Remote - Latin America",
-      "empresa": "FullStack",
-      "ubicacion": "Córdoba, Córdoba, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-business-consultant-ai-implementation-workflow-optimization-remote-latin-america-at-fullstack-4497857553",
-      "fecha": "2026-12-24",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 56,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Medio tiempo",
-        "✓ Tu stack: Full Stack, React, SQL",
-        "− Pide 3+ años de experiencia",
-        "− Pide inglés"
-      ],
-      "techs": [
-        "Full Stack",
-        "React",
-        "SQL"
-      ],
-      "primera_vez": "2026-12-24",
-      "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Position Forward Deployed Business Consultants sit inside the client’s operations, not next to them. You embed with an enterprise team, learn how the work really gets done, find the workflows where AI will move a business metric, and lead the implementation until the new way of working sticks. This is a three-way role: consultant, operator, builder. You should be as comfortable pressure-testing a business case with a COO or CFO as you are mapping a messy approval process with the analysts who run it every day. The people who succeed here can run a discovery workshop on Monday and have a working automation prototype in front of users by Thursday. On this track, your edge is the business process: you make AI pay off by redesigning the workflow around it, defining what success loo"
     },
     {
       "titulo": "Full Stack Engineer - Growth & Experimentation – Krak",
