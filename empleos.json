@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T23:53:11.357042+00:00",
-  "total": 37,
+  "actualizado": "2026-12-24T16:53:29.294113+00:00",
+  "total": 33,
   "empleos": [
     {
       "titulo": "Desarrollador/a Backend",
@@ -28,6 +28,30 @@
       "descripcion": "Para una importante empresa del sector industrial que está impulsando su transformación digital, buscamos un/a Desarrollador Backend. Qué vas a hacer Diseñar, construir y escalar servicios y microservicios robustos, seguros y de alta disponibilidad Gestionar bases de datos y optimizar el rendimiento y la infraestructura de los sistemas Implementar prácticas de DevOps, integración continua (CI/CD) y contenerización con Docker Construir, mejorar y escalar soluciones con IA: LLMs, arquitecturas RAG, MCP y agentes Evaluar y monitorear la calidad de los outputs de los sistemas inteligentes en producción Trabajar con los equipos de producto y operaciones para mantener la alineación técnica Qué valoramos Sólida experiencia en desarrollo backend, diseño de APIs REST, microservicios y escalabilidad Buenos fundamentos de programación y de diseño: patrones, arquitectura hexagonal o clean, DDD, event-driven Buenas prácticas de desarrollo, mantenibilidad, testing y calidad de código Experiencia en cloud (GCP, AWS o Azure) Bases de datos relacionales (PostgreSQL, MySQL, SQL Server) y no relacionales (MongoDB, Redis, Firestore) Manejo de GitHub, control de versiones y flujos colaborativos (code review, pull requests) Experiencia en el ecosistema de IA: LLMs (Claude, OpenAI, Gemini), agentes, MCP, RAG, evals y harness Herramientas de automatización y orquestación: Jenkins, GitHub Actions, Docker y Kubernetes Suma si tenés Python (FastAPI o Django), Node.js con TypeScript, Go o Java/Spring Mensajería con Kafka o RabbitMQ Bases vectoriales: pgvector, Qdrant o Pinecone Terraform, LangChain/LangGraph/LlamaIndex y Langfuse/LangSmith"
     },
     {
+      "titulo": "Junior Software Engineer | Remote",
+      "empresa": "360Dialog",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/junior-software-engineer-remote-at-360dialog-4505993638",
+      "fecha": "2026-12-23",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 76,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
+        "− Publicación en inglés",
+        "✓ Tu stack: React, TypeScript, SQL"
+      ],
+      "techs": [
+        "React",
+        "TypeScript",
+        "SQL"
+      ],
+      "primera_vez": "2026-12-24",
+      "descripcion": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them. We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization. We are looking for like-minded people to join our organization and contribute with their ideas, skills and expertise in exchange for a good payment. What we offer: Here's an opportunity to shape a whole new industry in Business Messaging. You'll be joining a team of experienced entrepreneurs who run a bootstrapped and profitable global company. Join a dynamic, innovative team where you'll collaborate with some of the brightest minds in tech Enjoy daily opportunities to learn, grow, and push the boundaries of what's possible Work from anywhere in the world with full remote flexibility Receive a competitive remuneration package that reflects your skills, experience and achievements NB: This is a contract-based position. We are a fully remote company and welcome applicants from the listed countries, as well as candidates based in similar regions and time zones. Requirements Main Requirements Proactive ownership of your tasks - Verify assumptions against reality, and ask early when you are stuck Hands-on experience writing automated tests (unit, integration, functional or end-to-end) - in a job, in o"
+    },
+    {
       "titulo": "Desarrollador UI/UX",
       "empresa": "GUAZU SEGURIDAD",
       "ubicacion": "Posadas, Misiones",
@@ -47,7 +71,7 @@
     {
       "titulo": "Junior Software Engineer with Accounting Experience (Argentina)",
       "empresa": "Sezzle",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/junior-software-engineer-with-accounting-experience-argentina-at-sezzle-4487938682",
       "fecha": "2026-12-23",
       "fuente": "LinkedIn",
@@ -66,7 +90,7 @@
     {
       "titulo": "NET Developer)",
       "empresa": "Perform",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/net-developer-at-perform-4415704308",
       "fecha": "2026-12-21",
       "fuente": "LinkedIn",
@@ -94,7 +118,7 @@
       "empresa": "Consultores de Empresas",
       "ubicacion": "4,2",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-data-engineer-developer-remoto-internacional-en-palermo-0914212FE727A8A261373E686DCF3405",
-      "fecha": "Hace 2 horas",
+      "fecha": "Hace 19 horas",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 67,
@@ -110,7 +134,7 @@
     {
       "titulo": "SAP iXp Intern – Order to Invoice Cloud, Software & Support",
       "empresa": "SAP",
-      "ubicacion": "Greater Buenos Aires",
+      "ubicacion": "Buenos Aires y alrededores",
       "enlace": "https://ar.linkedin.com/jobs/view/sap-ixp-intern-%E2%80%93-order-to-invoice-cloud-software-support-at-sap-4493840921",
       "fecha": "2026-12-18",
       "fuente": "LinkedIn",
@@ -129,7 +153,7 @@
     {
       "titulo": "Desarrollador/a Junior de Integraciones (Python)",
       "empresa": "Universia Argentina",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/desarrollador-a-junior-de-integraciones-python-at-universia-argentina-4504854249",
       "fecha": "2026-12-22",
       "fuente": "LinkedIn",
@@ -149,29 +173,29 @@
       "descripcion": "Comercial Alpaca S.A., importadora y distribuidora mayorista de electrodomésticos, busca un/a desarrollador/a junior para integrar nuestros sistemas internos. Qué vas a hacer:- Integrar nuestro nuevo ERP (Odoo) con apps propias de importaciones y logística, vía API- Automatizar procesos administrativos: conciliación bancaria, eCheqs, cobranzas, reportes Mantener y mejorar herramientas internas usando IA (Claude Code y similares) Qué buscamos:- Estudiante avanzado/a o graduado/a de Sistemas, Informática o afín- Python y SQL; manejo de APIs REST/JSON Ofrecemos:- Trabajo en relación de dependencia, modalidad híbrida (3 días en oficina)- Oficina en Palermo (Zelaya 3087, CABA)- Proyecto desde cero con mucha autonomía"
     },
     {
-      "titulo": "Backend Engineer",
-      "empresa": "Virtustant",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/backend-engineer-at-virtustant-4503818916",
-      "fecha": "2026-12-23",
+      "titulo": "Junior Forward Deployed AI - Business Consultant - Remote - Latin America",
+      "empresa": "FullStack",
+      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/junior-forward-deployed-ai-business-consultant-remote-latin-america-at-fullstack-4497857551",
+      "fecha": "2026-12-24",
       "fuente": "LinkedIn",
       "keyword": "Node.js",
       "es_remoto": true,
-      "afinidad": 66,
+      "afinidad": 64,
       "motivos": [
         "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: Back End, TypeScript, Node.js, SQL, Git"
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
+        "✓ Tu stack: Full Stack, TypeScript, Git",
+        "− Pide 2+ años de experiencia",
+        "− Pide inglés"
       ],
       "techs": [
-        "Back End",
+        "Full Stack",
         "TypeScript",
-        "Node.js",
-        "SQL",
         "Git"
       ],
-      "primera_vez": "2026-12-23",
-      "descripcion": "To apply, you will only have to fill a short form on our website that will take you less than 5 minutes. Job Title: Senior Backend / Integrations Engineer About The Company Our client builds a distributed, multi-system enterprise integration platform. Job Description You will design and build the core orchestration engine and protocol adapters for an enterprise integration platform. You will use Node.js, Temporal, PostgreSQL, and AI tools to connect multiple systems. Responsibilities Of The Role Design and implement reliable workflows using Node.js and Temporal. Build data normalization services to enforce strict JSON Schema validation. Compute field-level differences for transaction updates and split payloads based on rules. Develop and maintain microservice adapters for legacy XML and SOAP systems. Build adapters for REST and JSON accounting, billing, and transaction platforms. Develop adapters for GraphQL partner queries, mutations, and subscriptions. Create bridges connecting third-party desktop and cloud software. Architect PostgreSQL schemas with JSONB columns, GIN indexing, and payload caching. Build a notification routing service to send failure alerts via Slack, Microsoft Teams, and email. Use AI engineering tools like Cursor, Claude Code, and Copilot to speed up code and test creation. Required Experience And Qualifications 5+ years of production backend engineering experience building distributed systems and enterprise API integrations. Expert proficiency in Node.js and TypeScript. Experience with the native Temporal API and durable workflow execution engines. Deep hands-on experience with PostgreSQL, specifically JSONB schemas and GIN indexing. Proven track record integrating REST, JSON, GraphQL, XML, and SOAP protocols. Experience implementing OpenID Connec"
+      "primera_vez": "2026-12-24",
+      "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Position Forward Deployed Business Consultants sit inside the client’s problem, not next to it. You embed with an enterprise team, help find the workflows that actually warrant AI, shape the solution alongside the engineering-first FDE, and stay long enough to help make it stick in daily operations. This is a three-way role: consultant, operator, AI builder. You will grow into pressure-testing a business case with a COO or VP of Engineering while learning to map how a business really runs and where AI can remove manual work. The people who succeed here are fast learners who join discovery conversations on Monday and help ship what was scoped on Thursday. On this track, your focus is workflows, opportunities, and AI-assisted building: you think of a business as a set of intercon"
     },
     {
       "titulo": "Software Engineer",
@@ -217,30 +241,6 @@
       "primera_vez": "2026-12-17"
     },
     {
-      "titulo": "Frontend Engineer",
-      "empresa": "Virtustant",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/frontend-engineer-at-virtustant-4503820884",
-      "fecha": "2026-12-23",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador web",
-      "es_remoto": true,
-      "afinidad": 63,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: Front End, TypeScript, Node.js, Back End"
-      ],
-      "techs": [
-        "Front End",
-        "TypeScript",
-        "Node.js",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-23",
-      "descripcion": "To apply, you will only have to fill a short form on our website that will take you less than 5 minutes. Job Title: Senior Frontend Engineer About The Company Our client builds modern enterprise web applications. Job Description You will design, build, and scale modern, high-reliability enterprise web applications using Angular. You will develop responsive user interfaces, lead frontend architecture, and deliver clean TypeScript codebases. Responsibilities Of The Role Design, build, and maintain modular enterprise web applications using modern Angular and strict TypeScript. Architect dynamic user workflows using Angular Reactive Forms and manage real-time data flows using RxJS. Build reusable component libraries and scalable CSS and SCSS theming architectures. Integrate frontend tiers with backend microservices and implement Single Sign-On and Role-Based Access Control. Ensure application stability through performance profiling, code reviews, and automated testing. Use AI-assisted development tools to accelerate tasks. Required Experience And Qualifications 5+ years of professional frontend engineering experience with deep expertise in modern Angular and TypeScript. Expert command of RxJS and Angular Reactive Forms. Proven experience implementing OIDC and OAuth 2.0 authentication in single-page applications and enforcing client-side Role-Based Access Control. Experience building data-dense enterprise web interfaces, asynchronous dashboards, and interactive data editing workflows. Strong proficiency in modern CSS and SCSS architecture, responsive design, and white-label component theming. Proficiency in automated testing frameworks such as Playwright or Cypress, alongside unit testing. Preferred Skills Experience integrating Angular applications with Node.js Backend-for-"
-    },
-    {
       "titulo": "Desarrollador/a Full Stack con perfil UX/UI (Apps Mobile y Web)",
       "empresa": "RECREO PAIX S. R. L.",
       "ubicacion": "Flores, Capital Federal",
@@ -260,51 +260,9 @@
       "primera_vez": "2026-10-14"
     },
     {
-      "titulo": "Desarrollador/a back end",
-      "empresa": "Confidencial",
-      "ubicacion": "Belgrano, Capital Federal",
-      "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-back-end-en-belgrano-6ED1D17258C7AE0261373E686DCF3405",
-      "fecha": "Hace 6 días",
-      "fuente": "Computrabajo",
-      "keyword": "Desarrollador web remoto",
-      "afinidad": 62,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Tu stack: Back End"
-      ],
-      "es_remoto": true,
-      "techs": [
-        "Back End"
-      ],
-      "primera_vez": "2026-12-12"
-    },
-    {
-      "titulo": "Full Stack Web Developer - Associate",
-      "empresa": "ExxonMobil",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/full-stack-web-developer-associate-at-exxonmobil-4424747944",
-      "fecha": "2026-12-17",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador web",
-      "es_remoto": true,
-      "afinidad": 60,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: Full Stack, Front End, Back End"
-      ],
-      "techs": [
-        "Full Stack",
-        "Front End",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-17",
-      "descripcion": "About Us At ExxonMobil, our vision is to lead in energy innovations that advance modern living while reducing emissions. As one of the world’s largest publicly traded energy and chemical companies, we are powered by a unique and diverse workforce fueled by the pride in what we do and what we stand for. The success of our Upstream, Product Solutions and Low Carbon Solutions businesses is the result of the talent, curiosity and drive of our people. They bring solutions every day to optimize our strategy in energy, chemicals, lubricants and lower-emissions technologies. We invite you to bring your ideas to ExxonMobil to help create sustainable solutions that improve quality of life and meet society’s evolving needs. Learn more about our What and our Why and how we can work together. More About Us Our Global Business Center (GBC) in Buenos Aires was established in 2004 and our diverse and multinational workforce of more than 2800 colleagues have been powering ExxonMobil’s global businesses ever since. We are proud to be part of an inclusive, safe, and vibrant work environment. The IT department is seeking new candidates to its dynamic team. The department provides support worldwide to the Organizations all along the value chain from exploration through site development to production. What Role You Will Play In Our Team The Full Stack Software Developer – Advanced is responsible for designing, building, and maintaining both frontend and backend components of modern applications, while contributing to the overall reliability and scalability of the hosting environments. Frontend development focuses on creating intuitive, responsive, and accessible user experiences. Backend development involves building and maintaining server-side logic, integrating application components, and "
-    },
-    {
       "titulo": "Full Stack Developer",
       "empresa": "CRAFTLabs",
-      "ubicacion": "Buenos Aires Province, Argentina",
+      "ubicacion": "Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/full-stack-developer-at-craftlabs-4481746990",
       "fecha": "2026-12-17",
       "fuente": "LinkedIn",
@@ -329,7 +287,7 @@
       "empresa": "BrickellPay",
       "ubicacion": "Palermo, Capital Federal",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-net-junior-c-blazor-azure-en-palermo-D46411A25F7D45C361373E686DCF3405",
-      "fecha": "Hace 4 días",
+      "fecha": "Hace 5 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador Junior",
       "afinidad": 57,
@@ -345,7 +303,7 @@
       "empresa": "ON CITY",
       "ubicacion": "Santa Fe, Santa Fe",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-on-city-selecciona-desarrollador-rpa-en-santa-fe-5DDFEFD5BBDEDD9961373E686DCF3405",
-      "fecha": "Hace 4 días",
+      "fecha": "Hace 5 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador Junior",
       "afinidad": 57,
@@ -377,7 +335,7 @@
       "empresa": "C&S informática s.a.",
       "ubicacion": "4,1",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-sap-successfactors-integrations-en-san-nicolas-C86FBB4FAC31F56261373E686DCF3405",
-      "fecha": "Hace 2 días",
+      "fecha": "Hace 3 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 57,
@@ -405,13 +363,38 @@
       "primera_vez": "2026-11-21"
     },
     {
+      "titulo": "Forward Deployed Business Consultant - AI Implementation & Workflow Optimization - Remote - Latin America",
+      "empresa": "FullStack",
+      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-business-consultant-ai-implementation-workflow-optimization-remote-latin-america-at-fullstack-4497857553",
+      "fecha": "2026-12-24",
+      "fuente": "LinkedIn",
+      "keyword": "Node.js",
+      "es_remoto": true,
+      "afinidad": 56,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Medio tiempo",
+        "✓ Tu stack: Full Stack, React, SQL",
+        "− Pide 3+ años de experiencia",
+        "− Pide inglés"
+      ],
+      "techs": [
+        "Full Stack",
+        "React",
+        "SQL"
+      ],
+      "primera_vez": "2026-12-24",
+      "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Position Forward Deployed Business Consultants sit inside the client’s operations, not next to them. You embed with an enterprise team, learn how the work really gets done, find the workflows where AI will move a business metric, and lead the implementation until the new way of working sticks. This is a three-way role: consultant, operator, builder. You should be as comfortable pressure-testing a business case with a COO or CFO as you are mapping a messy approval process with the analysts who run it every day. The people who succeed here can run a discovery workshop on Monday and have a working automation prototype in front of users by Thursday. On this track, your edge is the business process: you make AI pay off by redesigning the workflow around it, defining what success loo"
+    },
+    {
       "titulo": "Full Stack Engineer - Growth & Experimentation – Krak",
       "empresa": "Kraken",
       "ubicacion": "Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/full-stack-engineer-growth-experimentation-%E2%80%93-krak-at-kraken-4486985012",
       "fecha": "2026-12-18",
       "fuente": "LinkedIn",
-      "keyword": "React",
+      "keyword": "Full Stack",
       "es_remoto": true,
       "afinidad": 54,
       "motivos": [
@@ -429,27 +412,6 @@
       ],
       "primera_vez": "2026-12-18",
       "descripcion": "Building the Future of Open Finance Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. The team Founded in 2011, Kraken is one of the world’s longest-standing crypto platforms, trusted by over 10 million individuals and institutions across the globe. It offers spot trading, margin, futures, staking, and OTC services, with products built for both individual investors and institutional clients. We’re looking for a Full Stack Engineer to join a small, dedicated growth and experimentation team within Krak, focused on accelerating acquisition, activation, engagement and trading activity across the Krak app. This is a frontend-leaning full-stack role: the majority of your work will be in React Native, supported by enough backend capability to take an experiment from idea to live without waiting on another team. Rather than executing against a rigid roadmap, you’ll work closely with Product on a continuous pipeline of fast, lightweight experiments, owning each one from hypothesis through implementation, launch, measurement and iteration. The mandate is simple: find the highest-leverage opportunities to grow users and revenue, prove what works, and scale the winners – with direct, measurable impact on how millions of customers discover and use Kraken’s products. The opportunity Build and ship consumer-facing features quickly in React Native and TypeScript, favouring small, high-velocity experiments over long-running projects. Own experiments end-to-end – hypothesis, design, build, launch, measurement and iteration – using platforms s"
-    },
-    {
-      "titulo": "Forward Deployed Engineer (Python + AI) - Remote - Latin America",
-      "empresa": "FullStack",
-      "ubicacion": "Cordoba, Córdoba, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-python-%2B-ai-remote-latin-america-at-fullstack-4480179052",
-      "fecha": "2026-12-19",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 54,
-      "motivos": [
-        "✓ Remoto",
-        "✓ Tu stack: Full Stack",
-        "− Publicación en inglés"
-      ],
-      "techs": [
-        "Full Stack"
-      ],
-      "primera_vez": "2026-12-20",
-      "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Position Forward Deployed Engineers sit inside the client’s problem, not next to it. You embed with an enterprise team, find the work that actually warrants AI, architect the system, build it, and stay long enough to make it survive contact with production. This is a three-way role: consultant, operator, engineer. You should be as comfortable pressure-testing a business case with a COO or VP of Engineering as you are diagnosing why retrieval quality collapsed after a data refresh. The people who succeed here can hold a discovery conversation on Monday and ship what they scoped on Thursday. On this track, your edge is data, retrieval, and model behavior: you make agents trustworthy by getting the data, context, and evaluation right. We work with regulated industries and Fortune "
     },
     {
       "titulo": "Full Stack Engineer II - Infrastructure Team (Remote)",
@@ -500,7 +462,7 @@
     {
       "titulo": "Programador/a Java Desktop JR - ATM",
       "empresa": "link",
-      "ubicacion": "Comuna 1, Buenos Aires Province, Argentina",
+      "ubicacion": "Comuna 1, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/programador-a-java-desktop-jr-atm-at-link-4503197530",
       "fecha": "2026-12-22",
       "fuente": "LinkedIn",
@@ -544,7 +506,7 @@
     {
       "titulo": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
       "empresa": "Canonical",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487880029",
       "fecha": "2026-12-23",
       "fuente": "LinkedIn",
@@ -603,24 +565,6 @@
       "descripcion": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. Web Developer (Svelte) at BairesDev As a Web Developer specializing in Svelte, you will build high-performance, AI-driven frontend applications. You will connect sophisticated user interfaces with robust backend services, ensuring a seamless and reactive user experience using the SvelteKit ecosystem. What You'll Do Design and develop reactive frontend components and applications using Svelte and SvelteKit. Implement type-safe application logic with TypeScript to ensure high code quality and maintainability. Integrate frontend applications with backend systems using GraphQL or REST APIs. Optimize application performance and streamline build processes utilizing Vite. Ensure system stability and reliability through the implementation of comprehensive frontend testing. What We Are Looking For 4+ years of experience in Frontend Engineering or Web Development. Proven expertise in building reactive web applications using Svelte and SvelteKit. Strong proficiency in TypeScript and modern JavaScript (ES6+). Experience integrating frontend applications with GraphQL or RESTful APIs. Familiarity with frontend testing frameworks and build tools like Vite. Advanced proficiency in English. How we do make your work (and your life) "
     },
     {
-      "titulo": "Software Engineer - Social",
-      "empresa": "Innovid by Mediaocean",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-social-at-innovid-by-mediaocean-4501691529",
-      "fecha": "2026-12-17",
-      "fuente": "LinkedIn",
-      "keyword": "Full Stack",
-      "es_remoto": true,
-      "afinidad": 49,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés"
-      ],
-      "techs": [],
-      "primera_vez": "2026-12-23",
-      "descripcion": "Innovid is the leading independent omnichannel ad tech platform, empowering marketers to create, deliver, measure, and optimize ad-supported experiences that people love. In 2025, Innovid and Flashtalking merged to create a transparent, scalable alternative to big-tech, walled-gardens, and point solutions across CTV, digital, linear, and social channels. As part of Mediaocean, Innovid is tied into the industry’s core ad infrastructure for omnichannel planning, buying, and billing. We are proud to lead the industry with our innovation, intelligence, and independence as the company best-suited to power the future of advertising. Job Description We're looking for a top-notch, passionate Software Engineer to join our team. As part of this role, you need to understand and analyze heavy usage applications` architecture and their performance including getting deep understanding of the business workflows behind them. The next step after understanding the challenge's scope is to design, build (hands-on) the suggested solution, test and deploy it to production. All done in continuous development and deployment environment. Now you will need to guide and help developers across multiple teams adopt your solution. If you think you can handle a wide range of technologies, play and lead an important role in the design and analysis of software projects, create new applications or improve existing ones, evaluate application technologies, develop product prototypes and implement it in different parts of our product, please contact us! The Impact You’ll Make: Design and implement major aspects of the architecture of an applications, including components such as infrastructure, backbone services and user interface Lead by example the development of modules for a high-end product that serve"
-    },
-    {
       "titulo": "Software Engineer II - Mendoza",
       "empresa": "Built",
       "ubicacion": "Mendoza, Mendoza, Argentina",
@@ -637,24 +581,6 @@
       "techs": [],
       "primera_vez": "2026-12-18",
       "descripcion": "Built's Mission: Connect and simplify doing business in real estate. Built is the AI-powered platform transforming the way real estate is financed, developed, and managed. Purpose-built for real estate and construction, Built began by fixing construction draw management for lenders and has grown into a comprehensive operating system addressing some of the industry’s most complex challenges. Today, Built is a partner to more than 350 lenders, over 80,000 borrowers and owners, and thousands of contractors, powering 86,000 active projects valued at more than $300 billion. Learn more at getbuilt.com. __________________________ Built Technologies is looking for Software Engineers to join our team in Argentina. This team works on the lending side of Built as we partner with financial institutions to streamline the construction lending industry! Built’s platform is responsible for processing 10% of all U.S construction spend and serving as the critical link between lenders and borrowers. We're looking for a candidate that can hit the ground running and make an immediate impact on our team and organization. With a lot of exciting work coming down our pipeline, we're in search of a proactive self-starter that can serve as a point of technical expertise on the team as well as a mentor to more junior team members. Engineers At Built Are Technical Leaders Who Deliver complex end-to-end solutions involving multiple components and teams, addressing ambiguity and driving initiatives aligned with team OKRs. Assess technical solutions to ensure they align with product strategy, providing insightful recommendations on priorities and trade-offs. Lead large-scale refactors and system upgrades, estimating scope and proactively managing risks in collaboration with stakeholders. Expand into a"
-    },
-    {
-      "titulo": "Staff Software Engineer (Integrations Platform)",
-      "empresa": "GoFundMe",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/staff-software-engineer-integrations-platform-at-gofundme-4487522487",
-      "fecha": "2026-12-17",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 49,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés"
-      ],
-      "techs": [],
-      "primera_vez": "2026-12-17",
-      "descripcion": "Want to help us help others? We’re hiring! GoFundMe is the world’s most powerful community for good, dedicated to helping people help each other. By uniting individuals and nonprofits in one place, GoFundMe makes it easy and safe for people to ask for help and support causes-for themselves and each other. Together, our community has raised more than $50 billion since 2010. GoFundMe is seeking a Staff Software Engineer, Integrations Platform to drive the technical vision and execution of our Integrations platform. You’ll serve as a senior IC on a high-impact team responsible for core integration surfaces including Public APIs, Webhooks, Salesforce integrations (NPC, NPSP), and Integration Platform as a Service (iPaaS) tools like Workato and Zapier. You’ll lead architecture efforts, mentor engineers, and work closely with cross-functional partners to build robust, scalable integration solutions that connect GoFundMe to the broader ecosystem. This role is ideal for a seasoned technical leader who thrives on solving complex problems, setting architectural direction, and leading by example through hands-on contributions. This is a hybrid position. Candidates considered for this role will be located in Buenos Aires, Argentina. The Job Define and drive the technical roadmap for our Integrations platform, ensuring it scales with product growth and business complexity. Lead the design and implementation of core integration components: Public/Private APIs, webhooks, internal/external system connectivity, and automation workflows. Serve as a hands-on expert and role model in software design, system architecture, and best practices. Guide the team’s use of AWS services (e.g., Glue, Lambda, API Gateway, Step Functions) to power scalable and maintainable integration workflows. Evalua"
     },
     {
       "titulo": "Tech Generalist (Software Engineer)",
@@ -677,7 +603,7 @@
     {
       "titulo": "Full Stack Software Engineer I",
       "empresa": "Cencosud",
-      "ubicacion": "Martínez, Buenos Aires Province, Argentina",
+      "ubicacion": "Martínez, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/full-stack-software-engineer-i-at-cencosud-4503823899",
       "fecha": "2026-12-23",
       "fuente": "LinkedIn",
@@ -746,7 +672,7 @@
     {
       "titulo": "Backend Engineer – AI",
       "empresa": "Mendel",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/backend-engineer-%E2%80%93-ai-at-mendel-4502922255",
       "fecha": "2026-12-18",
       "fuente": "LinkedIn",
