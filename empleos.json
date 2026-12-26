@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T23:37:06.503565+00:00",
-  "total": 34,
+  "actualizado": "2026-12-26T15:56:50.070175+00:00",
+  "total": 33,
   "empleos": [
     {
       "titulo": "Desarrollador/a Backend",
@@ -73,7 +73,7 @@
     {
       "titulo": "Junior Software Engineer with Accounting Experience (Argentina)",
       "empresa": "Sezzle",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/junior-software-engineer-with-accounting-experience-argentina-at-sezzle-4487938682",
       "fecha": "2026-12-23",
       "fuente": "LinkedIn",
@@ -111,7 +111,7 @@
     {
       "titulo": "NET Developer)",
       "empresa": "Perform",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/net-developer-at-perform-4415704308",
       "fecha": "2026-12-21",
       "fuente": "LinkedIn",
@@ -155,7 +155,7 @@
     {
       "titulo": "Software/Firmware Engineering - Intern",
       "empresa": "Marvell Technology",
-      "ubicacion": "Cordoba, Córdoba, Argentina",
+      "ubicacion": "Córdoba, Córdoba, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/software-firmware-engineering-intern-at-marvell-technology-4413629321",
       "fecha": "2026-12-25",
       "fuente": "LinkedIn",
@@ -174,7 +174,7 @@
     {
       "titulo": "Desarrollador/a Junior de Integraciones (Python)",
       "empresa": "Universia Argentina",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/desarrollador-a-junior-de-integraciones-python-at-universia-argentina-4504854249",
       "fecha": "2026-12-22",
       "fuente": "LinkedIn",
@@ -192,31 +192,6 @@
       ],
       "primera_vez": "2026-12-21",
       "descripcion": "Comercial Alpaca S.A., importadora y distribuidora mayorista de electrodomésticos, busca un/a desarrollador/a junior para integrar nuestros sistemas internos. Qué vas a hacer:- Integrar nuestro nuevo ERP (Odoo) con apps propias de importaciones y logística, vía API- Automatizar procesos administrativos: conciliación bancaria, eCheqs, cobranzas, reportes Mantener y mejorar herramientas internas usando IA (Claude Code y similares) Qué buscamos:- Estudiante avanzado/a o graduado/a de Sistemas, Informática o afín- Python y SQL; manejo de APIs REST/JSON Ofrecemos:- Trabajo en relación de dependencia, modalidad híbrida (3 días en oficina)- Oficina en Palermo (Zelaya 3087, CABA)- Proyecto desde cero con mucha autonomía"
-    },
-    {
-      "titulo": "Backend Engineer",
-      "empresa": "Virtustant",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/backend-engineer-at-virtustant-4504268576",
-      "fecha": "2026-12-25",
-      "fuente": "LinkedIn",
-      "keyword": "Node.js",
-      "es_remoto": true,
-      "afinidad": 66,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: Back End, TypeScript, Node.js, SQL, Git"
-      ],
-      "techs": [
-        "Back End",
-        "TypeScript",
-        "Node.js",
-        "SQL",
-        "Git"
-      ],
-      "primera_vez": "2026-12-25",
-      "descripcion": "To apply, you will only have to fill a short form on our website that will take you less than 5 minutes. Job Title: Senior Backend / Integrations Engineer About The Company Our client builds a distributed, multi-system enterprise integration platform. Job Description You will design and build the core orchestration engine and protocol adapters for an enterprise integration platform. You will use Node.js, Temporal, PostgreSQL, and AI tools to connect multiple systems. Responsibilities Of The Role Design and implement reliable workflows using Node.js and Temporal. Build data normalization services to enforce strict JSON Schema validation. Compute field-level differences for transaction updates and split payloads based on rules. Develop and maintain microservice adapters for legacy XML and SOAP systems. Build adapters for REST and JSON accounting, billing, and transaction platforms. Develop adapters for GraphQL partner queries, mutations, and subscriptions. Create bridges connecting third-party desktop and cloud software. Architect PostgreSQL schemas with JSONB columns, GIN indexing, and payload caching. Build a notification routing service to send failure alerts via Slack, Microsoft Teams, and email. Use AI engineering tools like Cursor, Claude Code, and Copilot to speed up code and test creation. Required Experience And Qualifications 5+ years of production backend engineering experience building distributed systems and enterprise API integrations. Expert proficiency in Node.js and TypeScript. Experience with the native Temporal API and durable workflow execution engines. Deep hands-on experience with PostgreSQL, specifically JSONB schemas and GIN indexing. Proven track record integrating REST, JSON, GraphQL, XML, and SOAP protocols. Experience implementing OpenID Connec"
     },
     {
       "titulo": "Software Engineer",
@@ -262,30 +237,6 @@
       "primera_vez": "2026-12-25"
     },
     {
-      "titulo": "Frontend Engineer",
-      "empresa": "Virtustant",
-      "ubicacion": "Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/frontend-engineer-at-virtustant-4504258904",
-      "fecha": "2026-12-25",
-      "fuente": "LinkedIn",
-      "keyword": "Desarrollador web",
-      "es_remoto": true,
-      "afinidad": 63,
-      "motivos": [
-        "✓ Remoto",
-        "− Publicación en inglés",
-        "✓ Tu stack: Front End, TypeScript, Node.js, Back End"
-      ],
-      "techs": [
-        "Front End",
-        "TypeScript",
-        "Node.js",
-        "Back End"
-      ],
-      "primera_vez": "2026-12-25",
-      "descripcion": "To apply, you will only have to fill a short form on our website that will take you less than 5 minutes. Job Title: Senior Frontend Engineer About The Company Our client builds modern enterprise web applications. Job Description You will design, build, and scale modern, high-reliability enterprise web applications using Angular. You will develop responsive user interfaces, lead frontend architecture, and deliver clean TypeScript codebases. Responsibilities Of The Role Design, build, and maintain modular enterprise web applications using modern Angular and strict TypeScript. Architect dynamic user workflows using Angular Reactive Forms and manage real-time data flows using RxJS. Build reusable component libraries and scalable CSS and SCSS theming architectures. Integrate frontend tiers with backend microservices and implement Single Sign-On and Role-Based Access Control. Ensure application stability through performance profiling, code reviews, and automated testing. Use AI-assisted development tools to accelerate tasks. Required Experience And Qualifications 5+ years of professional frontend engineering experience with deep expertise in modern Angular and TypeScript. Expert command of RxJS and Angular Reactive Forms. Proven experience implementing OIDC and OAuth 2.0 authentication in single-page applications and enforcing client-side Role-Based Access Control. Experience building data-dense enterprise web interfaces, asynchronous dashboards, and interactive data editing workflows. Strong proficiency in modern CSS and SCSS architecture, responsive design, and white-label component theming. Proficiency in automated testing frameworks such as Playwright or Cypress, alongside unit testing. Preferred Skills Experience integrating Angular applications with Node.js Backend-for-"
-    },
-    {
       "titulo": "Desarrollador/a Full Stack con perfil UX/UI (Apps Mobile y Web)",
       "empresa": "RECREO PAIX S. R. L.",
       "ubicacion": "Flores, Capital Federal",
@@ -305,23 +256,28 @@
       "primera_vez": "2026-12-25"
     },
     {
-      "titulo": "Desarrollador/a back end",
-      "empresa": "Confidencial",
-      "ubicacion": "Belgrano, Capital Federal",
-      "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-back-end-en-belgrano-6ED1D17258C7AE0261373E686DCF3405",
-      "fecha": "Hace 12 horas",
-      "fuente": "Computrabajo",
-      "keyword": "Desarrollador web remoto",
-      "afinidad": 62,
+      "titulo": "Software Delivery Analyst - Orchestro",
+      "empresa": "McKinsey & Company",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-delivery-analyst-orchestro-at-mckinsey-company-4473500264",
+      "fecha": "2026-12-25",
+      "fuente": "LinkedIn",
+      "keyword": "Node.js",
+      "es_remoto": true,
+      "afinidad": 61,
       "motivos": [
         "✓ Remoto",
-        "✓ Tu stack: Back End"
+        "− Publicación en inglés",
+        "✓ Tu stack: JavaScript, Full Stack, Front End, Back End"
       ],
-      "es_remoto": true,
       "techs": [
+        "JavaScript",
+        "Full Stack",
+        "Front End",
         "Back End"
       ],
-      "primera_vez": "2026-12-25"
+      "primera_vez": "2026-12-26",
+      "descripcion": "Who You'll Work With Driving lasting impact and building long-term capabilities with our clients is not easy work. You are the kind of person who thrives in a high performance/high reward culture - doing hard things, picking yourself up when you stumble, and having the resilience to try another way forward. In return for your drive, determination, and curiosity, we'll provide the resources, mentorship, and opportunities you need to become a stronger leader faster than you ever thought possible. Your colleagues—at all levels—will invest deeply in your development, just as much as they invest in delivering exceptional results for clients. Every day, you'll receive apprenticeship, coaching, and exposure that will accelerate your growth in ways you won’t find anywhere else. When you join us, you will have: Continuous learning: Our learning and apprenticeship culture, backed by structured programs, is all about helping you grow while creating an environment where feedback is clear, actionable, and focused on your development. The real magic happens when you take the input from others to heart and embrace the fast-paced learning experience, owning your journey. A voice that matters: From day one, we value your ideas and contributions. You’ll make a tangible impact by offering innovative ideas and practical solutions, all while upholding our unwavering commitment to ethics and integrity. We not only encourage diverse perspectives, but they are critical in driving us toward the best possible outcomes. Global community: With colleagues across 65+ countries and over 100 different nationalities, our firm’s diversity fuels creativity and helps us come up with the best solutions for our clients. Plus, you’ll have the opportunity to learn from exceptional colleagues with diverse back"
     },
     {
       "titulo": "Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America",
@@ -348,11 +304,11 @@
     {
       "titulo": "Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America",
       "empresa": "FullStack",
-      "ubicacion": "Salta, Salta, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2B-ai-remote-latin-america-at-fullstack-4482167886",
+      "ubicacion": "Córdoba, Córdoba, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2B-ai-remote-latin-america-at-fullstack-4482169867",
       "fecha": "2026-12-25",
       "fuente": "LinkedIn",
-      "keyword": "React",
+      "keyword": "Node.js",
       "es_remoto": true,
       "afinidad": 59,
       "motivos": [
@@ -370,8 +326,8 @@
     {
       "titulo": "Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America",
       "empresa": "FullStack",
-      "ubicacion": "Cordoba, Córdoba, Argentina",
-      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2B-ai-remote-latin-america-at-fullstack-4482169867",
+      "ubicacion": "Salta, Salta, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2B-ai-remote-latin-america-at-fullstack-4482167886",
       "fecha": "2026-12-25",
       "fuente": "LinkedIn",
       "keyword": "Node.js",
@@ -394,7 +350,7 @@
       "empresa": "BrickellPay",
       "ubicacion": "Palermo, Capital Federal",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-net-junior-c-blazor-azure-en-palermo-D46411A25F7D45C361373E686DCF3405",
-      "fecha": "Hace 6 días",
+      "fecha": "Hace 7 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador Junior",
       "afinidad": 57,
@@ -410,7 +366,7 @@
       "empresa": "ON CITY",
       "ubicacion": "Santa Fe, Santa Fe",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-on-city-selecciona-desarrollador-rpa-en-santa-fe-5DDFEFD5BBDEDD9961373E686DCF3405",
-      "fecha": "Hace 6 días",
+      "fecha": "Hace 7 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador Junior",
       "afinidad": 57,
@@ -442,7 +398,7 @@
       "empresa": "C&S informática s.a.",
       "ubicacion": "4,1",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-sap-successfactors-integrations-en-san-nicolas-C86FBB4FAC31F56261373E686DCF3405",
-      "fecha": "Hace 4 días",
+      "fecha": "Hace 5 días",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 57,
@@ -519,7 +475,7 @@
     {
       "titulo": "Programador/a Java Desktop JR - ATM",
       "empresa": "link",
-      "ubicacion": "Comuna 1, Buenos Aires Province, Argentina",
+      "ubicacion": "Comuna 1, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/programador-a-java-desktop-jr-atm-at-link-4503197530",
       "fecha": "2026-12-22",
       "fuente": "LinkedIn",
@@ -535,6 +491,30 @@
       "techs": [],
       "primera_vez": "2026-12-22",
       "descripcion": "🚀 En link estamos buscando un/a Programador/a Java Desktop JR 🚀 Si te apasiona el desarrollo de software, te interesa participar en proyectos de evolución tecnológica y querés formar parte de un equipo que impulsa soluciones para el ecosistema financiero, ¡esta oportunidad es para vos! 🔎 Requisitos 🎓 Estudiantes avanzados o graduados de carreras afines a Sistemas, Informática o Tecnología. 🤝Contar con experiencia previa de 1 a 2 años en roles similares. 💻 Tecnologías y conocimientos Desarrollo de aplicaciones de escritorio utilizando Java. Experiencia en desarrollo y mantenimiento de sistemas monolito. Conocimientos en desarrollo con C/C++. Frameworks de testing unitario para Java (JUnit, Mockito u otros). Conocimientos básicos de integración mediante API REST y SOAP. Python para automatizaciones, scripts y procesos batch. Automatización de procesos y pipelines con GitLab CI. Conocimientos de arquitectura de software y nuevas tecnologías. Familiaridad con metodologías ágiles y participación en sus ceremonias. Experiencia en la industria bancaria, financiera o medios de pago. 🛠️ Principales responsabilidades Diseñar, desarrollar e implementar aplicaciones robustas y escalables. Mantener, evolucionar y participar en la migración de aplicaciones legacy hacia soluciones modernas. Crear y ejecutar pruebas para garantizar la calidad y correcto funcionamiento del software. Asegurar una adecuada cobertura de pruebas unitarias. Analizar documentación técnica y funcional para construir y validar desarrollos. Generar y mantener documentación técnica de las soluciones implementadas. Colaborar en el diseño y evolución de la arquitectura de software. Interactuar con equipos funcionales, de testing y áreas internas para garantizar la integración de las soluciones. Proponer mejoras con"
+    },
+    {
+      "titulo": "Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America",
+      "empresa": "FullStack",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2B-ai-remote-latin-america-at-fullstack-4482188039",
+      "fecha": "2026-12-26",
+      "fuente": "LinkedIn",
+      "keyword": "React",
+      "es_remoto": true,
+      "afinidad": 50,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés",
+        "✓ Tu stack: TypeScript, Full Stack, Node.js",
+        "− Pide 4+ años de experiencia"
+      ],
+      "techs": [
+        "TypeScript",
+        "Full Stack",
+        "Node.js"
+      ],
+      "primera_vez": "2026-12-26",
+      "descripcion": "About FullStack FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence. We’re Most Proud Of Offering life-changing career opportunities to talented software professionals across the Americas. Building highly-skilled software development teams for hundreds of the world’s greatest companies. Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users. Our 4.1-star rating on GlassDoor. Our client Net Promoter Score of 68, twice the industry average. The Position Forward Deployed Engineers sit inside the client’s problem, not next to it. You embed with an enterprise team, find the work that actually warrants AI, architect the system, build it, and make it hold up in the real environment. This is a three-way role: consultant, operator, engineer. You should be as comfortable pressure-testing a business case with a COO or VP of Engineering as you are debugging why an agent’s tool-calling loop degraded after a context change. The people who succeed here can hold a discovery conversation on Monday and ship what they scoped on Thursday. On this track, your edge is application engineering: you make agents real inside the client’s actual systems, workflows, and delivery pipelines. We work with regulated industries and Fortune 500 clien"
     },
     {
       "titulo": "Backend Engineer (TypeScript & Playwright) - Remote Work | REF#313004",
@@ -563,7 +543,7 @@
     {
       "titulo": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
       "empresa": "Canonical",
-      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-at-canonical-4487880029",
       "fecha": "2026-12-23",
       "fuente": "LinkedIn",
@@ -642,7 +622,7 @@
     {
       "titulo": "Full Stack Software Engineer I",
       "empresa": "Cencosud",
-      "ubicacion": "Martínez, Buenos Aires Province, Argentina",
+      "ubicacion": "Martínez, Provincia de Buenos Aires, Argentina",
       "enlace": "https://ar.linkedin.com/jobs/view/full-stack-software-engineer-i-at-cencosud-4503823899",
       "fecha": "2026-12-23",
       "fuente": "LinkedIn",
