@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T17:47:36.781334+00:00",
-  "total": 11,
+  "actualizado": "2027-01-02T00:57:37.064338+00:00",
+  "total": 20,
   "empleos": [
     {
       "titulo": "Desarrollador UI/UX",
@@ -24,7 +24,7 @@
       "empresa": "Consultores de Empresas",
       "ubicacion": "4,2",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-data-engineer-developer-remoto-internacional-en-palermo-0914212FE727A8A261373E686DCF3405",
-      "fecha": "Hace 19 horas",
+      "fecha": "Ayer",
       "fuente": "Computrabajo",
       "keyword": "Desarrollador web",
       "afinidad": 67,
@@ -54,6 +54,42 @@
       "es_remoto": true,
       "techs": [],
       "primera_vez": "2026-12-25"
+    },
+    {
+      "titulo": "Desarrollador Java JR",
+      "empresa": "Banco Hipotecario",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/desarrollador-java-jr-at-banco-hipotecario-4506593318",
+      "fecha": "2026-12-31",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 63,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
+        "− Piden otro stack (no JS/TS)"
+      ],
+      "techs": [],
+      "primera_vez": "2027-01-02"
+    },
+    {
+      "titulo": "Desarrollador Java Jr",
+      "empresa": "Softtek",
+      "ubicacion": "Buenos Aires Province, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/desarrollador-java-jr-at-softtek-4505568597",
+      "fecha": "2026-12-28",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 63,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Ideal para empezar (trainee/jr/pasantía)",
+        "− Piden otro stack (no JS/TS)"
+      ],
+      "techs": [],
+      "primera_vez": "2027-01-02"
     },
     {
       "titulo": "Desarrollador/a Full Stack con perfil UX/UI (Apps Mobile y Web)",
@@ -95,6 +131,22 @@
         "Full Stack"
       ],
       "primera_vez": "2026-12-27"
+    },
+    {
+      "titulo": "Data & Visualization Consultant",
+      "empresa": "AlixPartners",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/data-visualization-consultant-at-alixpartners-4378941459",
+      "fecha": "2026-12-30",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 57,
+      "motivos": [
+        "✓ Remoto"
+      ],
+      "techs": [],
+      "primera_vez": "2027-01-02"
     },
     {
       "titulo": "Desarrollador .net",
@@ -165,7 +217,7 @@
       "empresa": "ADN - Recursos Humanos",
       "ubicacion": "3,6",
       "enlace": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21628-analista-de-soporte-it-hibrido-don-torcuarto-prov-buenos-aires-en-tigre-8D529DEE0873F44961373E686DCF3405",
-      "fecha": "Ayer",
+      "fecha": "Hace 2 días",
       "fuente": "Computrabajo",
       "keyword": "React remoto",
       "afinidad": 57,
@@ -175,6 +227,120 @@
       "es_remoto": true,
       "techs": [],
       "primera_vez": "2026-12-25"
+    },
+    {
+      "titulo": "Backend Engineer – AI",
+      "empresa": "Mendel",
+      "ubicacion": "Buenos Aires, Buenos Aires Province, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/backend-engineer-%E2%80%93-ai-at-mendel-4506781550",
+      "fecha": "2027-01-01",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 54,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: Back End",
+        "− Publicación en inglés"
+      ],
+      "techs": [
+        "Back End"
+      ],
+      "primera_vez": "2027-01-02"
+    },
+    {
+      "titulo": "Mid-Level Mobile Developer - Android & iOS - Remote - Latin America",
+      "empresa": "FullStack",
+      "ubicacion": "Rosario, Santa Fe, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/mid-level-mobile-developer-android-ios-remote-latin-america-at-fullstack-4500488814",
+      "fecha": "2026-12-31",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 54,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: Full Stack",
+        "− Publicación en inglés"
+      ],
+      "techs": [
+        "Full Stack"
+      ],
+      "primera_vez": "2027-01-02"
+    },
+    {
+      "titulo": "Mid-Level Mobile Developer - Android & iOS - Remote - Latin America",
+      "empresa": "FullStack",
+      "ubicacion": "Cordoba, Córdoba, Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/mid-level-mobile-developer-android-ios-remote-latin-america-at-fullstack-4500484877",
+      "fecha": "2026-12-31",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 54,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: Full Stack",
+        "− Publicación en inglés"
+      ],
+      "techs": [
+        "Full Stack"
+      ],
+      "primera_vez": "2027-01-02"
+    },
+    {
+      "titulo": "Software Engineer II - React Native - Consumer Growth",
+      "empresa": "Kraken",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/software-engineer-ii-react-native-consumer-growth-at-kraken-4489793940",
+      "fecha": "2026-12-30",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 54,
+      "motivos": [
+        "✓ Remoto",
+        "✓ Tu stack: React",
+        "− Publicación en inglés"
+      ],
+      "techs": [
+        "React"
+      ],
+      "primera_vez": "2027-01-02"
+    },
+    {
+      "titulo": "Palantir Foundry Developer - Remote Work | REF#307948",
+      "empresa": "BairesDev",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/palantir-foundry-developer-remote-work-ref%23307948-at-bairesdev-4487015590",
+      "fecha": "2026-12-30",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 49,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés"
+      ],
+      "techs": [],
+      "primera_vez": "2027-01-02"
+    },
+    {
+      "titulo": "Forward Deployed Engineer - Software Engineer - Argentina",
+      "empresa": "ElevenLabs",
+      "ubicacion": "Argentina",
+      "enlace": "https://ar.linkedin.com/jobs/view/forward-deployed-engineer-software-engineer-argentina-at-elevenlabs-4475512814",
+      "fecha": "2026-12-31",
+      "fuente": "LinkedIn",
+      "keyword": "Desarrollador Junior",
+      "es_remoto": true,
+      "afinidad": 49,
+      "motivos": [
+        "✓ Remoto",
+        "− Publicación en inglés"
+      ],
+      "techs": [],
+      "primera_vez": "2027-01-02"
     },
     {
       "titulo": "Founding Software Engineer",
